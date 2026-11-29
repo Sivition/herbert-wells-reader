@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Читальня Герберта Уэллса — книги и аудио из Telegram">
+<title>Читальня Герберта Уэллса</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js?v=20261129-1" defer></script>
+</head>
+<body>
+<header class="masthead"><div class="brand"><span class="monogram" aria-hidden="true">HW</span><div><span class="eyebrow">ЛИТЕРАТУРНАЯ ЧИТАЛЬНЯ</span><h1>Герберт Уэллс</h1></div></div><button id="theme" class="icon-button" type="button" aria-label="Переключить тему">◐</button></header>
+<main>
+<section id="library">
+<div class="intro"><span class="eyebrow">МИР НАУЧНОЙ ФАНТАСТИКИ</span><h2>Путешествие в миры будущего</h2><p>Книги и аудиозаписи из канала. Выберите произведение, издание или часть аудиокниги и откройте оригинальную публикацию в Telegram.</p></div>
+<div class="search"><label for="search">Поиск произведений</label><input id="search" type="search" autocomplete="off" placeholder="Название, год, оригинальное название"></div>
+<nav id="sections" aria-label="Разделы библиотеки"><button data-section="all" class="selected">Доступно</button><button data-section="novels">Романы</button><button data-section="stories">Рассказы</button><button data-section="collections">Сборники</button><button data-section="nonfiction">Публицистика</button><button data-section="plays">Пьесы</button><button data-section="audio">Аудиокниги</button><button data-section="favorites">Избранное</button><button data-section="bibliography">Полный каталог</button></nav>
+<div class="section-heading"><h2 id="section-title">Все произведения</h2><span id="count" role="status" aria-live="polite"></span></div>
+<div id="catalog" aria-live="polite"><p>Загрузка каталога…</p></div>
+</section>
+<section id="reader" hidden><button id="back" type="button">← К каталогу</button><div id="book-details"></div><div id="reader-controls" hidden><button id="font-minus" type="button" aria-label="Уменьшить шрифт">А−</button><button id="font-plus" type="button" aria-label="Увеличить шрифт">А+</button></div><article id="book-text"></article></section>
+</main>
+<footer><a href="https://t.me/HW_books" id="channel">Канал «Книги Герберта Уэллса»</a><p>Файлы находятся в Telegram. Читальня не хранит копии книг и аудиозаписей. Для FB2 и EPUB может потребоваться приложение для чтения.</p></footer>
+</body>
+</html>
