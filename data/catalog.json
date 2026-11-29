@@ -3,271 +3,307 @@
     "id": 1,
     "title": "Машина времени",
     "category": "novels",
-    "original": "",
+    "original": "The Time Machine",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1895
   },
   {
     "id": 2,
     "title": "Чудесное посещение",
     "category": "novels",
-    "original": "",
+    "original": "The Wonderful Visit",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1895
   },
   {
     "id": 3,
     "title": "Остров доктора Моро",
     "category": "novels",
-    "original": "",
+    "original": "The Island of Doctor Moreau",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1896
   },
   {
     "id": 4,
     "title": "Колёса фортуны",
     "category": "novels",
-    "original": "",
+    "original": "The Wheels of Chance",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1896
   },
   {
     "id": 5,
     "title": "Человек-невидимка",
     "category": "novels",
-    "original": "",
+    "original": "The Invisible Man",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1897,
+    "aliases": [
+      "Чалавек-невідзімка"
+    ]
   },
   {
     "id": 6,
     "title": "Война миров",
     "category": "novels",
-    "original": "",
+    "original": "The War of the Worlds",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1898,
+    "aliases": [
+      "Вайна сусветаў"
+    ]
   },
   {
     "id": 7,
     "title": "Когда спящий проснётся",
     "category": "novels",
-    "original": "",
+    "original": "When the Sleeper Wakes",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1899
   },
   {
     "id": 8,
     "title": "Любовь и мистер Люишем",
     "category": "novels",
-    "original": "",
+    "original": "Love and Mr Lewisham",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1900
   },
   {
     "id": 9,
     "title": "Первые люди на Луне",
     "category": "novels",
-    "original": "",
+    "original": "The First Men in the Moon",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1901
   },
   {
     "id": 10,
     "title": "Морская дама",
     "category": "novels",
-    "original": "",
+    "original": "The Sea Lady",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1902,
+    "aliases": [
+      "Узор из лунного света"
+    ]
   },
   {
     "id": 11,
     "title": "Пища богов",
     "category": "novels",
-    "original": "",
+    "original": "The Food of the Gods and How It Came to Earth",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1904
   },
   {
     "id": 12,
     "title": "Киппс",
     "category": "novels",
-    "original": "",
+    "original": "Kipps",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1905
   },
   {
     "id": 13,
     "title": "В дни кометы",
     "category": "novels",
-    "original": "",
+    "original": "In the Days of the Comet",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1906
   },
   {
     "id": 14,
     "title": "Война в воздухе",
     "category": "novels",
-    "original": "",
+    "original": "The War in the Air",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1908
   },
   {
     "id": 15,
     "title": "Анна-Вероника",
     "category": "novels",
-    "original": "",
+    "original": "Ann Veronica",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1909
   },
   {
     "id": 16,
     "title": "Тоно Бенге",
     "category": "novels",
-    "original": "",
+    "original": "Tono-Bungay",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1909
   },
   {
     "id": 17,
     "title": "История мистера Полли",
     "category": "novels",
-    "original": "",
+    "original": "The History of Mr Polly",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1910
   },
   {
     "id": 18,
     "title": "Освобождённый мир",
     "category": "novels",
-    "original": "",
+    "original": "The World Set Free",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1914
   },
   {
     "id": 19,
     "title": "Жена сэра Айзека Хармана",
     "category": "novels",
-    "original": "",
+    "original": "The Wife of Sir Isaac Harman",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1914
   },
   {
     "id": 20,
     "title": "Билби (Бездельник)",
     "category": "novels",
-    "original": "",
+    "original": "Bealby: A Holiday",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1915
   },
   {
     "id": 21,
     "title": "Люди как боги",
     "category": "novels",
-    "original": "",
+    "original": "Men Like Gods",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1923
   },
   {
     "id": 22,
     "title": "Сон",
     "category": "novels",
-    "original": "",
+    "original": "The Dream",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1924
   },
   {
     "id": 23,
     "title": "Мистер Блетсуорси на острове Рэмполь",
     "category": "novels",
-    "original": "",
+    "original": "Mr Blettsworthy on Rampole Island",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1928
   },
   {
     "id": 24,
     "title": "Самовластие мистера Парэма",
     "category": "novels",
-    "original": "",
+    "original": "The Autocracy of Mr Parham",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1930
   },
   {
     "id": 25,
     "title": "Белпингтон Блепский",
     "category": "novels",
-    "original": "",
+    "original": "The Bulpington of Blup",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1932
   },
   {
     "id": 26,
     "title": "Кстати о Долорес",
     "category": "novels",
-    "original": "",
+    "original": "Apropos of Dolores",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1938
   },
   {
     "id": 27,
     "title": "Необходима осторожность",
     "category": "novels",
-    "original": "",
+    "original": "You Can't Be Too Careful",
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "year": 1941
   },
   {
     "id": 28,
@@ -337,7 +373,10 @@
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "aliases": [
+      "Паучья долина"
+    ]
   },
   {
     "id": 35,
@@ -577,7 +616,10 @@
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "aliases": [
+      "Рукопись, найденная в картонке"
+    ]
   },
   {
     "id": 59,
@@ -607,7 +649,10 @@
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "aliases": [
+      "Цветение необыкновенной орхидеи"
+    ]
   },
   {
     "id": 62,
@@ -877,7 +922,10 @@
     "available": false,
     "rights": {
       "status": "pending"
-    }
+    },
+    "aliases": [
+      "Об уме и умничанье (И, кстати, о неком Крихтоне)"
+    ]
   },
   {
     "id": 89,
