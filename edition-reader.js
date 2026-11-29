@@ -4,7 +4,9 @@ window.EditionReader=(()=>{
  const maxBytes=32*1024*1024;
  let index={};
  const number=f=>String(f?.url||'').match(/^https:\/\/t\.me\/HW_books\/([1-9]\d*)$/i)?.[1];
- const format=f=>String(f?.title||'').match(/\.(fb2|epub)\b/i)?.[1]?.toLowerCase()||'file';
+ const format=f=>String(f?.title||'').match(/\.(fb2|epub|rtf|html)\b/i)?.[1]?.toLowerCase()||'file';
+ const canRead=f=>['fb2','epub','html'].includes(format(f));
+ const filePath=(id,fmt)=>'data/editions/'+id+'.'+fmt+(fmt==='html'?'.txt':'');
  async function init(){
    try{
      const r=await fetch('data/editions/index.json',{cache:'no-cache'});
@@ -12,7 +14,7 @@ window.EditionReader=(()=>{
      const data=await r.json();
      if(!data||typeof data!=='object'||Array.isArray(data))return;
      for(const [id,v] of Object.entries(data)){
-       if(/^[1-9]\d*$/.test(id)&&['fb2','epub'].includes(v?.format)&&v.file==='data/editions/'+id+'.'+v.format&&v?.rights==='owner-authorized'&&typeof v.source==='string'&&v.source.trim())index[id]=v;
+       if(/^[1-9]\d*$/.test(id)&&['fb2','epub','rtf','html'].includes(v?.format)&&v.file===filePath(id,v.format)&&v?.rights==='owner-authorized'&&typeof v.source==='string'&&v.source.trim())index[id]=v;
      }
    }catch{}
  }
@@ -125,11 +127,42 @@ window.EditionReader=(()=>{
    if(!text)throw Error('В EPUB нет читаемого текста.');
    return text;
  }
- async function parse(buffer,fmt){return fmt==='epub'?fromEPUB(buffer):fromFB2(buffer);}
+ // Convert a locally supplied HTML book to text only; never render its markup.
+ function fromHTML(buffer){
+   if(buffer.byteLength>maxBytes)throw Error('Файл слишком большой.');
+   const bytes=new Uint8Array(buffer);
+   let encoding='utf-8';
+   const head=new TextDecoder('windows-1252').decode(bytes.slice(0,8192));
+   const declared=head.match(/charset\s*=\s*['"]?\s*([a-z0-9_-]+)/i)?.[1];
+   if(bytes[0]===255&&bytes[1]===254)encoding='utf-16le';
+   else if(bytes[0]===254&&bytes[1]===255)encoding='utf-16be';
+   else if(declared)encoding=declared;
+   let source;
+   try{source=new TextDecoder(encoding,{fatal:true}).decode(bytes);}
+   catch(e){if(declared)throw Error('Не удалось определить кодировку HTML.');source=new TextDecoder('windows-1251').decode(bytes);}
+   const body=source.match(/<body\b[^>]*>([\s\S]*?)<\/body\s*>/i)?.[1]||source;
+   const content=body.replace(/<!--[\s\S]*?(?:-->|$)/g,'')
+     .replace(/<(script|style|head|template|noscript|iframe|object|svg)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'')
+     .replace(/<(?:br|hr)\b[^>]*>/gi,'\n')
+     .replace(/<\/(?:p|div|h[1-6]|li|tr|blockquote|section|article|pre)\s*>/gi,'\n\n')
+     .replace(/<[^>]*>/g,'');
+   const decoder=document.createElement('textarea');
+   // The input contains no raw "<", so only text/entity decoding is possible.
+   decoder.innerHTML=content.replace(/</g,'&lt;');
+   const text=decoder.value.replace(/\r\n?/g,'\n').replace(/[ \t\f]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+   if(!text)throw Error('В HTML нет читаемого текста.');
+   return text;
+ }
+ async function parse(buffer,fmt){
+   if(fmt==='epub')return fromEPUB(buffer);
+   if(fmt==='fb2')return fromFB2(buffer);
+   if(fmt==='html')return fromHTML(buffer);
+   throw Error('Для чтения выберите издание FB2; RTF доступен для скачивания.');
+ }
 
  async function hosted(f){
    const e=entry(f);
-   if(!e)throw Error('Текст пока не подключён.');
+   if(!e||!canRead(f))throw Error('Текст пока не подключён.');
    const r=await fetch(e.file);
    if(!r.ok)throw Error('Не удалось загрузить издание.');
    if(Number(r.headers.get('content-length'))>maxBytes)throw Error('Файл слишком большой.');
@@ -138,7 +171,7 @@ window.EditionReader=(()=>{
  function local(f){
    return new Promise((resolve,reject)=>{
      const input=document.createElement('input');
-     input.type='file';input.accept=format(f)==='epub'?'.epub,application/epub+zip':'.fb2,application/x-fictionbook+xml,text/xml,application/xml';
+     input.type='file';input.accept=format(f)==='html'?'.html,text/html':format(f)==='epub'?'.epub,application/epub+zip':'.fb2,application/x-fictionbook+xml,text/xml,application/xml';
      input.style.position='fixed';input.style.left='-10000px';document.body.append(input);
      input.addEventListener('cancel',()=>{input.remove();resolve(null)},{once:true});
      input.addEventListener('change',async()=>{
@@ -154,5 +187,5 @@ window.EditionReader=(()=>{
    });
  }
  function download(f){const e=entry(f);if(!e)return false;const a=document.createElement('a');a.href=e.file;a.download=String(f.title||'book').replace(/\s*·\s*№\d+$/,'');document.body.append(a);a.click();a.remove();return true;}
- return {init,number,format,entry,hosted,local,fromFB2,fromEPUB,download};
+ return {init,number,format,canRead,entry,hosted,local,fromFB2,fromEPUB,fromHTML,download};
 })();
