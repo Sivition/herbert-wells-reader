@@ -4,57 +4,140 @@
     "title": "Машина времени",
     "category": "novels",
     "original": "The Time Machine",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1895
+    "year": 1895,
+    "telegramFiles": [
+      {
+        "title": "Uells_Mashina_vremeni.137029.fb2",
+        "url": "https://t.me/HW_books/60",
+        "displayTitle": "Машина времени",
+        "editionGroup": "60"
+      },
+      {
+        "title": "Uells_Mashina_vremeni.137029.rtf",
+        "url": "https://t.me/HW_books/183",
+        "displayTitle": "Машина времени",
+        "editionGroup": "60"
+      }
+    ]
   },
   {
     "id": 2,
     "title": "Чудесное посещение",
     "category": "novels",
     "original": "The Wonderful Visit",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1895
+    "year": 1895,
+    "telegramFiles": [
+      {
+        "title": "Uells_Chudesnoe_poseschenie.57336.fb2",
+        "url": "https://t.me/HW_books/97",
+        "displayTitle": "Чудесное посещение",
+        "editionGroup": "97"
+      },
+      {
+        "title": "Uells_Chudesnoe_poseschenie.57336.rtf",
+        "url": "https://t.me/HW_books/143",
+        "displayTitle": "Чудесное посещение",
+        "editionGroup": "97"
+      }
+    ]
   },
   {
     "id": 3,
     "title": "Остров доктора Моро",
     "category": "novels",
     "original": "The Island of Doctor Moreau",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1896
+    "year": 1896,
+    "telegramFiles": [
+      {
+        "title": "Uells_Ostrov_doktora_Moro.77676.fb2",
+        "url": "https://t.me/HW_books/66",
+        "displayTitle": "Остров доктора Моро",
+        "editionGroup": "66"
+      },
+      {
+        "title": "Uells_Ostrov_doktora_Moro.77676.rtf",
+        "url": "https://t.me/HW_books/240",
+        "displayTitle": "Остров доктора Моро",
+        "editionGroup": "66"
+      }
+    ]
   },
   {
     "id": 4,
     "title": "Колёса фортуны",
     "category": "novels",
     "original": "The Wheels of Chance",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1896
+    "year": 1896,
+    "telegramFiles": [
+      {
+        "title": "Uells_Kolesa_fortunyi.57354.fb2",
+        "url": "https://t.me/HW_books/49",
+        "displayTitle": "Колёса фортуны",
+        "editionGroup": "49"
+      },
+      {
+        "title": "Uells_Kolesa_fortunyi.57354.rtf",
+        "url": "https://t.me/HW_books/164",
+        "displayTitle": "Колёса фортуны",
+        "editionGroup": "49"
+      }
+    ]
   },
   {
     "id": 5,
     "title": "Человек-невидимка",
     "category": "novels",
     "original": "The Invisible Man",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "year": 1897,
     "aliases": [
-      "Чалавек-невідзімка"
+      "Чалавек-невідзімка",
+      "Чалавек-невідзімка (на белорусском языке)"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Chalavek-nevidzimka_na_belorusskom_yazyike_.57332.fb2",
+        "url": "https://t.me/HW_books/92",
+        "displayTitle": "Чалавек-невідзімка (на белорусском языке)",
+        "editionGroup": "92"
+      },
+      {
+        "title": "Uells_Chalavek-nevidzimka_na_belorusskom_yazyike_.57332.rtf",
+        "url": "https://t.me/HW_books/133",
+        "displayTitle": "Чалавек-невідзімка (на белорусском языке)",
+        "editionGroup": "92"
+      },
+      {
+        "title": "Uells_Chelovek-nevidimka.77705.fb2",
+        "url": "https://t.me/HW_books/94",
+        "displayTitle": "Человек-невидимка",
+        "editionGroup": "94"
+      },
+      {
+        "title": "Uells_Chelovek-nevidimka.77705.rtf",
+        "url": "https://t.me/HW_books/137",
+        "displayTitle": "Человек-невидимка",
+        "editionGroup": "94"
+      }
     ]
   },
   {
@@ -62,13 +145,40 @@
     "title": "Война миров",
     "category": "novels",
     "original": "The War of the Worlds",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "year": 1898,
     "aliases": [
-      "Вайна сусветаў"
+      "Вайна сусветаў",
+      "Вайна сусветаў (на белорусском языке)"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Vayna_susvetay_na_belorusskom_yazyike_.57399.fb2",
+        "url": "https://t.me/HW_books/15",
+        "displayTitle": "Вайна сусветаў (на белорусском языке)",
+        "editionGroup": "15"
+      },
+      {
+        "title": "Uells_Vayna_susvetay_na_belorusskom_yazyike_.57399.rtf",
+        "url": "https://t.me/HW_books/216",
+        "displayTitle": "Вайна сусветаў (на белорусском языке)",
+        "editionGroup": "15"
+      },
+      {
+        "title": "Uells_Voyna_mirov.77702.fb2",
+        "url": "https://t.me/HW_books/24",
+        "displayTitle": "Война миров",
+        "editionGroup": "24"
+      },
+      {
+        "title": "Uells_Voyna_mirov.77702.rtf",
+        "url": "https://t.me/HW_books/178",
+        "displayTitle": "Война миров",
+        "editionGroup": "24"
+      }
     ]
   },
   {
@@ -76,46 +186,115 @@
     "title": "Когда спящий проснётся",
     "category": "novels",
     "original": "When the Sleeper Wakes",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1899
+    "year": 1899,
+    "telegramFiles": [
+      {
+        "title": "Uells_Kogda_spyaschiy_prosnetsya.77680.fb2",
+        "url": "https://t.me/HW_books/48",
+        "displayTitle": "Когда спящий проснётся",
+        "editionGroup": "48"
+      },
+      {
+        "title": "Uells_Kogda_spyaschiy_prosnetsya.77680.rtf",
+        "url": "https://t.me/HW_books/163",
+        "displayTitle": "Когда спящий проснётся",
+        "editionGroup": "48"
+      }
+    ]
   },
   {
     "id": 8,
     "title": "Любовь и мистер Люишем",
     "category": "novels",
     "original": "Love and Mr Lewisham",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1900
+    "year": 1900,
+    "telegramFiles": [
+      {
+        "title": "Uells_Lyubov_i_mister_Lyuishem.57358.fb2",
+        "url": "https://t.me/HW_books/56",
+        "displayTitle": "Любовь и мистер Люишем",
+        "editionGroup": "56"
+      },
+      {
+        "title": "Uells_Lyubov_i_mister_Lyuishem.57358.rtf",
+        "url": "https://t.me/HW_books/174",
+        "displayTitle": "Любовь и мистер Люишем",
+        "editionGroup": "56"
+      }
+    ]
   },
   {
     "id": 9,
     "title": "Первые люди на Луне",
     "category": "novels",
     "original": "The First Men in the Moon",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1901
+    "year": 1901,
+    "telegramFiles": [
+      {
+        "title": "Uells_Pervyie_lyudi_na_Lune.57372.fb2",
+        "url": "https://t.me/HW_books/110",
+        "displayTitle": "Первые люди на Луне",
+        "editionGroup": "110"
+      },
+      {
+        "title": "Uells_Pervyie_lyudi_na_Lune.57372.rtf",
+        "url": "https://t.me/HW_books/197",
+        "displayTitle": "Первые люди на Луне",
+        "editionGroup": "110"
+      }
+    ]
   },
   {
     "id": 10,
     "title": "Морская дама",
     "category": "novels",
     "original": "The Sea Lady",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "year": 1902,
     "aliases": [
-      "Узор из лунного света"
+      "Узор из лунного света",
+      "Морская дама, Узор из лунного света"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Morskaya_Dama.98115.fb2",
+        "url": "https://t.me/HW_books/69",
+        "displayTitle": "Морская дама",
+        "editionGroup": "69"
+      },
+      {
+        "title": "Uells_Morskaya_Dama.98115.rtf",
+        "url": "https://t.me/HW_books/184",
+        "displayTitle": "Морская дама",
+        "editionGroup": "69"
+      },
+      {
+        "title": "Uells_Morskaya_Dama_Uzor_iz_lunnogo_sveta.61868.fb2",
+        "url": "https://t.me/HW_books/70",
+        "displayTitle": "Морская дама, Узор из лунного света",
+        "editionGroup": "70"
+      },
+      {
+        "title": "Uells_Morskaya_Dama_Uzor_iz_lunnogo_sveta.61868.rtf",
+        "url": "https://t.me/HW_books/192",
+        "displayTitle": "Морская дама, Узор из лунного света",
+        "editionGroup": "70"
+      }
     ]
   },
   {
@@ -123,259 +302,601 @@
     "title": "Пища богов",
     "category": "novels",
     "original": "The Food of the Gods and How It Came to Earth",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1904
+    "year": 1904,
+    "telegramFiles": [
+      {
+        "title": "Uells_Pischa_bogov.151195.fb2",
+        "url": "https://t.me/HW_books/112",
+        "displayTitle": "Пища богов",
+        "editionGroup": "112"
+      },
+      {
+        "title": "Uells_Pischa_bogov.151195.rtf",
+        "url": "https://t.me/HW_books/203",
+        "displayTitle": "Пища богов",
+        "editionGroup": "112"
+      }
+    ]
   },
   {
     "id": 12,
     "title": "Киппс",
     "category": "novels",
     "original": "Kipps",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1905
+    "year": 1905,
+    "telegramFiles": [
+      {
+        "title": "Uells_Kipps.77681.fb2",
+        "url": "https://t.me/HW_books/45",
+        "displayTitle": "Киппс",
+        "editionGroup": "45"
+      },
+      {
+        "title": "Uells_Kipps.77681.rtf",
+        "url": "https://t.me/HW_books/157",
+        "displayTitle": "Киппс",
+        "editionGroup": "45"
+      }
+    ]
   },
   {
     "id": 13,
     "title": "В дни кометы",
     "category": "novels",
     "original": "In the Days of the Comet",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1906
+    "year": 1906,
+    "telegramFiles": [
+      {
+        "title": "Uells_V_dni_kometyi.77704.fb2",
+        "url": "https://t.me/HW_books/11",
+        "displayTitle": "В дни кометы",
+        "editionGroup": "11"
+      },
+      {
+        "title": "Uells_V_dni_kometyi.77704.rtf",
+        "url": "https://t.me/HW_books/204",
+        "displayTitle": "В дни кометы",
+        "editionGroup": "11"
+      }
+    ]
   },
   {
     "id": 14,
     "title": "Война в воздухе",
     "category": "novels",
     "original": "The War in the Air",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1908
+    "year": 1908,
+    "telegramFiles": [
+      {
+        "title": "Uells_Voyna_v_vozduhe.57402.fb2",
+        "url": "https://t.me/HW_books/26",
+        "displayTitle": "Война в воздухе",
+        "editionGroup": "26"
+      },
+      {
+        "title": "Uells_Voyna_v_vozduhe.57402.rtf",
+        "url": "https://t.me/HW_books/186",
+        "displayTitle": "Война в воздухе",
+        "editionGroup": "26"
+      }
+    ]
   },
   {
     "id": 15,
     "title": "Анна-Вероника",
     "category": "novels",
     "original": "Ann Veronica",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1909
+    "year": 1909,
+    "telegramFiles": [
+      {
+        "title": "Uells_Anna-Veronika.57325.fb2",
+        "url": "https://t.me/HW_books/32",
+        "displayTitle": "Анна-Вероника",
+        "editionGroup": "32"
+      },
+      {
+        "title": "Uells_Anna-Veronika.57325.rtf",
+        "url": "https://t.me/HW_books/220",
+        "displayTitle": "Анна-Вероника",
+        "editionGroup": "32"
+      }
+    ]
   },
   {
     "id": 16,
     "title": "Тоно Бенге",
     "category": "novels",
     "original": "Tono-Bungay",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1909
+    "year": 1909,
+    "telegramFiles": [
+      {
+        "title": "Uells_Tono_Benge.57394.fb2",
+        "url": "https://t.me/HW_books/22",
+        "displayTitle": "Тоно Бенге",
+        "editionGroup": "22"
+      },
+      {
+        "title": "Uells_Tono_Benge.57394.rtf",
+        "url": "https://t.me/HW_books/168",
+        "displayTitle": "Тоно Бенге",
+        "editionGroup": "22"
+      }
+    ]
   },
   {
     "id": 17,
     "title": "История мистера Полли",
     "category": "novels",
     "original": "The History of Mr Polly",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1910
+    "year": 1910,
+    "telegramFiles": [
+      {
+        "title": "Uells_Istoriya_mistera_Polli.57348.fb2",
+        "url": "https://t.me/HW_books/42",
+        "displayTitle": "История мистера Полли",
+        "editionGroup": "42"
+      },
+      {
+        "title": "Uells_Istoriya_mistera_Polli.57348.rtf",
+        "url": "https://t.me/HW_books/151",
+        "displayTitle": "История мистера Полли",
+        "editionGroup": "42"
+      }
+    ]
   },
   {
     "id": 18,
     "title": "Освобождённый мир",
     "category": "novels",
     "original": "The World Set Free",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1914
+    "year": 1914,
+    "telegramFiles": [
+      {
+        "title": "Uells_Osvobozhdennyiy_mir.57371.fb2",
+        "url": "https://t.me/HW_books/105",
+        "displayTitle": "Освобождённый мир",
+        "editionGroup": "105"
+      },
+      {
+        "title": "Uells_Osvobozhdennyiy_mir.57371.rtf",
+        "url": "https://t.me/HW_books/169",
+        "displayTitle": "Освобождённый мир",
+        "editionGroup": "105"
+      }
+    ]
   },
   {
     "id": 19,
     "title": "Жена сэра Айзека Хармана",
     "category": "novels",
     "original": "The Wife of Sir Isaac Harman",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1914
+    "year": 1914,
+    "telegramFiles": [
+      {
+        "title": "Uells_Zhena_sera_Ayzeka_Harmana.57405.fb2",
+        "url": "https://t.me/HW_books/29",
+        "displayTitle": "Жена сэра Айзека Хармана",
+        "editionGroup": "29"
+      },
+      {
+        "title": "Uells_Zhena_sera_Ayzeka_Harmana.57405.rtf",
+        "url": "https://t.me/HW_books/200",
+        "displayTitle": "Жена сэра Айзека Хармана",
+        "editionGroup": "29"
+      }
+    ]
   },
   {
     "id": 20,
     "title": "Билби (Бездельник)",
     "category": "novels",
     "original": "Bealby: A Holiday",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1915
+    "year": 1915,
+    "telegramFiles": [
+      {
+        "title": "Uells_Bilbi_Bezdelushka_.57328.fb2",
+        "url": "https://t.me/HW_books/36",
+        "displayTitle": "Билби (Безделушка)",
+        "editionGroup": "36"
+      },
+      {
+        "title": "Uells_Bilbi_Bezdelushka_.57328.rtf",
+        "url": "https://t.me/HW_books/120",
+        "displayTitle": "Билби (Безделушка)",
+        "editionGroup": "36"
+      }
+    ],
+    "aliases": [
+      "Билби (Безделушка)"
+    ]
   },
   {
     "id": 21,
     "title": "Люди как боги",
     "category": "novels",
     "original": "Men Like Gods",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1923
+    "year": 1923,
+    "telegramFiles": [
+      {
+        "title": "Uells_Lyudi_kak_bogi.98374.fb2",
+        "url": "https://t.me/HW_books/58",
+        "displayTitle": "Люди как боги",
+        "editionGroup": "58"
+      },
+      {
+        "title": "Uells_Lyudi_kak_bogi.98374.rtf",
+        "url": "https://t.me/HW_books/176",
+        "displayTitle": "Люди как боги",
+        "editionGroup": "58"
+      }
+    ]
   },
   {
     "id": 22,
     "title": "Сон",
     "category": "novels",
     "original": "The Dream",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1924
+    "year": 1924,
+    "telegramFiles": [
+      {
+        "title": "Uells_Son.57385.fb2",
+        "url": "https://t.me/HW_books/136",
+        "displayTitle": "Сон",
+        "editionGroup": "136"
+      },
+      {
+        "title": "Uells_Son.57385.rtf",
+        "url": "https://t.me/HW_books/102",
+        "displayTitle": "Сон",
+        "editionGroup": "136"
+      }
+    ]
   },
   {
     "id": 23,
     "title": "Мистер Блетсуорси на острове Рэмполь",
     "category": "novels",
     "original": "Mr Blettsworthy on Rampole Island",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1928
+    "year": 1928,
+    "telegramFiles": [
+      {
+        "title": "Uells_Mister_Bletsuorsi_na_ostrove_Rempol.57360.fb2",
+        "url": "https://t.me/HW_books/62",
+        "displayTitle": "Мистер Блетсуорси на острове Рэмполь",
+        "editionGroup": "62"
+      },
+      {
+        "title": "Uells_Mister_Bletsuorsi_na_ostrove_Rempol.57360.rtf",
+        "url": "https://t.me/HW_books/190",
+        "displayTitle": "Мистер Блетсуорси на острове Рэмполь",
+        "editionGroup": "62"
+      }
+    ]
   },
   {
     "id": 24,
     "title": "Самовластие мистера Парэма",
     "category": "novels",
     "original": "The Autocracy of Mr Parham",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1930
+    "year": 1930,
+    "telegramFiles": [
+      {
+        "title": "Uells_Samovlastie_mistera_Parema.77694.fb2",
+        "url": "https://t.me/HW_books/131",
+        "displayTitle": "Самовластие мистера Парэма",
+        "editionGroup": "131"
+      },
+      {
+        "title": "Uells_Samovlastie_mistera_Parema.77694.rtf",
+        "url": "https://t.me/HW_books/100",
+        "displayTitle": "Самовластие мистера Парэма",
+        "editionGroup": "131"
+      }
+    ]
   },
   {
     "id": 25,
     "title": "Белпингтон Блепский",
     "category": "novels",
     "original": "The Bulpington of Blup",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1932
+    "year": 1932,
+    "telegramFiles": [
+      {
+        "title": "Uells_Belpington_Blepskiy.57327.fb2",
+        "url": "https://t.me/HW_books/35",
+        "displayTitle": "Бэлпингтон Блэпский",
+        "editionGroup": "35"
+      },
+      {
+        "title": "Uells_Belpington_Blepskiy.57327.rtf",
+        "url": "https://t.me/HW_books/115",
+        "displayTitle": "Бэлпингтон Блэпский",
+        "editionGroup": "35"
+      }
+    ],
+    "aliases": [
+      "Бэлпингтон Блэпский"
+    ]
   },
   {
     "id": 26,
     "title": "Кстати о Долорес",
     "category": "novels",
     "original": "Apropos of Dolores",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1938
+    "year": 1938,
+    "telegramFiles": [
+      {
+        "title": "Uells_Kstati_o_Dolores.57357.fb2",
+        "url": "https://t.me/HW_books/54",
+        "displayTitle": "Кстати о Долорес",
+        "editionGroup": "54"
+      },
+      {
+        "title": "Uells_Kstati_o_Dolores.57357.rtf",
+        "url": "https://t.me/HW_books/167",
+        "displayTitle": "Кстати о Долорес",
+        "editionGroup": "54"
+      }
+    ]
   },
   {
     "id": 27,
     "title": "Необходима осторожность",
     "category": "novels",
     "original": "You Can't Be Too Careful",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
-    "year": 1941
+    "year": 1941,
+    "telegramFiles": [
+      {
+        "title": "Uells_Neobhodima_ostorozhnost.57363.fb2",
+        "url": "https://t.me/HW_books/74",
+        "displayTitle": "Необходима осторожность",
+        "editionGroup": "74"
+      },
+      {
+        "title": "Uells_Neobhodima_ostorozhnost.57363.rtf",
+        "url": "https://t.me/HW_books/223",
+        "displayTitle": "Необходима осторожность",
+        "editionGroup": "74"
+      }
+    ]
   },
   {
     "id": 28,
     "title": "Армагеддон",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Armageddon.151184.fb2",
+        "url": "https://t.me/HW_books/33",
+        "displayTitle": "Армагеддон",
+        "editionGroup": "33"
+      },
+      {
+        "title": "Uells_Armageddon.151184.rtf",
+        "url": "https://t.me/HW_books/226",
+        "displayTitle": "Армагеддон",
+        "editionGroup": "33"
+      }
+    ]
   },
   {
     "id": 29,
     "title": "Бабочка",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Babochka.151185.fb2",
+        "url": "https://t.me/HW_books/34",
+        "displayTitle": "Бабочка",
+        "editionGroup": "34"
+      },
+      {
+        "title": "Uells_Babochka.151185.rtf",
+        "url": "https://t.me/HW_books/233",
+        "displayTitle": "Бабочка",
+        "editionGroup": "34"
+      }
+    ]
   },
   {
     "id": 30,
     "title": "Бог Динамо",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Bog_Dinamo.57329.fb2",
+        "url": "https://t.me/HW_books/88",
+        "displayTitle": "Бог Динамо",
+        "editionGroup": "88"
+      },
+      {
+        "title": "Uells_Bog_Dinamo.57329.rtf",
+        "url": "https://t.me/HW_books/124",
+        "displayTitle": "Бог Динамо",
+        "editionGroup": "88"
+      }
+    ]
   },
   {
     "id": 31,
     "title": "Большой жаворонок",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Bolshoy_zhavoronok.151181.fb2",
+        "url": "https://t.me/HW_books/91",
+        "displayTitle": "Большой жаворонок",
+        "editionGroup": "91"
+      }
+    ]
   },
   {
     "id": 32,
     "title": "Человек, который делал алмазы",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Chelovek_kotoryiy_delal_almazyi.57333.fb2",
+        "url": "https://t.me/HW_books/93",
+        "displayTitle": "Человек, который делал алмазы",
+        "editionGroup": "93"
+      },
+      {
+        "title": "Uells_Chelovek_kotoryiy_delal_almazyi.57333.rtf",
+        "url": "https://t.me/HW_books/135",
+        "displayTitle": "Человек, который делал алмазы",
+        "editionGroup": "93"
+      }
+    ]
   },
   {
     "id": 33,
     "title": "Чудотворец",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Chudotvorets.151182.fb2",
+        "url": "https://t.me/HW_books/78",
+        "displayTitle": "Чудотворец",
+        "editionGroup": "78"
+      }
+    ]
   },
   {
     "id": 34,
     "title": "Долина пауков",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "aliases": [
       "Паучья долина"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Dolina_paukov.61865.fb2",
+        "url": "https://t.me/HW_books/81",
+        "displayTitle": "Долина пауков",
+        "editionGroup": "81"
+      },
+      {
+        "title": "Uells_Dolina_paukov.61865.rtf",
+        "url": "https://t.me/HW_books/150",
+        "displayTitle": "Долина пауков",
+        "editionGroup": "81"
+      },
+      {
+        "title": "Uells_Pauchya_dolina.151189.fb2",
+        "url": "https://t.me/HW_books/108",
+        "displayTitle": "Паучья долина",
+        "editionGroup": "108"
+      },
+      {
+        "title": "Uells_Pauchya_dolina.151189.rtf",
+        "url": "https://t.me/HW_books/188",
+        "displayTitle": "Паучья долина",
+        "editionGroup": "108"
+      }
     ]
   },
   {
@@ -383,242 +904,588 @@
     "title": "Дверь в стене",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Dver_v_stene.151183.fb2",
+        "url": "https://t.me/HW_books/82",
+        "displayTitle": "Дверь в стене",
+        "editionGroup": "82"
+      },
+      {
+        "title": "Uells_Dver_v_stene.151183.rtf",
+        "url": "https://t.me/HW_books/152",
+        "displayTitle": "Дверь в стене",
+        "editionGroup": "82"
+      }
+    ]
   },
   {
     "id": 36,
     "title": "Это было в каменном веке",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Eto_byilo_v_kamennom_veke.57341.fb2",
+        "url": "https://t.me/HW_books/84",
+        "displayTitle": "Это было в каменном веке",
+        "editionGroup": "84"
+      },
+      {
+        "title": "Uells_Eto_byilo_v_kamennom_veke.57341.rtf",
+        "url": "https://t.me/HW_books/156",
+        "displayTitle": "Это было в каменном веке",
+        "editionGroup": "84"
+      }
+    ]
   },
   {
     "id": 37,
     "title": "Филмер",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Filmer.57342.fb2",
+        "url": "https://t.me/HW_books/85",
+        "displayTitle": "Филмер",
+        "editionGroup": "85"
+      },
+      {
+        "title": "Uells_Filmer.57342.rtf",
+        "url": "https://t.me/HW_books/158",
+        "displayTitle": "Филмер",
+        "editionGroup": "85"
+      }
+    ]
   },
   {
     "id": 38,
     "title": "Хрустальное яйцо",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Hrustalnoe_yaytso.57343.fb2",
+        "url": "https://t.me/HW_books/86",
+        "displayTitle": "Хрустальное яйцо",
+        "editionGroup": "86"
+      },
+      {
+        "title": "Uells_Hrustalnoe_yaytso.57343.rtf",
+        "url": "https://t.me/HW_books/159",
+        "displayTitle": "Хрустальное яйцо",
+        "editionGroup": "86"
+      }
+    ]
   },
   {
     "id": 39,
     "title": "Игрок в крокет",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Igrok_v_kroket.57344.fb2",
+        "url": "https://t.me/HW_books/37",
+        "displayTitle": "Игрок в крокет",
+        "editionGroup": "37"
+      },
+      {
+        "title": "Uells_Igrok_v_kroket.57344.rtf",
+        "url": "https://t.me/HW_books/144",
+        "displayTitle": "Игрок в крокет",
+        "editionGroup": "37"
+      }
+    ]
   },
   {
     "id": 40,
     "title": "Искушение Херрингея",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Iskushenie_Herringeya.57345.fb2",
+        "url": "https://t.me/HW_books/38",
+        "displayTitle": "Искушение Хэррингея",
+        "editionGroup": "38"
+      },
+      {
+        "title": "Uells_Iskushenie_Herringeya.57345.rtf",
+        "url": "https://t.me/HW_books/146",
+        "displayTitle": "Искушение Хэррингея",
+        "editionGroup": "38"
+      }
+    ],
+    "aliases": [
+      "Искушение Хэррингея"
+    ]
   },
   {
     "id": 41,
     "title": "История двадцатого века",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Istoriya_dvadtsatogo_veka.151187.fb2",
+        "url": "https://t.me/HW_books/40",
+        "displayTitle": "История двадцатого века",
+        "editionGroup": "40"
+      }
+    ]
   },
   {
     "id": 42,
     "title": "История покойного мистера Элвешема",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Istoriya_pokoynogo_mistera_Elveshema.57349.fb2",
+        "url": "https://t.me/HW_books/43",
+        "displayTitle": "История покойного мистера Элвешема",
+        "editionGroup": "43"
+      },
+      {
+        "title": "Uells_Istoriya_pokoynogo_mistera_Elveshema.57349.rtf",
+        "url": "https://t.me/HW_books/154",
+        "displayTitle": "История покойного мистера Элвешема",
+        "editionGroup": "43"
+      }
+    ]
   },
   {
     "id": 43,
     "title": "Каникулы мистера Ледбеттера",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Kanikulyi_mistera_Ledbettera.57350.fb2",
+        "url": "https://t.me/HW_books/44",
+        "displayTitle": "Каникулы мистера Ледбеттера",
+        "editionGroup": "44"
+      },
+      {
+        "title": "Uells_Kanikulyi_mistera_Ledbettera.57350.rtf",
+        "url": "https://t.me/HW_books/155",
+        "displayTitle": "Каникулы мистера Ледбеттера",
+        "editionGroup": "44"
+      }
+    ]
   },
   {
     "id": 44,
     "title": "Клад мистера Бришера",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Klad_mistera_Brishera.57352.fb2",
+        "url": "https://t.me/HW_books/46",
+        "displayTitle": "Клад мистера Бришера",
+        "editionGroup": "46"
+      },
+      {
+        "title": "Uells_Klad_mistera_Brishera.57352.rtf",
+        "url": "https://t.me/HW_books/160",
+        "displayTitle": "Клад мистера Бришера",
+        "editionGroup": "46"
+      }
+    ]
   },
   {
     "id": 45,
     "title": "Кланг-утанг острова Борнео",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Klang-utang_ostrova_Borneo.61867.fb2",
+        "url": "https://t.me/HW_books/47",
+        "displayTitle": "Кланг-утанг острова Борнео",
+        "editionGroup": "47"
+      },
+      {
+        "title": "Uells_Klang-utang_ostrova_Borneo.61867.rtf",
+        "url": "https://t.me/HW_books/162",
+        "displayTitle": "Кланг-утанг острова Борнео",
+        "editionGroup": "47"
+      }
+    ]
   },
   {
     "id": 46,
     "title": "Красный гриб",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Krasnyiy_grib.57356.fb2",
+        "url": "https://t.me/HW_books/52",
+        "displayTitle": "Красный гриб",
+        "editionGroup": "52"
+      },
+      {
+        "title": "Uells_Krasnyiy_grib.57356.rtf",
+        "url": "https://t.me/HW_books/166",
+        "displayTitle": "Красный гриб",
+        "editionGroup": "52"
+      }
+    ]
   },
   {
     "id": 47,
     "title": "Мистер Скелмерсдейл в стране фей",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Mister_Skelmersdeyl_v_strane_fey.57361.fb2",
+        "url": "https://t.me/HW_books/68",
+        "displayTitle": "Мистер Скелмерсдейл в стране фей",
+        "editionGroup": "68"
+      },
+      {
+        "title": "Uells_Mister_Skelmersdeyl_v_strane_fey.57361.rtf",
+        "url": "https://t.me/HW_books/173",
+        "displayTitle": "Мистер Скелмерсдейл в стране фей",
+        "editionGroup": "68"
+      }
+    ]
   },
   {
     "id": 48,
     "title": "Морские пираты",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Morskie_piratyi.57362.fb2",
+        "url": "https://t.me/HW_books/71",
+        "displayTitle": "Морские пираты",
+        "editionGroup": "71"
+      },
+      {
+        "title": "Uells_Morskie_piratyi.57362.rtf",
+        "url": "https://t.me/HW_books/201",
+        "displayTitle": "Морские пираты",
+        "editionGroup": "71"
+      }
+    ]
   },
   {
     "id": 49,
     "title": "Неопытное привидение",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Neopyitnoe_prividenie.151194.fb2",
+        "url": "https://t.me/HW_books/75",
+        "displayTitle": "Неопытное привидение",
+        "editionGroup": "75"
+      },
+      {
+        "title": "Uells_Neopyitnoe_prividenie.151194.rtf",
+        "url": "https://t.me/HW_books/231",
+        "displayTitle": "Неопытное привидение",
+        "editionGroup": "75"
+      }
+    ]
   },
   {
     "id": 50,
     "title": "Новейший ускоритель",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Noveyshiy_uskoritel.57365.fb2",
+        "url": "https://t.me/HW_books/51",
+        "displayTitle": "Новейший ускоритель",
+        "editionGroup": "51"
+      },
+      {
+        "title": "Uells_Noveyshiy_uskoritel.57365.rtf",
+        "url": "https://t.me/HW_books/242",
+        "displayTitle": "Новейший ускоритель",
+        "editionGroup": "51"
+      }
+    ]
   },
   {
     "id": 51,
     "title": "Ограбление в Хэммерпонд-парке",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Ograblenie_v_Hemmerpond-parke.57368.fb2",
+        "url": "https://t.me/HW_books/65",
+        "displayTitle": "Ограбление в Хэммерпонд-парке",
+        "editionGroup": "65"
+      },
+      {
+        "title": "Uells_Ograblenie_v_Hemmerpond-parke.57368.rtf",
+        "url": "https://t.me/HW_books/235",
+        "displayTitle": "Ограбление в Хэммерпонд-парке",
+        "editionGroup": "65"
+      }
+    ]
   },
   {
     "id": 52,
     "title": "Остров Эпиорниса",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Ostrov_Epiornisa.57370.fb2",
+        "url": "https://t.me/HW_books/103",
+        "displayTitle": "Остров Эпиорниса",
+        "editionGroup": "103"
+      },
+      {
+        "title": "Uells_Ostrov_Epiornisa.57370.rtf",
+        "url": "https://t.me/HW_books/241",
+        "displayTitle": "Остров Эпиорниса",
+        "editionGroup": "103"
+      }
+    ]
   },
   {
     "id": 53,
     "title": "Похищенная бацилла",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Pohischennaya_batsilla.57374.fb2",
+        "url": "https://t.me/HW_books/114",
+        "displayTitle": "Похищенная бацилла",
+        "editionGroup": "114"
+      },
+      {
+        "title": "Uells_Pohischennaya_batsilla.57374.rtf",
+        "url": "https://t.me/HW_books/212",
+        "displayTitle": "Похищенная бацилла",
+        "editionGroup": "114"
+      }
+    ]
   },
   {
     "id": 54,
     "title": "Потерянное наследство",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Poteryannoe_nasledstvo.57376.fb2",
+        "url": "https://t.me/HW_books/119",
+        "displayTitle": "Потерянное наследство",
+        "editionGroup": "119"
+      },
+      {
+        "title": "Uells_Poteryannoe_nasledstvo.57376.rtf",
+        "url": "https://t.me/HW_books/219",
+        "displayTitle": "Потерянное наследство",
+        "editionGroup": "119"
+      }
+    ]
   },
   {
     "id": 55,
     "title": "Правда о Пайкрафте",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Pravda_o_Paykrafte.57377.fb2",
+        "url": "https://t.me/HW_books/123",
+        "displayTitle": "Правда о Пайкрафте",
+        "editionGroup": "123"
+      },
+      {
+        "title": "Uells_Pravda_o_Paykrafte.57377.rtf",
+        "url": "https://t.me/HW_books/227",
+        "displayTitle": "Правда о Пайкрафте",
+        "editionGroup": "123"
+      }
+    ]
   },
   {
     "id": 56,
     "title": "Препарат под микроскопом",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Preparat_pod_mikroskopom.57378.fb2",
+        "url": "https://t.me/HW_books/117",
+        "displayTitle": "Препарат под микроскопом",
+        "editionGroup": "117"
+      },
+      {
+        "title": "Uells_Preparat_pod_mikroskopom.57378.rtf",
+        "url": "https://t.me/HW_books/193",
+        "displayTitle": "Препарат под микроскопом",
+        "editionGroup": "117"
+      }
+    ]
   },
   {
     "id": 57,
     "title": "Рассказ о XX веке",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Rasskaz_o_XX_veke.57379.fb2",
+        "url": "https://t.me/HW_books/126",
+        "displayTitle": "Рассказ о XX веке",
+        "editionGroup": "126"
+      },
+      {
+        "title": "Uells_Rasskaz_o_XX_veke.57379.rtf",
+        "url": "https://t.me/HW_books/211",
+        "displayTitle": "Рассказ о XX веке",
+        "editionGroup": "126"
+      }
+    ]
   },
   {
     "id": 58,
     "title": "Род ди Сорно",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "aliases": [
-      "Рукопись, найденная в картонке"
+      "Рукопись, найденная в картонке",
+      "Род ди Сорно (Рукопись, найденная в картонке)"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Rod_di_Sorno_Rukopis_naydennaya_v_kartonke_.57381.fb2",
+        "url": "https://t.me/HW_books/116",
+        "displayTitle": "Род ди Сорно (Рукопись, найденная в картонке)",
+        "editionGroup": "116"
+      },
+      {
+        "title": "Uells_Rod_di_Sorno_Rukopis_naydennaya_v_kartonke_.57381.rtf",
+        "url": "https://t.me/HW_books/232",
+        "displayTitle": "Род ди Сорно (Рукопись, найденная в картонке)",
+        "editionGroup": "116"
+      },
+      {
+        "title": "Uells_Rod_di_Sorno.118983.fb2",
+        "url": "https://t.me/HW_books/132",
+        "displayTitle": "Род ди Сорно",
+        "editionGroup": "132"
+      },
+      {
+        "title": "Uells_Rod_di_Sorno.118983.rtf",
+        "url": "https://t.me/HW_books/225",
+        "displayTitle": "Род ди Сорно",
+        "editionGroup": "132"
+      }
     ]
   },
   {
@@ -626,32 +1493,86 @@
     "title": "Сокровище в лесу",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Sokrovische_v_lesu.57384.fb2",
+        "url": "https://t.me/HW_books/134",
+        "displayTitle": "Сокровище в лесу",
+        "editionGroup": "134"
+      },
+      {
+        "title": "Uells_Sokrovische_v_lesu.57384.rtf",
+        "url": "https://t.me/HW_books/101",
+        "displayTitle": "Сокровище в лесу",
+        "editionGroup": "134"
+      }
+    ]
   },
   {
     "id": 60,
     "title": "Страна слепых",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Strana_Slepyih.57389.fb2",
+        "url": "https://t.me/HW_books/10",
+        "displayTitle": "Страна слепых",
+        "editionGroup": "10"
+      },
+      {
+        "title": "Uells_Strana_Slepyih.57389.rtf",
+        "url": "https://t.me/HW_books/202",
+        "displayTitle": "Страна слепых",
+        "editionGroup": "10"
+      }
+    ]
   },
   {
     "id": 61,
     "title": "Странная орхидея",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "aliases": [
       "Цветение необыкновенной орхидеи"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Tsvetenie_neobyiknovennoy_orhidei.57338.fb2",
+        "url": "https://t.me/HW_books/7",
+        "displayTitle": "Цветение необыкновенной орхидеи",
+        "editionGroup": "7"
+      },
+      {
+        "title": "Uells_Tsvetenie_neobyiknovennoy_orhidei.57338.rtf",
+        "url": "https://t.me/HW_books/191",
+        "displayTitle": "Цветение необыкновенной орхидеи",
+        "editionGroup": "7"
+      },
+      {
+        "title": "Uells_Strannaya_orhideya.57390.fb2",
+        "url": "https://t.me/HW_books/12",
+        "displayTitle": "Странная орхидея",
+        "editionGroup": "12"
+      },
+      {
+        "title": "Uells_Strannaya_orhideya.57390.rtf",
+        "url": "https://t.me/HW_books/209",
+        "displayTitle": "Странная орхидея",
+        "editionGroup": "12"
+      }
     ]
   },
   {
@@ -659,272 +1580,671 @@
     "title": "Страусы с молотка",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Strausyi_s_molotka.57391.fb2",
+        "url": "https://t.me/HW_books/14",
+        "displayTitle": "Страусы с молотка",
+        "editionGroup": "14"
+      },
+      {
+        "title": "Uells_Strausyi_s_molotka.57391.rtf",
+        "url": "https://t.me/HW_books/218",
+        "displayTitle": "Страусы с молотка",
+        "editionGroup": "14"
+      }
+    ]
   },
   {
     "id": 63,
     "title": "Торжество чучельника",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Torzhestvo_chuchelnika.57395.fb2",
+        "url": "https://t.me/HW_books/23",
+        "displayTitle": "Торжество чучельника",
+        "editionGroup": "23"
+      },
+      {
+        "title": "Uells_Torzhestvo_chuchelnika.57395.rtf",
+        "url": "https://t.me/HW_books/175",
+        "displayTitle": "Торжество чучельника",
+        "editionGroup": "23"
+      }
+    ]
   },
   {
     "id": 64,
     "title": "Царство муравьёв",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Tsarstvo_muravev.57331.fb2",
+        "url": "https://t.me/HW_books/25",
+        "displayTitle": "Царство муравьёв",
+        "editionGroup": "25"
+      },
+      {
+        "title": "Uells_Tsarstvo_muravev.57331.rtf",
+        "url": "https://t.me/HW_books/182",
+        "displayTitle": "Царство муравьёв",
+        "editionGroup": "25"
+      }
+    ]
   },
   {
     "id": 65,
     "title": "В бездне",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_V_bezdne.57396.fb2",
+        "url": "https://t.me/HW_books/9",
+        "displayTitle": "В бездне",
+        "editionGroup": "9"
+      },
+      {
+        "title": "Uells_V_bezdne.57396.rtf",
+        "url": "https://t.me/HW_books/198",
+        "displayTitle": "В бездне",
+        "editionGroup": "9"
+      }
+    ]
   },
   {
     "id": 66,
     "title": "В обсерватории Аву",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_V_observatorii_Avu.57398.fb2",
+        "url": "https://t.me/HW_books/13",
+        "displayTitle": "В обсерватории Аву",
+        "editionGroup": "13"
+      },
+      {
+        "title": "Uells_V_observatorii_Avu.57398.rtf",
+        "url": "https://t.me/HW_books/210",
+        "displayTitle": "В обсерватории Аву",
+        "editionGroup": "13"
+      }
+    ]
   },
   {
     "id": 67,
     "title": "Видение Страшного суда",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Videnie_Strashnogo_suda.57400.fb2",
+        "url": "https://t.me/HW_books/19",
+        "displayTitle": "Видение Страшного суда",
+        "editionGroup": "19"
+      },
+      {
+        "title": "Uells_Videnie_Strashnogo_suda.57400.rtf",
+        "url": "https://t.me/HW_books/228",
+        "displayTitle": "Видение Страшного суда",
+        "editionGroup": "19"
+      }
+    ]
   },
   {
     "id": 68,
     "title": "Волшебная лавка",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Volshebnaya_lavka.57403.fb2",
+        "url": "https://t.me/HW_books/21",
+        "displayTitle": "Волшебная лавка",
+        "editionGroup": "21"
+      },
+      {
+        "title": "Uells_Volshebnaya_lavka.57403.rtf",
+        "url": "https://t.me/HW_books/170",
+        "displayTitle": "Волшебная лавка",
+        "editionGroup": "21"
+      }
+    ]
   },
   {
     "id": 69,
     "title": "Яблоко",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Yabloko.61866.fb2",
+        "url": "https://t.me/HW_books/27",
+        "displayTitle": "Яблоко",
+        "editionGroup": "27"
+      },
+      {
+        "title": "Uells_Yabloko.61866.rtf",
+        "url": "https://t.me/HW_books/194",
+        "displayTitle": "Яблоко",
+        "editionGroup": "27"
+      }
+    ]
   },
   {
     "id": 70,
     "title": "Замечательный случай с глазами Дэвидсона",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Zamechatelnyiy_sluchay_s_glazami_Devidsona.151196.fb2",
+        "url": "https://t.me/HW_books/28",
+        "displayTitle": "Замечательный случай с глазами Дэвидсона",
+        "editionGroup": "28"
+      }
+    ]
   },
   {
     "id": 71,
     "title": "Звезда",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Zvezda.57406.fb2",
+        "url": "https://t.me/HW_books/30",
+        "displayTitle": "Звезда",
+        "editionGroup": "30"
+      },
+      {
+        "title": "Uells_Zvezda.57406.rtf",
+        "url": "https://t.me/HW_books/206",
+        "displayTitle": "Звезда",
+        "editionGroup": "30"
+      }
+    ]
   },
   {
     "id": 72,
-    "title": "Рождённые звёздами (отрывок)",
+    "title": "Рождённые звёздами",
     "category": "stories",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Rozhdennyie_zvezdami.118984.fb2",
+        "url": "https://t.me/HW_books/125",
+        "displayTitle": "Рождённые звёздами",
+        "editionGroup": "125"
+      },
+      {
+        "title": "Uells_Rozhdennyie_zvezdami.118984.rtf",
+        "url": "https://t.me/HW_books/98",
+        "displayTitle": "Рождённые звёздами",
+        "editionGroup": "125"
+      },
+      {
+        "title": "Uells_Rozhdyonnyie_zvyozdami_otryivok_iz_romana_.61870.fb2",
+        "url": "https://t.me/HW_books/128",
+        "displayTitle": "Рождённые звёздами (отрывок из романа)",
+        "editionGroup": "128"
+      },
+      {
+        "title": "Uells_Rozhdyonnyie_zvyozdami_otryivok_iz_romana_.61870.rtf",
+        "url": "https://t.me/HW_books/99",
+        "displayTitle": "Рождённые звёздами (отрывок из романа)",
+        "editionGroup": "128"
+      }
+    ],
+    "aliases": [
+      "Рождённые звёздами (отрывок из романа)"
+    ]
   },
   {
     "id": 73,
     "title": "Бог Доллар",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Bog_Dollar.77696.fb2",
+        "url": "https://t.me/HW_books/89",
+        "displayTitle": "Бог Доллар",
+        "editionGroup": "89"
+      },
+      {
+        "title": "Uells_Bog_Dollar.77696.rtf",
+        "url": "https://t.me/HW_books/127",
+        "displayTitle": "Бог Доллар",
+        "editionGroup": "89"
+      }
+    ]
   },
   {
     "id": 74,
     "title": "Болезнь парламентов",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Bolezn_parlamentov.77695.fb2",
+        "url": "https://t.me/HW_books/90",
+        "displayTitle": "Болезнь парламентов",
+        "editionGroup": "90"
+      },
+      {
+        "title": "Uells_Bolezn_parlamentov.77695.rtf",
+        "url": "https://t.me/HW_books/130",
+        "displayTitle": "Болезнь парламентов",
+        "editionGroup": "90"
+      }
+    ]
   },
   {
     "id": 75,
     "title": "Что едят писатели",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Chto_edyat_pisateli.151186.fb2",
+        "url": "https://t.me/HW_books/95",
+        "displayTitle": "Что едят писатели",
+        "editionGroup": "95"
+      },
+      {
+        "title": "Uells_Chto_edyat_pisateli.151186.rtf",
+        "url": "https://t.me/HW_books/139",
+        "displayTitle": "Что едят писатели",
+        "editionGroup": "95"
+      }
+    ]
   },
   {
     "id": 76,
     "title": "Что означает для человечества прочный мир",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Chto_oznachaet_dlya_chelovechestva_prochnyiy_mir.77706.fb2",
+        "url": "https://t.me/HW_books/96",
+        "displayTitle": "Что означает для человечества прочный мир",
+        "editionGroup": "96"
+      },
+      {
+        "title": "Uells_Chto_oznachaet_dlya_chelovechestva_prochnyiy_mir.77706.rtf",
+        "url": "https://t.me/HW_books/142",
+        "displayTitle": "Что означает для человечества прочный мир",
+        "editionGroup": "96"
+      }
+    ]
   },
   {
     "id": 77,
     "title": "Демократия в заплатах",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Demokratiya_v_zaplatah.77700.fb2",
+        "url": "https://t.me/HW_books/79",
+        "displayTitle": "Демократия в заплатах",
+        "editionGroup": "79"
+      },
+      {
+        "title": "Uells_Demokratiya_v_zaplatah.77700.rtf",
+        "url": "https://t.me/HW_books/145",
+        "displayTitle": "Демократия в заплатах",
+        "editionGroup": "79"
+      }
+    ]
   },
   {
     "id": 78,
     "title": "Джимми — пучеглазый бог",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Dzhimmi_-_pucheglazyiy_bog.77698.fb2",
+        "url": "https://t.me/HW_books/83",
+        "displayTitle": "Джимми — пучеглазый бог",
+        "editionGroup": "83"
+      },
+      {
+        "title": "Uells_Dzhimmi_-_pucheglazyiy_bog.77698.rtf",
+        "url": "https://t.me/HW_books/153",
+        "displayTitle": "Джимми — пучеглазый бог",
+        "editionGroup": "83"
+      }
+    ]
   },
   {
     "id": 79,
     "title": "Идеальный гражданин",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Idealnyiy_grazhdanin.77691.fb2",
+        "url": "https://t.me/HW_books/87",
+        "displayTitle": "Идеальный гражданин",
+        "editionGroup": "87"
+      },
+      {
+        "title": "Uells_Idealnyiy_grazhdanin.77691.rtf",
+        "url": "https://t.me/HW_books/161",
+        "displayTitle": "Идеальный гражданин",
+        "editionGroup": "87"
+      }
+    ]
   },
   {
     "id": 80,
     "title": "Испанская загадка",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Ispanskaya_zagadka.77690.fb2",
+        "url": "https://t.me/HW_books/39",
+        "displayTitle": "Испанская загадка",
+        "editionGroup": "39"
+      },
+      {
+        "title": "Uells_Ispanskaya_zagadka.77690.rtf",
+        "url": "https://t.me/HW_books/148",
+        "displayTitle": "Испанская загадка",
+        "editionGroup": "39"
+      }
+    ]
   },
   {
     "id": 81,
     "title": "Наука и мировое общественное мнение",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Nauka_i_mirovoe_obschestvennoe_mnenie.77674.fb2",
+        "url": "https://t.me/HW_books/72",
+        "displayTitle": "Наука и мировое общественное мнение",
+        "editionGroup": "72"
+      },
+      {
+        "title": "Uells_Nauka_i_mirovoe_obschestvennoe_mnenie.77674.rtf",
+        "url": "https://t.me/HW_books/208",
+        "displayTitle": "Наука и мировое общественное мнение",
+        "editionGroup": "72"
+      }
+    ]
   },
   {
     "id": 82,
     "title": "Мистер Лайонс защищает от моих «нападок» Гитлера",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Mister_Layons_zaschischaet_ot_moih_napadok_Gitlera_77688.fb2",
+        "url": "https://t.me/HW_books/67",
+        "displayTitle": "Мистер Лайонс защищает от моих «нападок» Гитлера",
+        "editionGroup": "67"
+      },
+      {
+        "title": "Uells_Mister_Layons_zaschischaet_ot_moih_napadok_Gitlera_77688.rtf",
+        "url": "https://t.me/HW_books/195",
+        "displayTitle": "Мистер Лайонс защищает от моих «нападок» Гитлера",
+        "editionGroup": "67"
+      }
+    ]
   },
   {
     "id": 83,
     "title": "Неизвестный солдат Великой войны",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Neizvestnyiy_soldat_Velikoy_voynyi.77673.fb2",
+        "url": "https://t.me/HW_books/73",
+        "displayTitle": "Неизвестный солдат Великой войны",
+        "editionGroup": "73"
+      },
+      {
+        "title": "Uells_Neizvestnyiy_soldat_Velikoy_voynyi.77673.rtf",
+        "url": "https://t.me/HW_books/215",
+        "displayTitle": "Неизвестный солдат Великой войны",
+        "editionGroup": "73"
+      }
+    ]
   },
   {
     "id": 84,
     "title": "Неприглядная сторона Америки",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Nepriglyadnaya_storona_Ameriki.77672.fb2",
+        "url": "https://t.me/HW_books/76",
+        "displayTitle": "Неприглядная сторона Америки",
+        "editionGroup": "76"
+      },
+      {
+        "title": "Uells_Nepriglyadnaya_storona_Ameriki.77672.rtf",
+        "url": "https://t.me/HW_books/238",
+        "displayTitle": "Неприглядная сторона Америки",
+        "editionGroup": "76"
+      }
+    ]
   },
   {
     "id": 85,
     "title": "О Честертоне и Беллоке",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_O_Chestertone_i_Belloke.77679.fb2",
+        "url": "https://t.me/HW_books/53",
+        "displayTitle": "О Честертоне и Беллоке",
+        "editionGroup": "53"
+      },
+      {
+        "title": "Uells_O_Chestertone_i_Belloke.77679.rtf",
+        "url": "https://t.me/HW_books/177",
+        "displayTitle": "О Честертоне и Беллоке",
+        "editionGroup": "53"
+      }
+    ]
   },
   {
     "id": 86,
     "title": "О некоторых возможных открытиях",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_O_nekotoryih_vozmozhnyih_otkryitiyah.77677.fb2",
+        "url": "https://t.me/HW_books/55",
+        "displayTitle": "О некоторых возможных открытиях",
+        "editionGroup": "55"
+      },
+      {
+        "title": "Uells_O_nekotoryih_vozmozhnyih_otkryitiyah.77677.rtf",
+        "url": "https://t.me/HW_books/189",
+        "displayTitle": "О некоторых возможных открытиях",
+        "editionGroup": "55"
+      }
+    ]
   },
   {
     "id": 87,
     "title": "О сэре Томасе Море",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_O_sere_Tomase_More.77678.fb2",
+        "url": "https://t.me/HW_books/57",
+        "displayTitle": "О сэре Томасе Море",
+        "editionGroup": "57"
+      },
+      {
+        "title": "Uells_O_sere_Tomase_More.77678.rtf",
+        "url": "https://t.me/HW_books/199",
+        "displayTitle": "О сэре Томасе Море",
+        "editionGroup": "57"
+      }
+    ]
   },
   {
     "id": 88,
     "title": "Об уме и умничанье",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
     },
     "aliases": [
       "Об уме и умничанье (И, кстати, о неком Крихтоне)"
+    ],
+    "telegramFiles": [
+      {
+        "title": "Uells_Ob_ume_i_umnichane.118982.fb2",
+        "url": "https://t.me/HW_books/59",
+        "displayTitle": "Об уме и умничанье",
+        "editionGroup": "59"
+      },
+      {
+        "title": "Uells_Ob_ume_i_umnichane.118982.rtf",
+        "url": "https://t.me/HW_books/207",
+        "displayTitle": "Об уме и умничанье",
+        "editionGroup": "59"
+      },
+      {
+        "title": "Uells_Ob_ume_i_umnichane_I_kstati_o_nekom_Krihtone_.57366.fb2",
+        "url": "https://t.me/HW_books/61",
+        "displayTitle": "Об уме и умничанье (И, кстати, о неком Крихтоне)",
+        "editionGroup": "61"
+      },
+      {
+        "title": "Uells_Ob_ume_i_umnichane_I_kstati_o_nekom_Krihtone_.57366.rtf",
+        "url": "https://t.me/HW_books/214",
+        "displayTitle": "Об уме и умничанье (И, кстати, о неком Крихтоне)",
+        "editionGroup": "61"
+      }
     ]
   },
   {
@@ -932,219 +2252,589 @@
     "title": "Открытое письмо Анатолю Франсу в день его восьмидесятилетия",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Otkryitoe_pismo_Anatolyu_Fransu_v_den_ego_vosmidesyatiletiya.fb2",
+        "url": "https://t.me/HW_books/106",
+        "displayTitle": "Открытое письмо Анатолю Франсу в день его восьмидесятилетия",
+        "editionGroup": "106"
+      },
+      {
+        "title": "Uells_Otkryitoe_pismo_Anatolyu_Fransu_v_den_ego_vosmidesyatiletiya.rtf",
+        "url": "https://t.me/HW_books/179",
+        "displayTitle": "Открытое письмо Анатолю Франсу в день его восьмидесятилетия",
+        "editionGroup": "106"
+      }
+    ]
   },
   {
     "id": 90,
     "title": "Поиски квартиры как вид спорта",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Poiski_kvartiryi_kak_vid_sporta.151190.fb2",
+        "url": "https://t.me/HW_books/118",
+        "displayTitle": "Поиски квартиры как вид спорта",
+        "editionGroup": "118"
+      }
+    ]
   },
   {
     "id": 91,
     "title": "Предисловие к книге Джорджа Мийка",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Predislovie_k_knige_Dzhordzha_Miyka.77683.fb2",
+        "url": "https://t.me/HW_books/104",
+        "displayTitle": "Предисловие к книге Джорджа Мийка",
+        "editionGroup": "104"
+      },
+      {
+        "title": "Uells_Predislovie_k_knige_Dzhordzha_Miyka.77683.rtf",
+        "url": "https://t.me/HW_books/234",
+        "displayTitle": "Предисловие к книге Джорджа Мийка",
+        "editionGroup": "104"
+      }
+    ]
   },
   {
     "id": 92,
     "title": "Предисловие к «Машине времени»",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Predislovie_k_Mashine_vremeni.77687.fb2",
+        "url": "https://t.me/HW_books/107",
+        "displayTitle": "Предисловие к «Машине времени»",
+        "editionGroup": "107"
+      },
+      {
+        "title": "Uells_Predislovie_k_Mashine_vremeni.77687.rtf",
+        "url": "https://t.me/HW_books/239",
+        "displayTitle": "Предисловие к «Машине времени»",
+        "editionGroup": "107"
+      }
+    ]
   },
   {
     "id": 93,
     "title": "Предисловие к первому русскому собранию сочинений",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Predislovie_k_pervomu_russkomu_sobraniyu_sochineniy_77684.fb2",
+        "url": "https://t.me/HW_books/109",
+        "displayTitle": "Предисловие к первому русскому собранию сочинений",
+        "editionGroup": "109"
+      },
+      {
+        "title": "Uells_Predislovie_k_pervomu_russkomu_sobraniyu_sochineniy_77684.rtf",
+        "url": "https://t.me/HW_books/172",
+        "displayTitle": "Предисловие к первому русскому собранию сочинений",
+        "editionGroup": "109"
+      }
+    ]
   },
   {
     "id": 94,
     "title": "Предисловие к роману «Война в воздухе»",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Predislovie_k_romanu_Voyna_v_vozduhe.77685.fb2",
+        "url": "https://t.me/HW_books/111",
+        "displayTitle": "Предисловие к роману «Война в воздухе»",
+        "editionGroup": "111"
+      },
+      {
+        "title": "Uells_Predislovie_k_romanu_Voyna_v_vozduhe.77685.rtf",
+        "url": "https://t.me/HW_books/180",
+        "displayTitle": "Предисловие к роману «Война в воздухе»",
+        "editionGroup": "111"
+      }
+    ]
   },
   {
     "id": 95,
     "title": "Предисловие к сборнику «Семь знаменитых романов»",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Predislovie_k_sborniku_Sem_znamenityih_romanov.77686.fb2",
+        "url": "https://t.me/HW_books/113",
+        "displayTitle": "Предисловие к сборнику «Семь знаменитых романов»",
+        "editionGroup": "113"
+      },
+      {
+        "title": "Uells_Predislovie_k_sborniku_Sem_znamenityih_romanov.77686.rtf",
+        "url": "https://t.me/HW_books/185",
+        "displayTitle": "Предисловие к сборнику «Семь знаменитых романов»",
+        "editionGroup": "113"
+      }
+    ]
   },
   {
     "id": 96,
     "title": "Приключение человечества",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Priklyuchenie_chelovechestva.77682.fb2",
+        "url": "https://t.me/HW_books/122",
+        "displayTitle": "Приключение человечества",
+        "editionGroup": "122"
+      },
+      {
+        "title": "Uells_Priklyuchenie_chelovechestva.77682.rtf",
+        "url": "https://t.me/HW_books/205",
+        "displayTitle": "Приключение человечества",
+        "editionGroup": "122"
+      }
+    ]
   },
   {
     "id": 97,
     "title": "Размышления о дешевизне и тетушка Шарлотта",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Razmyishleniya_o_deshevizne_i_tetushka_Sharlotta_151191.fb2",
+        "url": "https://t.me/HW_books/129",
+        "displayTitle": "Размышления о дешевизне и тетушка Шарлотта",
+        "editionGroup": "129"
+      },
+      {
+        "title": "Uells_Razmyishleniya_o_deshevizne_i_tetushka_Sharlotta_151191.rtf",
+        "url": "https://t.me/HW_books/217",
+        "displayTitle": "Размышления о дешевизне и тетушка Шарлотта",
+        "editionGroup": "129"
+      }
+    ]
   },
   {
     "id": 98,
     "title": "Россия во мгле",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Rossiya_vo_mgle.57382.fb2",
+        "url": "https://t.me/HW_books/121",
+        "displayTitle": "Россия во мгле",
+        "editionGroup": "121"
+      },
+      {
+        "title": "Uells_Rossiya_vo_mgle.57382.rtf",
+        "url": "https://t.me/HW_books/236",
+        "displayTitle": "Россия во мгле",
+        "editionGroup": "121"
+      }
+    ]
   },
   {
     "id": 99,
     "title": "Современный роман",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Sovremennyiy_roman.77693.fb2",
+        "url": "https://t.me/HW_books/140",
+        "displayTitle": "Современный роман",
+        "editionGroup": "140"
+      },
+      {
+        "title": "Uells_Sovremennyiy_roman.77693.rtf",
+        "url": "https://t.me/HW_books/181",
+        "displayTitle": "Современный роман",
+        "editionGroup": "140"
+      }
+    ]
   },
   {
     "id": 100,
     "title": "Существа, которые живут на Марсе",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Suschestva_kotoryie_zhivut_na_Marse.151192.fb2",
+        "url": "https://t.me/HW_books/16",
+        "displayTitle": "Существа, которые живут на Марсе",
+        "editionGroup": "16"
+      },
+      {
+        "title": "Uells_Suschestva_kotoryie_zhivut_na_Marse.151192.rtf",
+        "url": "https://t.me/HW_books/224",
+        "displayTitle": "Существа, которые живут на Марсе",
+        "editionGroup": "16"
+      }
+    ]
   },
   {
     "id": 101,
     "title": "Свод проклятий",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Svod_proklyatiy.151193.fb2",
+        "url": "https://t.me/HW_books/18",
+        "displayTitle": "Свод проклятий",
+        "editionGroup": "18"
+      },
+      {
+        "title": "Uells_Svod_proklyatiy.151193.rtf",
+        "url": "https://t.me/HW_books/230",
+        "displayTitle": "Свод проклятий",
+        "editionGroup": "18"
+      }
+    ]
   },
   {
     "id": 102,
     "title": "Так называемая социологическая наука",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Tak_nazyivaemaya_sotsiologicheskaya_nauka.77692.fb2",
+        "url": "https://t.me/HW_books/20",
+        "displayTitle": "Так называемая социологическая наука",
+        "editionGroup": "20"
+      },
+      {
+        "title": "Uells_Tak_nazyivaemaya_sotsiologicheskaya_nauka.77692.rtf",
+        "url": "https://t.me/HW_books/237",
+        "displayTitle": "Так называемая социологическая наука",
+        "editionGroup": "20"
+      }
+    ]
   },
   {
     "id": 103,
     "title": "Век специализации",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Vek_spetsializatsii.77703.fb2",
+        "url": "https://t.me/HW_books/17",
+        "displayTitle": "Век специализации",
+        "editionGroup": "17"
+      },
+      {
+        "title": "Uells_Vek_spetsializatsii.77703.rtf",
+        "url": "https://t.me/HW_books/221",
+        "displayTitle": "Век специализации",
+        "editionGroup": "17"
+      }
+    ]
   },
   {
     "id": 104,
     "title": "Современная утопия",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Sovremennaya_utopiya.57386.fb2",
+        "url": "https://t.me/HW_books/138",
+        "displayTitle": "Современная утопия",
+        "editionGroup": "138"
+      },
+      {
+        "title": "Uells_Sovremennaya_utopiya.57386.rtf",
+        "url": "https://t.me/HW_books/171",
+        "displayTitle": "Современная утопия",
+        "editionGroup": "138"
+      }
+    ]
   },
   {
     "id": 105,
     "title": "История мира",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Istoriya_mira.57347.fb2",
+        "url": "https://t.me/HW_books/41",
+        "displayTitle": "История мира",
+        "editionGroup": "41"
+      },
+      {
+        "title": "Uells_Istoriya_mira.57347.rtf",
+        "url": "https://t.me/HW_books/149",
+        "displayTitle": "История мира",
+        "editionGroup": "41"
+      }
+    ]
   },
   {
     "id": 106,
     "title": "Очерки истории цивилизации",
     "category": "nonfiction",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Ocherki istorii civilizacii.html",
+        "url": "https://t.me/HW_books/77",
+        "displayTitle": "Очерки истории цивилизации",
+        "editionGroup": "77"
+      }
+    ]
   },
   {
     "id": 107,
     "title": "Король по праву",
     "category": "plays",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Korol_po_pravu.151188.fb2",
+        "url": "https://t.me/HW_books/50",
+        "displayTitle": "Король по праву",
+        "editionGroup": "50"
+      },
+      {
+        "title": "Uells_Korol_po_pravu.151188.rtf",
+        "url": "https://t.me/HW_books/165",
+        "displayTitle": "Король по праву",
+        "editionGroup": "50"
+      }
+    ]
   },
   {
     "id": 108,
     "title": "Облик грядущего (сценарий)",
     "category": "plays",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Oblik_gryaduschego_stsenariy_.57367.fb2",
+        "url": "https://t.me/HW_books/64",
+        "displayTitle": "Облик грядущего (сценарий)",
+        "editionGroup": "64"
+      },
+      {
+        "title": "Uells_Oblik_gryaduschego_stsenariy_.57367.rtf",
+        "url": "https://t.me/HW_books/229",
+        "displayTitle": "Облик грядущего (сценарий)",
+        "editionGroup": "64"
+      }
+    ]
   },
   {
     "id": 109,
     "title": "Статьи",
     "category": "collections",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Stati.57387.fb2",
+        "url": "https://t.me/HW_books/141",
+        "displayTitle": "Статьи",
+        "editionGroup": "141"
+      },
+      {
+        "title": "Uells_Stati.57387.rtf",
+        "url": "https://t.me/HW_books/187",
+        "displayTitle": "Статьи",
+        "editionGroup": "141"
+      }
+    ]
   },
   {
     "id": 110,
     "title": "Статьи — 2",
     "category": "collections",
     "original": "",
-    "available": false,
+    "available": true,
     "rights": {
       "status": "pending"
-    }
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Stati_-_2.57388.fb2",
+        "url": "https://t.me/HW_books/8",
+        "displayTitle": "Статьи — 2",
+        "editionGroup": "8"
+      },
+      {
+        "title": "Uells_Stati_-_2.57388.rtf",
+        "url": "https://t.me/HW_books/196",
+        "displayTitle": "Статьи — 2",
+        "editionGroup": "8"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Облик грядущего",
+    "category": "novels",
+    "original": "The Shape of Things to Come",
+    "available": true,
+    "rights": {
+      "status": "pending"
+    },
+    "year": 1933,
+    "telegramFiles": [
+      {
+        "title": "Uells_Oblik_gryaduschego.118985.fb2",
+        "url": "https://t.me/HW_books/63",
+        "displayTitle": "Облик грядущего",
+        "editionGroup": "63"
+      },
+      {
+        "title": "Uells_Oblik_gryaduschego.118985.rtf",
+        "url": "https://t.me/HW_books/222",
+        "displayTitle": "Облик грядущего",
+        "editionGroup": "63"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Докладом «Яд, именуемый историей» путешественник снова…",
+    "category": "nonfiction",
+    "original": "",
+    "available": true,
+    "rights": {
+      "status": "pending"
+    },
+    "telegramFiles": [
+      {
+        "title": "Uells_Dokladom_Yad_imenuemyiy_istoriey_puteshestvennik_snova_77699.fb2",
+        "url": "https://t.me/HW_books/80",
+        "displayTitle": "Докладом «Яд, именуемый историей» путешественник снова…",
+        "editionGroup": "80"
+      },
+      {
+        "title": "Uells_Dokladom_Yad_imenuemyiy_istoriey_puteshestvennik_snova_77699.rtf",
+        "url": "https://t.me/HW_books/147",
+        "displayTitle": "Докладом «Яд, именуемый историей» путешественник снова…",
+        "editionGroup": "80"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Фата-моргана 2 (Фантастические рассказы и повести)",
+    "category": "collections",
+    "original": "",
+    "available": true,
+    "rights": {
+      "status": "pending"
+    },
+    "description": "Многоавторская антология, включающая произведение Герберта Уэллса. Содержит также произведения других авторов.",
+    "telegramFiles": [
+      {
+        "title": "Aldani_Fata-Morgana_2_Fata-Morgana_N2.132583.fb2",
+        "url": "https://t.me/HW_books/31",
+        "displayTitle": "Фата-моргана 2 (Фантастические рассказы и повести)",
+        "editionGroup": "31"
+      },
+      {
+        "title": "Aldani_Fata-Morgana_2_Fata-Morgana_N2.132583.rtf",
+        "url": "https://t.me/HW_books/213",
+        "displayTitle": "Фата-моргана 2 (Фантастические рассказы и повести)",
+        "editionGroup": "31"
+      }
+    ]
   }
 ]
