@@ -1,0 +1,2362 @@
+{
+  "7": {
+    "file": "data/editions/7.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/7",
+    "sourceFilename": "Uells_Tsvetenie_neobyiknovennoy_orhidei.57338.fb2",
+    "size": 18260,
+    "sha256": "3b5bb9e1a4f5e43b71fc1f2f2026f03828107a367e3655095e2234610752a4f7",
+    "gitBlobSha": "1254f68d2a6e62b106f741b1284dee8df4024e86"
+  },
+  "8": {
+    "file": "data/editions/8.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/8",
+    "sourceFilename": "Uells_Stati_-_2.57388.fb2",
+    "size": 162238,
+    "sha256": "97693fe63a8f17f6910fa0a513ad32d4db3d2e612cc43aed9d6e04eebc8597ec",
+    "gitBlobSha": "85a6fe83032d73df36f2ccd742cc35a1e53acf2f"
+  },
+  "9": {
+    "file": "data/editions/9.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/9",
+    "sourceFilename": "Uells_V_bezdne.57396.fb2",
+    "size": 33137,
+    "sha256": "1c2346079c6d3b937b0d96be6eb7cd30e24ae37ac3b564fb1a37e4d853f7bd74",
+    "gitBlobSha": "d8b6ab1f09a5a84718e9a02b852a2764cdfd6662"
+  },
+  "10": {
+    "file": "data/editions/10.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/10",
+    "sourceFilename": "Uells_Strana_Slepyih.57389.fb2",
+    "size": 52633,
+    "sha256": "d0f5487a855204479172c950e32afb90b85cbd897c0d718ff6b74e55a3815436",
+    "gitBlobSha": "616e32031acea3b3051d7de64c5c0be5c5a24ba7"
+  },
+  "11": {
+    "file": "data/editions/11.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/11",
+    "sourceFilename": "Uells_V_dni_kometyi.77704.fb2",
+    "size": 830945,
+    "sha256": "9c87d0947bda2239c5d00574d47b12c5b30d91fc453eed0fb829f0faceb9af65",
+    "gitBlobSha": "de4e578e5084e8a8fd1f506198fbc3ae9560a509"
+  },
+  "12": {
+    "file": "data/editions/12.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/12",
+    "sourceFilename": "Uells_Strannaya_orhideya.57390.fb2",
+    "size": 18096,
+    "sha256": "d3496c75b007ec795e922e1e5090ffac44e2933d99edd056881a8219ffe2d7a9",
+    "gitBlobSha": "425b4d564a4b16044d270fb55861b371dd753b79"
+  },
+  "13": {
+    "file": "data/editions/13.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/13",
+    "sourceFilename": "Uells_V_observatorii_Avu.57398.fb2",
+    "size": 15396,
+    "sha256": "a6f01578ab37f2db975eb9423fa6457ffe1b2aff50eed2848eea2d48910c80ed",
+    "gitBlobSha": "47e3c3ea01d09fe0fe6e4d14e0ba4f0e1ad25788"
+  },
+  "14": {
+    "file": "data/editions/14.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/14",
+    "sourceFilename": "Uells_Strausyi_s_molotka.57391.fb2",
+    "size": 12274,
+    "sha256": "c137917676bfa3fc8d281c01deceac0079298a7796eb59f9f92d4909321f9a6c",
+    "gitBlobSha": "5f548d04d6a3a58c798554cd96fb171bda10f905"
+  },
+  "15": {
+    "file": "data/editions/15.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/15",
+    "sourceFilename": "Uells_Vayna_susvetay_na_belorusskom_yazyike_.57399.fb2",
+    "size": 297803,
+    "sha256": "173f257c87f82610a32f61631ff6ed7da4e2169ae4f134269610809d4ecc5310",
+    "gitBlobSha": "ec6993f13233fc23b8a4f492139d190525c3f1fc"
+  },
+  "16": {
+    "file": "data/editions/16.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/16",
+    "sourceFilename": "Uells_Suschestva_kotoryie_zhivut_na_Marse.151192.fb2",
+    "size": 24765,
+    "sha256": "0d8094df22be3c022a2fe4585050a3de9f9c0f9ce9e7de13e9ca9890a6bb93c2",
+    "gitBlobSha": "6ff06b75668b74fb0c2d768fd5470a12f47e4a9a"
+  },
+  "17": {
+    "file": "data/editions/17.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/17",
+    "sourceFilename": "Uells_Vek_spetsializatsii.77703.fb2",
+    "size": 9218,
+    "sha256": "a829093f12b6c415dc6a69d6e53436fcd6298197cfdf64d61caa6f4896521cab",
+    "gitBlobSha": "0ebbbd7f71f210bafe7ed1b5a4c78568febf7ba6"
+  },
+  "18": {
+    "file": "data/editions/18.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/18",
+    "sourceFilename": "Uells_Svod_proklyatiy.151193.fb2",
+    "size": 9774,
+    "sha256": "9b76b86fe2188b6bc90b400c187697a507cb1a4b8bc030c65b60802b2c8522ce",
+    "gitBlobSha": "e36f3c4c2c886a3c92e0ec5b63a6e08eaedfeb3d"
+  },
+  "19": {
+    "file": "data/editions/19.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/19",
+    "sourceFilename": "Uells_Videnie_Strashnogo_suda.57400.fb2",
+    "size": 11369,
+    "sha256": "b17827dce5d2b560cbee7ecc71b93ece5ccb74ac22dd4ac7d3f71c7f6ef314f0",
+    "gitBlobSha": "5825627cbacb6af78b72d02a33504743aa8d45c2"
+  },
+  "20": {
+    "file": "data/editions/20.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/20",
+    "sourceFilename": "Uells_Tak_nazyivaemaya_sotsiologicheskaya_nauka.77692.fb2",
+    "size": 27325,
+    "sha256": "635bfb5aae5da88b62cb336d9835c9e31ed75f5aeea5c018573bb68501df7304",
+    "gitBlobSha": "80ae257308a73cda38f983c582b740eecbb36f7e"
+  },
+  "21": {
+    "file": "data/editions/21.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/21",
+    "sourceFilename": "Uells_Volshebnaya_lavka.57403.fb2",
+    "size": 23836,
+    "sha256": "3e3fea308202edb47a03cd388c6d6f97f3ef7e69bbb0c61d80343f77dc6f9e6f",
+    "gitBlobSha": "a110bbd6f9bd0785570e7a6f653e292235f65672"
+  },
+  "22": {
+    "file": "data/editions/22.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/22",
+    "sourceFilename": "Uells_Tono_Benge.57394.fb2",
+    "size": 852099,
+    "sha256": "e21da19eb78b9f5a45c8b1188fe91fd615d5b7113844c26f156fd4831bd6fdbd",
+    "gitBlobSha": "0331f7a02661035d9adc2a52980f39853f1490dc"
+  },
+  "23": {
+    "file": "data/editions/23.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/23",
+    "sourceFilename": "Uells_Torzhestvo_chuchelnika.57395.fb2",
+    "size": 9711,
+    "sha256": "d7a7ffd6cb5b1ed9969db33fb3accc4617ff1be0061de10cfc23ed4ad281f523",
+    "gitBlobSha": "93b1e60767ffb408538ddea0b9b00d7a6629ce80"
+  },
+  "24": {
+    "file": "data/editions/24.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/24",
+    "sourceFilename": "Uells_Voyna_mirov.77702.fb2",
+    "size": 642918,
+    "sha256": "998bcf516dde0e1486b6d29465522fd9f2b9debd060372afff0e574f68f9fa4b",
+    "gitBlobSha": "7ff1016cfcb43a51a15019eebabaa0bea5b6af0c"
+  },
+  "25": {
+    "file": "data/editions/25.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/25",
+    "sourceFilename": "Uells_Tsarstvo_muravev.57331.fb2",
+    "size": 36530,
+    "sha256": "06d60bc9c3dc4bc335f8ddaaf5f8dbbf11ae6c944b6470e03a68af6e6746cf0c",
+    "gitBlobSha": "1f1ca34f65cf577eeb80fd0d7937172864e1e530"
+  },
+  "26": {
+    "file": "data/editions/26.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/26",
+    "sourceFilename": "Uells_Voyna_v_vozduhe.57402.fb2",
+    "size": 579710,
+    "sha256": "02e708d886cb8445d7aa731d90e2e9eb72eda8b31b353278b4dd1fce21068af9",
+    "gitBlobSha": "02a398163c74bf45488ce9c87712870b42a6da13"
+  },
+  "27": {
+    "file": "data/editions/27.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/27",
+    "sourceFilename": "Uells_Yabloko.61866.fb2",
+    "size": 18421,
+    "sha256": "22b8f3583aa7c13e1b58a59fe4af1c7777235710379587d73524a9b1ac509006",
+    "gitBlobSha": "a14e9bc5913f7b7033ab027feacc47248bcb3c3e"
+  },
+  "28": {
+    "file": "data/editions/28.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/28",
+    "sourceFilename": "Uells_Zamechatelnyiy_sluchay_s_glazami_Devidsona.151196.fb2",
+    "size": 21967,
+    "sha256": "45ccd1b968698e9a33b1f65ab7d7e4e27587e945a3dfdb39d49f1a0f2af291ab",
+    "gitBlobSha": "083865861e4c00e40e728f88d862c82932aabbb4"
+  },
+  "29": {
+    "file": "data/editions/29.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/29",
+    "sourceFilename": "Uells_Zhena_sera_Ayzeka_Harmana.57405.fb2",
+    "size": 726772,
+    "sha256": "3d9e9c57215e01d4e1440d472fbf8934d1481035c885e2cb304d8f0249982570",
+    "gitBlobSha": "6040a126a8e70b5a4719df522398eeb61878b54d"
+  },
+  "30": {
+    "file": "data/editions/30.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/30",
+    "sourceFilename": "Uells_Zvezda.57406.fb2",
+    "size": 25605,
+    "sha256": "c5cfa138c070210037118f4b4fd7100a3b37ea3c948ecf5ec4dd137c99d644c4",
+    "gitBlobSha": "5fb7016c3269abdc5e8e69cd153aae1db47d731f"
+  },
+  "31": {
+    "file": "data/editions/31.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/31",
+    "sourceFilename": "Aldani_Fata-Morgana_2_Fata-Morgana_N2.132583.fb2",
+    "size": 3585916,
+    "sha256": "8c446f8ee525da0c2c870f6fbe71d9ba6abf6a77bffbb9b504f8b2565e5bc9f2",
+    "gitBlobSha": "3dd9793d26bb28bd7a0bc441198d1e844178fcd9"
+  },
+  "32": {
+    "file": "data/editions/32.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/32",
+    "sourceFilename": "Uells_Anna-Veronika.57325.fb2",
+    "size": 580227,
+    "sha256": "993cfdd17c44e3d614ddf6e30c2d3b8337f43641f16cd42813dd74370002c73c",
+    "gitBlobSha": "a69db064fbfcedad314ab11d0339bf0164b78400"
+  },
+  "33": {
+    "file": "data/editions/33.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/33",
+    "sourceFilename": "Uells_Armageddon.151184.fb2",
+    "size": 54894,
+    "sha256": "dd118dc6491848d5114f3fd7fbb79fa68ada193295b9c77002e46d6e7073db31",
+    "gitBlobSha": "e74dec46140c453a4d51eb9f163c50e08e5ca1a0"
+  },
+  "34": {
+    "file": "data/editions/34.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/34",
+    "sourceFilename": "Uells_Babochka.151185.fb2",
+    "size": 25699,
+    "sha256": "6a8fc0c8fc166815e01d28c1a7f9c6ea609c60316b4bb6bbb36ec8a3050b74cc",
+    "gitBlobSha": "2a9123710056d77f10eabbc175fa473a213f5b05"
+  },
+  "35": {
+    "file": "data/editions/35.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/35",
+    "sourceFilename": "Uells_Belpington_Blepskiy.57327.fb2",
+    "size": 778568,
+    "sha256": "bb96e93552ae8d9975cf282517ee27f77292e51e8689fdfff4f4af54b7f1e77f",
+    "gitBlobSha": "0951e92af18977d5b392a3c874d662d3a7d46242"
+  },
+  "36": {
+    "file": "data/editions/36.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/36",
+    "sourceFilename": "Uells_Bilbi_Bezdelushka_.57328.fb2",
+    "size": 405416,
+    "sha256": "45d26d7429ec619a7be0784979441ee1ba7cc65f6d92bf9636b874ffc409ca9c",
+    "gitBlobSha": "a6d8752c5851374739aa318799f70da44c68627a"
+  },
+  "37": {
+    "file": "data/editions/37.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/37",
+    "sourceFilename": "Uells_Igrok_v_kroket.57344.fb2",
+    "size": 91512,
+    "sha256": "35a61be31e4881b565f347f4df3d7203b718d6a2805a8987365ea9e45c52a0df",
+    "gitBlobSha": "88976ce8d3d49a5cce585e5661ac08afa6e41760"
+  },
+  "38": {
+    "file": "data/editions/38.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/38",
+    "sourceFilename": "Uells_Iskushenie_Herringeya.57345.fb2",
+    "size": 13455,
+    "sha256": "a254220cadb4bc091e03e577c1289103ddf0705e72b8c5c534fe2db5615ecfad",
+    "gitBlobSha": "7ae2df1153164a7ead43ce43208cc5e064c178b3"
+  },
+  "39": {
+    "file": "data/editions/39.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/39",
+    "sourceFilename": "Uells_Ispanskaya_zagadka.77690.fb2",
+    "size": 5465,
+    "sha256": "19ab8b18a5ffee5608a73351149e45dca18ff29387b046edfc4695a215817af9",
+    "gitBlobSha": "e097b656fe497cb49988c23c0444c18db9034440"
+  },
+  "40": {
+    "file": "data/editions/40.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/40",
+    "sourceFilename": "Uells_Istoriya_dvadtsatogo_veka.151187.fb2",
+    "size": 56122,
+    "sha256": "7cc55e866882e55d77be63a95a774b9545f3838b12dc788495c3d9b74df83715",
+    "gitBlobSha": "cb04360abc60a3734dfadbc810785b87f7babca9"
+  },
+  "41": {
+    "file": "data/editions/41.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/41",
+    "sourceFilename": "Uells_Istoriya_mira.57347.fb2",
+    "size": 648334,
+    "sha256": "c0b0d730140493c3d95f47d82dad06790f24464eaff135cb2a7757333b43f061",
+    "gitBlobSha": "abe625ed69e218c53a157ee091cda64d6b499e10"
+  },
+  "42": {
+    "file": "data/editions/42.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/42",
+    "sourceFilename": "Uells_Istoriya_mistera_Polli.57348.fb2",
+    "size": 439210,
+    "sha256": "14eb91b7acf1e5a6b44e940e2ad34025a264f08ff72e68ddf1ceb572a134557b",
+    "gitBlobSha": "19408db3cbbbf587a5df371b4912ef92f9012244"
+  },
+  "43": {
+    "file": "data/editions/43.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/43",
+    "sourceFilename": "Uells_Istoriya_pokoynogo_mistera_Elveshema.57349.fb2",
+    "size": 38738,
+    "sha256": "fce8dd981560e30b3a7a992750693367637af45c77e8501d426baec15e52aeb5",
+    "gitBlobSha": "7f0ec6cf5348ddd56c3f915e9a907459ac119a5b"
+  },
+  "44": {
+    "file": "data/editions/44.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/44",
+    "sourceFilename": "Uells_Kanikulyi_mistera_Ledbettera.57350.fb2",
+    "size": 38999,
+    "sha256": "1e44ebacf27f53cd37ed103daac54f6a170aed1c7f8eb8c83f1a393f56502591",
+    "gitBlobSha": "4f40d65b4be9263d8d6c3d512a5aebb934fbb851"
+  },
+  "45": {
+    "file": "data/editions/45.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/45",
+    "sourceFilename": "Uells_Kipps.77681.fb2",
+    "size": 664406,
+    "sha256": "6764f068aa587ecd667d1be4762ace423ddb1273083df3f0307e0a63d6ab99b6",
+    "gitBlobSha": "dc8d3d1c7eaa421414f7e31c6416c8a61872643e"
+  },
+  "46": {
+    "file": "data/editions/46.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/46",
+    "sourceFilename": "Uells_Klad_mistera_Brishera.57352.fb2",
+    "size": 21511,
+    "sha256": "0cae66bc01def3905a27edd6d0124e37d69507299eaf0fc56e1bcbb71e73eb60",
+    "gitBlobSha": "6722dc0690fe94a8f1519cefd866cd4968f2565d"
+  },
+  "47": {
+    "file": "data/editions/47.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/47",
+    "sourceFilename": "Uells_Klang-utang_ostrova_Borneo.61867.fb2",
+    "size": 15317,
+    "sha256": "79d64452b642dd1ca00e753c7e1ccbe921876921196b18a192b09e4f8d3999eb",
+    "gitBlobSha": "0e433bfaef4bf06c7c48cdc36c6b24486372a348"
+  },
+  "48": {
+    "file": "data/editions/48.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/48",
+    "sourceFilename": "Uells_Kogda_spyaschiy_prosnetsya.77680.fb2",
+    "size": 809530,
+    "sha256": "559f9ad0d167c35abfe12e4cb4f01a7c1f91915f8728379ceeab5e1792ad3aa1",
+    "gitBlobSha": "1609196e446e0fde227391e5d558a8aff38c9ca3"
+  },
+  "49": {
+    "file": "data/editions/49.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/49",
+    "sourceFilename": "Uells_Kolesa_fortunyi.57354.fb2",
+    "size": 344267,
+    "sha256": "e639fa9a83fabced95e6ec825f03dadeeaee647b93abd56695721eb8bbd99960",
+    "gitBlobSha": "99d3766f2a0fe49fa12b7a33ce132da4fd6af3d2"
+  },
+  "50": {
+    "file": "data/editions/50.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/50",
+    "sourceFilename": "Uells_Korol_po_pravu.151188.fb2",
+    "size": 260680,
+    "sha256": "bf8219a4872046bc1594f1f0c534f0affbd3e37f59e12879976f873e65ffa070",
+    "gitBlobSha": "f65923fd048689c178bb4ce239f8ee845e69a870"
+  },
+  "51": {
+    "file": "data/editions/51.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/51",
+    "sourceFilename": "Uells_Noveyshiy_uskoritel.57365.fb2",
+    "size": 30799,
+    "sha256": "415d2e809f6cec32eb0b600df7abc32226cab3cd9f09cf5574ce3f7ebd80e8ca",
+    "gitBlobSha": "754b954bbf7f7272fbc75f8976d2e9bfaa2a44ae"
+  },
+  "52": {
+    "file": "data/editions/52.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/52",
+    "sourceFilename": "Uells_Krasnyiy_grib.57356.fb2",
+    "size": 26016,
+    "sha256": "70639f1256ab99086f5dac7a63a0184e888b0aa13ee5d4f2f95582e7d3024028",
+    "gitBlobSha": "0d04df89da58343c43fac0c0e54392809fdf2bdb"
+  },
+  "53": {
+    "file": "data/editions/53.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/53",
+    "sourceFilename": "Uells_O_Chestertone_i_Belloke.77679.fb2",
+    "size": 15298,
+    "sha256": "c2ec53421a1d69120b32d21e346d5f25f88d4fd7ffdf3678b34067d2af6129bc",
+    "gitBlobSha": "fb2eece9f55e1e56fe3abe74105debff5ab0ad1a"
+  },
+  "54": {
+    "file": "data/editions/54.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/54",
+    "sourceFilename": "Uells_Kstati_o_Dolores.57357.fb2",
+    "size": 579380,
+    "sha256": "20a8cb724215f3c7d37f9196257ca20c23b1cd6663e258b3042759c6a8726525",
+    "gitBlobSha": "050268dee56601f61c19a3457dfec6801ac03078"
+  },
+  "55": {
+    "file": "data/editions/55.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/55",
+    "sourceFilename": "Uells_O_nekotoryih_vozmozhnyih_otkryitiyah.77677.fb2",
+    "size": 18094,
+    "sha256": "7d8859f236adbb3cdd8e0b47d0d4dfd5c4891b76c01ac2da642c67af05751697",
+    "gitBlobSha": "31879ed757343fe89d196e9713add2c599b9dc1f"
+  },
+  "56": {
+    "file": "data/editions/56.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/56",
+    "sourceFilename": "Uells_Lyubov_i_mister_Lyuishem.57358.fb2",
+    "size": 410319,
+    "sha256": "b89b334b221fa9d7040308f43eecac00ab72b07d2b4eafdc1ef88d403cb38614",
+    "gitBlobSha": "b371cfe8c09e9be9dd9e5b870f13c02ab88a47ef"
+  },
+  "57": {
+    "file": "data/editions/57.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/57",
+    "sourceFilename": "Uells_O_sere_Tomase_More.77678.fb2",
+    "size": 8220,
+    "sha256": "1a240016c880479b6f23cebfe474fc28a40b9c760bbcfc3fecbe5ae14a0fc3b0",
+    "gitBlobSha": "b70436d3be0ee4203e198d0fe8221ae409690bf1"
+  },
+  "58": {
+    "file": "data/editions/58.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/58",
+    "sourceFilename": "Uells_Lyudi_kak_bogi.98374.fb2",
+    "size": 894059,
+    "sha256": "866550882a5f2e310ef20ca1829b6d843d2ba9dde47a4df4e2c5e2400ddf84b7",
+    "gitBlobSha": "bf87892b11b612baffd1b968c0956908da1a8c4b"
+  },
+  "59": {
+    "file": "data/editions/59.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/59",
+    "sourceFilename": "Uells_Ob_ume_i_umnichane.118982.fb2",
+    "size": 14334,
+    "sha256": "1319ad7a820ade8d0043e0a7967adb7a7b6f39c463a669342cad60a3829ec689",
+    "gitBlobSha": "608aa33ef477dcd549e0e2629e24e998b7fb1dfd"
+  },
+  "60": {
+    "file": "data/editions/60.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/60",
+    "sourceFilename": "Uells_Mashina_vremeni.137029.fb2",
+    "size": 204577,
+    "sha256": "62897e096be619cfadefdf28f137aab4f26fc84df5357cc98709493b2c5666e0",
+    "gitBlobSha": "a741303a13934a7ffd4428c9b1ec19b6a8420b1c"
+  },
+  "61": {
+    "file": "data/editions/61.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/61",
+    "sourceFilename": "Uells_Ob_ume_i_umnichane_I_kstati_o_nekom_Krihtone_.57366.fb2",
+    "size": 7882,
+    "sha256": "12026752b6490405bd13843b76b1d6d2dd5be201a1b304262de5445de1289a49",
+    "gitBlobSha": "7e4e4e9f049b4f40f84779b19d2e758c96d56c90"
+  },
+  "62": {
+    "file": "data/editions/62.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/62",
+    "sourceFilename": "Uells_Mister_Bletsuorsi_na_ostrove_Rempol.57360.fb2",
+    "size": 522055,
+    "sha256": "9b203d252d915ce20a480655d69f997dc81959f91e516402c11ad396b3845589",
+    "gitBlobSha": "af39c3d2e475d02bc3505e59eb1e69a8321222d8"
+  },
+  "63": {
+    "file": "data/editions/63.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/63",
+    "sourceFilename": "Uells_Oblik_gryaduschego.118985.fb2",
+    "size": 365985,
+    "sha256": "65e23d51a4e6f56bc9b5c5c26329bddbc3ae09cdb601fa69ee90d377593e0c42",
+    "gitBlobSha": "5a6fcb958479e87b090d3755c39e0b95c8134a7a"
+  },
+  "64": {
+    "file": "data/editions/64.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/64",
+    "sourceFilename": "Uells_Oblik_gryaduschego_stsenariy_.57367.fb2",
+    "size": 208512,
+    "sha256": "7058cfd873a17833e37fc208b92ea427fd6134433f47cb6930db43f79958ed94",
+    "gitBlobSha": "97a19acc7b2891a2544b453abd46aa3f7cb0cc38"
+  },
+  "65": {
+    "file": "data/editions/65.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/65",
+    "sourceFilename": "Uells_Ograblenie_v_Hemmerpond-parke.57368.fb2",
+    "size": 17073,
+    "sha256": "b93bbfd86a1564586155a61dc11f5e3677ed32661db9e5b710f85f266eb8b360",
+    "gitBlobSha": "c1e7f74d66a55eb3a63ffbd14b95d8c435322a59"
+  },
+  "66": {
+    "file": "data/editions/66.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/66",
+    "sourceFilename": "Uells_Ostrov_doktora_Moro.77676.fb2",
+    "size": 446743,
+    "sha256": "92023bd8e8912253bc37f84d01c0f2ffa9edbbb704aee392469e37d65b3cdf9b",
+    "gitBlobSha": "0df36ea1b42e87d74b418b937369d1c51cf8c3de"
+  },
+  "67": {
+    "file": "data/editions/67.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/67",
+    "sourceFilename": "Uells_Mister_Layons_zaschischaet_ot_moih_napadok_Gitlera.77688.fb2",
+    "size": 10590,
+    "sha256": "13f395837d3b8fb2f145fedfe49da6ba2794a3d24ad76322bbfc1395c77690e4",
+    "gitBlobSha": "89e96bceeeca9f3f45c8dcf0cc32d1853b63796a"
+  },
+  "68": {
+    "file": "data/editions/68.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/68",
+    "sourceFilename": "Uells_Mister_Skelmersdeyl_v_strane_fey.57361.fb2",
+    "size": 29474,
+    "sha256": "7ca50ebd2d3bf6d034207fefb851f87c9b5da743e43aab08a3a12d41727607b3",
+    "gitBlobSha": "de2137e0992d8383063553eff69e820d241aed97"
+  },
+  "69": {
+    "file": "data/editions/69.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/69",
+    "sourceFilename": "Uells_Morskaya_Dama.98115.fb2",
+    "size": 483012,
+    "sha256": "c93daeb17a54ea6d1d25a31546b0ffcfeeba475171d3d41e317dd1455bd36539",
+    "gitBlobSha": "d5849b25d7abf81219768b86ea516edb24dd49e1"
+  },
+  "70": {
+    "file": "data/editions/70.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/70",
+    "sourceFilename": "Uells_Morskaya_Dama_Uzor_iz_lunnogo_sveta.61868.fb2",
+    "size": 259166,
+    "sha256": "d7ce489191cebb05c1137549c7404d26009af41bfedda7c3d7daff12f7b061ca",
+    "gitBlobSha": "2410d5ad8d4760ff9ef03b79131ee97b35072946"
+  },
+  "71": {
+    "file": "data/editions/71.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/71",
+    "sourceFilename": "Uells_Morskie_piratyi.57362.fb2",
+    "size": 22534,
+    "sha256": "5b559ff0406af61c2a5de33153b8957bfcbae97fb321f446d0df7ca88049b853",
+    "gitBlobSha": "af897003a1cd69170366d3a6ae28676db661aa0c"
+  },
+  "72": {
+    "file": "data/editions/72.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/72",
+    "sourceFilename": "Uells_Nauka_i_mirovoe_obschestvennoe_mnenie.77674.fb2",
+    "size": 56970,
+    "sha256": "5806ee1b650a065e93a7d71d77f0f6c3764c574fab4fedd5aa0eb94ae2558a4f",
+    "gitBlobSha": "5750813f412be84585c81027c25a1f4e10b0a65f"
+  },
+  "73": {
+    "file": "data/editions/73.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/73",
+    "sourceFilename": "Uells_Neizvestnyiy_soldat_Velikoy_voynyi.77673.fb2",
+    "size": 9760,
+    "sha256": "f3f6f3ee6c46f70a1674ce761487be41163bae569ad53369ad4baf9a34185066",
+    "gitBlobSha": "9d55cc6f7a66dfc027b2c00949a903dc99a4d7f3"
+  },
+  "74": {
+    "file": "data/editions/74.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/74",
+    "sourceFilename": "Uells_Neobhodima_ostorozhnost.57363.fb2",
+    "size": 607327,
+    "sha256": "2fece013bb47eb2e7d88e3997b6535ed223e6748eb5c35e50230f49a7c234f4f",
+    "gitBlobSha": "7a0497c347a18e5936d2aa8d239416122afc1a71"
+  },
+  "75": {
+    "file": "data/editions/75.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/75",
+    "sourceFilename": "Uells_Neopyitnoe_prividenie.151194.fb2",
+    "size": 29689,
+    "sha256": "8749647528331ec7cf7446666eb72174249d91cb41b16aadf743c2c9847d64e0",
+    "gitBlobSha": "50b0a89cae715952275cd2234bab8d54febc77c3"
+  },
+  "76": {
+    "file": "data/editions/76.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/76",
+    "sourceFilename": "Uells_Nepriglyadnaya_storona_Ameriki.77672.fb2",
+    "size": 9157,
+    "sha256": "953ed273289c80b6aa6ad6c4751b43aa6d8b019dd4d5402a9fb71ee217f1e173",
+    "gitBlobSha": "572e0a84d476a7e82d38f7d2ebe9b55eb9f4c6a3"
+  },
+  "77": {
+    "file": "data/editions/77.html.txt",
+    "format": "html",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/77",
+    "sourceFilename": "Ocherki istorii civilizacii.html",
+    "size": 3070916,
+    "sha256": "25ba7b261d1bc8115f8610e3258741715dc4d687329c79e89b43b4b188ce6da1",
+    "gitBlobSha": "d06e8526947bdfff0af226d4d16b820726b8a97d"
+  },
+  "78": {
+    "file": "data/editions/78.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/78",
+    "sourceFilename": "Uells_Chudotvorets.151182.fb2",
+    "size": 40515,
+    "sha256": "fb8f1b6bccc94834863af077ddb7d1a1e324f6a1fa0389edf5e2912bdebbbba9",
+    "gitBlobSha": "dc65eecc350dee24ff20ea43fe1187c2a07ecf03"
+  },
+  "79": {
+    "file": "data/editions/79.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/79",
+    "sourceFilename": "Uells_Demokratiya_v_zaplatah.77700.fb2",
+    "size": 9943,
+    "sha256": "b394946aaad95b0868cc1a55582c6dc13cce5dc98ce856d980fb7d911b7e3b5f",
+    "gitBlobSha": "99a55f9dba0adffbd6cc5eafa53514c3f74ba3be"
+  },
+  "80": {
+    "file": "data/editions/80.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/80",
+    "sourceFilename": "Uells_Dokladom_Yad_imenuemyiy_istoriey_puteshestvennik_snova....77699.fb2",
+    "size": 44869,
+    "sha256": "f6f50cd83d7d7d80069a68956cfbb086844a6375fe2a888dfad314760cada54a",
+    "gitBlobSha": "47822f1334a89685f73c57609f5266c1a6a992ab"
+  },
+  "81": {
+    "file": "data/editions/81.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/81",
+    "sourceFilename": "Uells_Dolina_paukov.61865.fb2",
+    "size": 21626,
+    "sha256": "ba4cef28a792d46c0b0ef9bb309754541125ee95427c126fb3e48ed527a3b6f8",
+    "gitBlobSha": "b0edd7587fce46420eef8b6c493ba5f79ead061a"
+  },
+  "82": {
+    "file": "data/editions/82.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/82",
+    "sourceFilename": "Uells_Dver_v_stene.151183.fb2",
+    "size": 40224,
+    "sha256": "897ffae024643f6ee1f89e73a17d4b7711cf2eaed5b741a4260da43c40c93211",
+    "gitBlobSha": "ae0d58ce6336d12640673433f9cef25d36167194"
+  },
+  "83": {
+    "file": "data/editions/83.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/83",
+    "sourceFilename": "Uells_Dzhimmi_-_pucheglazyiy_bog.77698.fb2",
+    "size": 26803,
+    "sha256": "9097a4f876ca42f60986f40e9df055f782598dfa1fa9bb31c532a2a87a1c1637",
+    "gitBlobSha": "9765a5bdc2aeb7c242379276affac75bf0e4c4d2"
+  },
+  "84": {
+    "file": "data/editions/84.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/84",
+    "sourceFilename": "Uells_Eto_byilo_v_kamennom_veke.57341.fb2",
+    "size": 124113,
+    "sha256": "8a5eb2509604a2efd8a12dc4dac25701f70a80b6b5e65625d6dcc9e555b284ab",
+    "gitBlobSha": "56e8a2fce189e27d4fd645515978d851053cbee6"
+  },
+  "85": {
+    "file": "data/editions/85.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/85",
+    "sourceFilename": "Uells_Filmer.57342.fb2",
+    "size": 38839,
+    "sha256": "32010cbb16376ed3ce8ddea5cd3a93faf967f62fa49556f52741dee67d75a00c",
+    "gitBlobSha": "3d66c37e48be62d2352f79f3b9f38979a2e5c3e7"
+  },
+  "86": {
+    "file": "data/editions/86.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/86",
+    "sourceFilename": "Uells_Hrustalnoe_yaytso.57343.fb2",
+    "size": 39536,
+    "sha256": "ca69544ed1b697fff8777d3490ac319c4658d6bcf23c74e4c0d4165e73f81acf",
+    "gitBlobSha": "bab825777726fe672f3a7c674971095045b94586"
+  },
+  "87": {
+    "file": "data/editions/87.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/87",
+    "sourceFilename": "Uells_Idealnyiy_grazhdanin.77691.fb2",
+    "size": 13205,
+    "sha256": "db2250addabbf2b58de2859711c2bd07eb4b3836b387ce621d61e4a6e97e6235",
+    "gitBlobSha": "5d29f5ad0efeae459be1033bd3cd91bc9a6bb6a3"
+  },
+  "88": {
+    "file": "data/editions/88.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/88",
+    "sourceFilename": "Uells_Bog_Dinamo.57329.fb2",
+    "size": 20191,
+    "sha256": "f4d96765583ef234f2b7448b6b55cb2d6bc0274842dfb8a2735d3e3a3cd0c917",
+    "gitBlobSha": "d81031e407a5d451f0b0c0dc6e67810cd685b3cf"
+  },
+  "89": {
+    "file": "data/editions/89.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/89",
+    "sourceFilename": "Uells_Bog_Dollar.77696.fb2",
+    "size": 3774,
+    "sha256": "83d325940e35b4d9dc59945efadd4b770f0265d6db53718417cb9e5d322a6c29",
+    "gitBlobSha": "fb2380cd9a23b29b5db79890b51f5e4f0e33e8ec"
+  },
+  "90": {
+    "file": "data/editions/90.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/90",
+    "sourceFilename": "Uells_Bolezn_parlamentov.77695.fb2",
+    "size": 44509,
+    "sha256": "0543cdf3e6ea1e381c969ddafce9dbfb71cd066af60c3bedce22cb18c42d484d",
+    "gitBlobSha": "fa1b1bccebc3338b6ceebc48159de004f7697d9b"
+  },
+  "91": {
+    "file": "data/editions/91.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/91",
+    "sourceFilename": "Uells_Bolshoy_zhavoronok.151181.fb2",
+    "size": 26319,
+    "sha256": "808841c944ab70cf3d4793f257aba1c472922e0f5fc81cfa6e280aa59694e817",
+    "gitBlobSha": "e2a8fafb7450b5af67f5011d0a1ebebdc539fcc9"
+  },
+  "92": {
+    "file": "data/editions/92.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/92",
+    "sourceFilename": "Uells_Chalavek-nevidzimka_na_belorusskom_yazyike_.57332.fb2",
+    "size": 275665,
+    "sha256": "87846695a949273c76f200b43412b3ff8724336bb7bd62d160fee8c3b325576b",
+    "gitBlobSha": "1530cda998ff527d6a24fc45601deca4cbdf6bdd"
+  },
+  "93": {
+    "file": "data/editions/93.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/93",
+    "sourceFilename": "Uells_Chelovek_kotoryiy_delal_almazyi.57333.fb2",
+    "size": 17090,
+    "sha256": "5a294bb128e6f893360fa43d65e3c3fce0b6b27a99e62f11c4ee8e6c4a7c4034",
+    "gitBlobSha": "b2e4d3598f47f76b347772f8185240ab403634b2"
+  },
+  "94": {
+    "file": "data/editions/94.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/94",
+    "sourceFilename": "Uells_Chelovek-nevidimka.77705.fb2",
+    "size": 511553,
+    "sha256": "fd685b5931a024a9446f120d0e968a5df34f0519d87129e3ab30036a290a2fb2",
+    "gitBlobSha": "a4d3c66de1fb7dff678cae7f3a4a03850a58d2c0"
+  },
+  "95": {
+    "file": "data/editions/95.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/95",
+    "sourceFilename": "Uells_Chto_edyat_pisateli.151186.fb2",
+    "size": 9787,
+    "sha256": "173e252b28366a7c7e52ea7ec739dc47feb401e614934551dfdcad11440e2bdc",
+    "gitBlobSha": "a9edeaa2a45521908605769bbff5bf21df643214"
+  },
+  "96": {
+    "file": "data/editions/96.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/96",
+    "sourceFilename": "Uells_Chto_oznachaet_dlya_chelovechestva_prochnyiy_mir.77706.fb2",
+    "size": 21508,
+    "sha256": "7ef391deaf653e7f22c10a51058c2130e715fc4f889301890cf5d938229345cd",
+    "gitBlobSha": "4a90101ab79dd7c75fdaa6f0c02d189546d24cae"
+  },
+  "97": {
+    "file": "data/editions/97.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/97",
+    "sourceFilename": "Uells_Chudesnoe_poseschenie.57336.fb2",
+    "size": 272280,
+    "sha256": "f73cb54444dd36e9be561b960e09eb7db6a17adf684464e499bc8091313a38bf",
+    "gitBlobSha": "805ba17ec6c74114be41eb64ce5aa80b98fa7baa"
+  },
+  "98": {
+    "file": "data/editions/98.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/98",
+    "sourceFilename": "Uells_Rozhdennyie_zvezdami.118984.rtf",
+    "size": 29677,
+    "sha256": "78e0a61d1bd820377df7437328433323bad51c0c8578ceb88a0b3cbad6a7fcd5",
+    "gitBlobSha": "bdb97b0157079643c6f2ec7445456cfcf5406623"
+  },
+  "99": {
+    "file": "data/editions/99.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/99",
+    "sourceFilename": "Uells_Rozhdyonnyie_zvyozdami_otryivok_iz_romana_.61870.rtf",
+    "size": 28341,
+    "sha256": "a260c6dc7245fc697f6478364547e7092df7fdfd791f14d6d55e18371c602516",
+    "gitBlobSha": "c2a2497bc33685a7d2763b5782b9e42d2a946de8"
+  },
+  "100": {
+    "file": "data/editions/100.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/100",
+    "sourceFilename": "Uells_Samovlastie_mistera_Parema.77694.rtf",
+    "size": 518071,
+    "sha256": "9585689baa03ae111bba8404e64807f26f00fc3c32caf78ebc05b202c39e06bf",
+    "gitBlobSha": "c1b76948696aa34dca9f8ab6ea13fd047f368446"
+  },
+  "101": {
+    "file": "data/editions/101.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/101",
+    "sourceFilename": "Uells_Sokrovische_v_lesu.57384.rtf",
+    "size": 18215,
+    "sha256": "b7ba6fd4a14eb8fa3fafc3e8df933b5a4643d62ed89e5875ef66c1e234376841",
+    "gitBlobSha": "45bf2160d7082102e0a17d575790b04e0d65cd15"
+  },
+  "102": {
+    "file": "data/editions/102.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/102",
+    "sourceFilename": "Uells_Son.57385.rtf",
+    "size": 504714,
+    "sha256": "c278a1af4a78e7c54ae17fd1ecc716bb06733c54c3c4da724ee9fa2b2dcb835a",
+    "gitBlobSha": "7ec78417a772b05a66b79c64af6a07eb8d212d7f"
+  },
+  "103": {
+    "file": "data/editions/103.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/103",
+    "sourceFilename": "Uells_Ostrov_Epiornisa.57370.fb2",
+    "size": 28053,
+    "sha256": "9d28c2175d949f1d0f83b98f168e8b4039c1aadefad71170b6f1dd7244f978f8",
+    "gitBlobSha": "043612fa0fa087251aa3182330b676e2f5317475"
+  },
+  "104": {
+    "file": "data/editions/104.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/104",
+    "sourceFilename": "Uells_Predislovie_k_knige_Dzhordzha_Miyka.77683.fb2",
+    "size": 19093,
+    "sha256": "053c5de6af6c55e311efaf83d7396a85aec4651720771e14354a22b62f630274",
+    "gitBlobSha": "bba941a53416021e73e01a4f7f113f913db2da6f"
+  },
+  "105": {
+    "file": "data/editions/105.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/105",
+    "sourceFilename": "Uells_Osvobozhdennyiy_mir.57371.fb2",
+    "size": 403614,
+    "sha256": "83d7d67b8e1b203c1581af2daffe502a12f71aeef8706ad576d9a5cfce17a236",
+    "gitBlobSha": "99bd035d7af52fda40b1e54871fec1970a82a50d"
+  },
+  "106": {
+    "file": "data/editions/106.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/106",
+    "sourceFilename": "Uells_Otkryitoe_pismo_Anatolyu_Fransu_v_den_ego_vosmidesyatiletiya.77675.fb2",
+    "size": 6616,
+    "sha256": "510d59e20512b9b416270c79fed486f2881f9de84712ed4c02ffb7b99d8413ca",
+    "gitBlobSha": "c4dda96c6fad2459b9e2190721124b8e71cb4009"
+  },
+  "107": {
+    "file": "data/editions/107.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/107",
+    "sourceFilename": "Uells_Predislovie_k_Mashine_vremeni.77687.fb2",
+    "size": 7968,
+    "sha256": "b1407ae9d40b2e63614230aed98def020c05a242de38c79d1b532b8edea41e20",
+    "gitBlobSha": "6d8e79e61fbab83bf85d8bc08d3dad00388e2743"
+  },
+  "108": {
+    "file": "data/editions/108.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/108",
+    "sourceFilename": "Uells_Pauchya_dolina.151189.fb2",
+    "size": 24921,
+    "sha256": "4e9af73c9e60b8e9b375af8b333103b496b4b13dfe206d7abc19308aef1b9624",
+    "gitBlobSha": "1dc79b8d97bf1935979492752cf27568fb7b4015"
+  },
+  "109": {
+    "file": "data/editions/109.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/109",
+    "sourceFilename": "Uells_Predislovie_k_pervomu_russkomu_sobraniyu_sochineniy.77684.fb2",
+    "size": 15798,
+    "sha256": "7600e194e72eede31cefa998f37ebbbb1f86d1fc79e97964d2121338766f8596",
+    "gitBlobSha": "2d26015354f5f079d6afc08de9fd5d9e583d4c72"
+  },
+  "110": {
+    "file": "data/editions/110.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/110",
+    "sourceFilename": "Uells_Pervyie_lyudi_na_Lune.57372.fb2",
+    "size": 383179,
+    "sha256": "a2828b0048b6581106aaedfdee94201d621131070e116c5ab1124ca272b78940",
+    "gitBlobSha": "c174e5e91394f8a22e2562684ddb3d37eaa8f338"
+  },
+  "111": {
+    "file": "data/editions/111.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/111",
+    "sourceFilename": "Uells_Predislovie_k_romanu_Voyna_v_vozduhe.77685.fb2",
+    "size": 4404,
+    "sha256": "1a5afd2961ee3453c6d874ab81bb3b07c359c80e0b93750673635d6e9552c9ab",
+    "gitBlobSha": "304e0b23958b36684cd2d685a7cf6ad94e31739e"
+  },
+  "112": {
+    "file": "data/editions/112.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/112",
+    "sourceFilename": "Uells_Pischa_bogov.151195.fb2",
+    "size": 470599,
+    "sha256": "af3e530a4de1b8d3ba71c492b206908f5f4c91d86acce5195fcf8b09b389e3e2",
+    "gitBlobSha": "5a4da28f62849db21fc26c344f4bafc64f30b8f4"
+  },
+  "113": {
+    "file": "data/editions/113.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/113",
+    "sourceFilename": "Uells_Predislovie_k_sborniku_Sem_znamenityih_romanov.77686.fb2",
+    "size": 11939,
+    "sha256": "9bc52e7e4395f83398a1a1cdbe1e055ad8d4d1691cd4db89b2c1c3fb83158d72",
+    "gitBlobSha": "80e69b4dc4f19101044fd009609c6d9c83e6d680"
+  },
+  "114": {
+    "file": "data/editions/114.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/114",
+    "sourceFilename": "Uells_Pohischennaya_batsilla.57374.fb2",
+    "size": 15555,
+    "sha256": "471995d294c355413ddac1875859d95b7caae63e67a691412b5eeeb18193d6b3",
+    "gitBlobSha": "da544c4ceab8105c7ff268b4bce735f75562f609"
+  },
+  "115": {
+    "file": "data/editions/115.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/115",
+    "sourceFilename": "Uells_Belpington_Blepskiy.57327.rtf",
+    "size": 781683,
+    "sha256": "3512a43c67b0ff644dfb464bc94c1f172760f6f0c517bcf73f55a346630ba9e1",
+    "gitBlobSha": "cb7c49781d33ea9dbeedaa8bacf3e372e6481992"
+  },
+  "116": {
+    "file": "data/editions/116.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/116",
+    "sourceFilename": "Uells_Rod_di_Sorno_Rukopis_naydennaya_v_kartonke_.57381.fb2",
+    "size": 9468,
+    "sha256": "480e9c8ecde1ef070f70e1a1fc192bff7f0d5988bf5623b7f96927b4f59c2d0e",
+    "gitBlobSha": "f8a7a39929777f1a78690ea76a0a1310a573bf8b"
+  },
+  "117": {
+    "file": "data/editions/117.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/117",
+    "sourceFilename": "Uells_Preparat_pod_mikroskopom.57378.fb2",
+    "size": 43874,
+    "sha256": "e8f255aa8b51943859b85914cbdb19c95b04e08b052deecf4dbf0f698ef3d211",
+    "gitBlobSha": "f1ac97af917d7d661b8124947b3dd25ad17d7c7b"
+  },
+  "118": {
+    "file": "data/editions/118.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/118",
+    "sourceFilename": "Uells_Poiski_kvartiryi_kak_vid_sporta.151190.fb2",
+    "size": 9939,
+    "sha256": "9589a504be606a008212d37db887fffe70d872aff15867e1a42dbbcbb7bd9aba",
+    "gitBlobSha": "7867f0eb3a1442a71d18f13685e8aa9b28b23540"
+  },
+  "119": {
+    "file": "data/editions/119.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/119",
+    "sourceFilename": "Uells_Poteryannoe_nasledstvo.57376.fb2",
+    "size": 16335,
+    "sha256": "7af9f8ed6d5538888808670ff6c02fddc1ea07fa3d4fecbc5bbf49cbed2c1443",
+    "gitBlobSha": "0e79a1b363896323e38d33bfae7f7fe5a89b99cf"
+  },
+  "120": {
+    "file": "data/editions/120.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/120",
+    "sourceFilename": "Uells_Bilbi_Bezdelushka_.57328.rtf",
+    "size": 399696,
+    "sha256": "88b4068edeb0a82392abbc4f301f49562f4928d5a4ffe55bba273f1af47314aa",
+    "gitBlobSha": "ec371ff76e5d57e24e354502cfa8f147ee43f10e"
+  },
+  "121": {
+    "file": "data/editions/121.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/121",
+    "sourceFilename": "Uells_Rossiya_vo_mgle.57382.fb2",
+    "size": 129538,
+    "sha256": "31bde06499668c367a8c719426879b85ed79ec78594edbb0f3dde8c0fcc1650a",
+    "gitBlobSha": "8d2177277d844e00cafe8d8638478c04501f659e"
+  },
+  "122": {
+    "file": "data/editions/122.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/122",
+    "sourceFilename": "Uells_Priklyuchenie_chelovechestva.77682.fb2",
+    "size": 12127,
+    "sha256": "d58500ed8c276ae9ba4339dd48de81383f513682902749e8a9870cae3f39ab7a",
+    "gitBlobSha": "7f23c76ff922fba009a8f37a066f0188012c33b2"
+  },
+  "123": {
+    "file": "data/editions/123.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/123",
+    "sourceFilename": "Uells_Pravda_o_Paykrafte.57377.fb2",
+    "size": 23734,
+    "sha256": "e52bafe9d317e3e24eb798e91dd924f1426a72e35a0141d860e9b8790bcc45b1",
+    "gitBlobSha": "bcdb2da5596417908d705ceeb3a836ca86d68ea3"
+  },
+  "124": {
+    "file": "data/editions/124.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/124",
+    "sourceFilename": "Uells_Bog_Dinamo.57329.rtf",
+    "size": 21385,
+    "sha256": "a8f3626330c1af1c89e4468a1f5d646c748f7da9ec5aaf35138bc133ea1a2fa6",
+    "gitBlobSha": "100e88aac3c50ce0dad8c67192a8ee80e0f036ba"
+  },
+  "125": {
+    "file": "data/editions/125.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/125",
+    "sourceFilename": "Uells_Rozhdennyie_zvezdami.118984.fb2",
+    "size": 49573,
+    "sha256": "983900d146baef629292dcd1604dc709d67806977ff7591370dcd84170f6c318",
+    "gitBlobSha": "16b270046ef466c8e66a49c6e270be4467edadef"
+  },
+  "126": {
+    "file": "data/editions/126.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/126",
+    "sourceFilename": "Uells_Rasskaz_o_XX_veke.57379.fb2",
+    "size": 10943,
+    "sha256": "589fc9f55e5e31944e9a91892bc1404fe973526c0da3ce08109809085a964c73",
+    "gitBlobSha": "3aec402474e6d3d6d882e46a18612edbb0ec40e2"
+  },
+  "127": {
+    "file": "data/editions/127.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/127",
+    "sourceFilename": "Uells_Bog_Dollar.77696.rtf",
+    "size": 4920,
+    "sha256": "8d588ff857a1e01e681e39ec65a7f7c8c15efd91bca0419eda6496a33869bc70",
+    "gitBlobSha": "3aa13d22b7ffa5ab90406f738c2f6d6fd2c95690"
+  },
+  "128": {
+    "file": "data/editions/128.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/128",
+    "sourceFilename": "Uells_Rozhdyonnyie_zvyozdami_otryivok_iz_romana_.61870.fb2",
+    "size": 27286,
+    "sha256": "57e507769a338e0cc1114fc96fdd4e3ce067822f2b8e00f6b6c54ebe93787391",
+    "gitBlobSha": "760f14619c88a9d829ab45273dabe52907c1810b"
+  },
+  "129": {
+    "file": "data/editions/129.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/129",
+    "sourceFilename": "Uells_Razmyishleniya_o_deshevizne_i_tetushka_Sharlotta.151191.fb2",
+    "size": 10357,
+    "sha256": "280bf3e4f4029298870446bd88c36521a0e73cb80eb09ecba318ade7a99d368f",
+    "gitBlobSha": "89402b3fe66388247014b9fa693cbebe4d92cd71"
+  },
+  "130": {
+    "file": "data/editions/130.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/130",
+    "sourceFilename": "Uells_Bolezn_parlamentov.77695.rtf",
+    "size": 45692,
+    "sha256": "82a10920fba431aa908a3b290f4681ade8eb4a55b0f17f5a04f8ff2cbbf579e0",
+    "gitBlobSha": "38bb2723e1b39cc880f47d271e6901c18aa0e566"
+  },
+  "131": {
+    "file": "data/editions/131.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/131",
+    "sourceFilename": "Uells_Samovlastie_mistera_Parema.77694.fb2",
+    "size": 515710,
+    "sha256": "feaaa32dc4f95dcd414933e963754fcf1cacad26ca104e9270e33021b05ff5f8",
+    "gitBlobSha": "629720413904e9a4990d2a6d7cf099fedcff1228"
+  },
+  "132": {
+    "file": "data/editions/132.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/132",
+    "sourceFilename": "Uells_Rod_di_Sorno.118983.fb2",
+    "size": 16945,
+    "sha256": "49210697b2d82ef4c46859f6c58f5feb1e6d40a2776b1ad6d0d42a7907eb2dcf",
+    "gitBlobSha": "1d66329a8b972aa67d323a1fe51c99388dc8ec49"
+  },
+  "133": {
+    "file": "data/editions/133.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/133",
+    "sourceFilename": "Uells_Chalavek-nevidzimka_na_belorusskom_yazyike_.57332.rtf",
+    "size": 334673,
+    "sha256": "94759867e72831d2b1a616947766d99670e98bf2dd7dcbf957373707e2c835f6",
+    "gitBlobSha": "caf3de03f1dfc5219d4f4a655d408303df233055"
+  },
+  "134": {
+    "file": "data/editions/134.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/134",
+    "sourceFilename": "Uells_Sokrovische_v_lesu.57384.fb2",
+    "size": 17316,
+    "sha256": "abb5adf687282b75cda7509e0b7f3c3dee61f3a18371ae2a2ac845617d24cc4d",
+    "gitBlobSha": "32e50b177137b9201d3a4281cfebf3665a0b0747"
+  },
+  "135": {
+    "file": "data/editions/135.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/135",
+    "sourceFilename": "Uells_Chelovek_kotoryiy_delal_almazyi.57333.rtf",
+    "size": 18105,
+    "sha256": "b587a885a403032bb7d808342ee49e28dbfebc9b1af52da3b46b21ab6fd66ee1",
+    "gitBlobSha": "d9d9ba9899cab07bbe89ef5ac061acc3ff4a9bcf"
+  },
+  "136": {
+    "file": "data/editions/136.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/136",
+    "sourceFilename": "Uells_Son.57385.fb2",
+    "size": 504461,
+    "sha256": "f58e25ebba604e8c4f2ddaf25b7eb336ae482947a969d2f7a15b9c9250dd5176",
+    "gitBlobSha": "3d48c1b593238e80b63aa4ae3bb99f5a5a5c533e"
+  },
+  "137": {
+    "file": "data/editions/137.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/137",
+    "sourceFilename": "Uells_Chelovek-nevidimka.77705.rtf",
+    "size": 312391,
+    "sha256": "55194f9fd974d5e76d60aabc37bf5e400323cd0286552c00a9e84cedc2e069c7",
+    "gitBlobSha": "864e8d7d3e7c8d34d2a73c94387d1eb928601bb5"
+  },
+  "138": {
+    "file": "data/editions/138.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/138",
+    "sourceFilename": "Uells_Sovremennaya_utopiya.57386.fb2",
+    "size": 68873,
+    "sha256": "e2af508842977e4a7876565e4e2266c7dc7c1bf410f77fe8a7291d2c3457ff6f",
+    "gitBlobSha": "9700604337cf1f6cb500617c10039973a4f07db1"
+  },
+  "139": {
+    "file": "data/editions/139.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/139",
+    "sourceFilename": "Uells_Chto_edyat_pisateli.151186.rtf",
+    "size": 10812,
+    "sha256": "d027a88b8b98055095c9b4df27957cb3f77f6a385adedb7b9a4e21f370a0f129",
+    "gitBlobSha": "719646420c759c0a7ea2f0ddfe9786329430b28f"
+  },
+  "140": {
+    "file": "data/editions/140.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/140",
+    "sourceFilename": "Uells_Sovremennyiy_roman.77693.fb2",
+    "size": 41225,
+    "sha256": "9d090419fb25836c13786318c6e4a620176b460b4c8d3098238a26dcd9adcbe5",
+    "gitBlobSha": "c77a289b3f474bc6b1883a6eff4a2d2ee240f539"
+  },
+  "141": {
+    "file": "data/editions/141.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/141",
+    "sourceFilename": "Uells_Stati.57387.fb2",
+    "size": 239731,
+    "sha256": "c4d4e49e0c7eb47dba85be9af75db820d0bd32ceab45a0fc8886dfd23bd7b396",
+    "gitBlobSha": "5e9a98ec460604142d4f4653ba82b8d39a4faec7"
+  },
+  "142": {
+    "file": "data/editions/142.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/142",
+    "sourceFilename": "Uells_Chto_oznachaet_dlya_chelovechestva_prochnyiy_mir.77706.rtf",
+    "size": 22647,
+    "sha256": "1d2695707bcfcd2e25163fb636c467c23c4376f785dd3e73134185825b3a8e27",
+    "gitBlobSha": "0680c8983ef231adf398fabebee766ec3fd87d83"
+  },
+  "143": {
+    "file": "data/editions/143.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/143",
+    "sourceFilename": "Uells_Chudesnoe_poseschenie.57336.rtf",
+    "size": 291935,
+    "sha256": "22563e9dc7ac9199863c369ab1f05d62b7d8f05d71a56c69ea5db1c036f0b674",
+    "gitBlobSha": "0681d1e2f22cb4d2e23e8e304f85532a186c9137"
+  },
+  "144": {
+    "file": "data/editions/144.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/144",
+    "sourceFilename": "Uells_Igrok_v_kroket.57344.rtf",
+    "size": 92431,
+    "sha256": "3c534be863b59d96a4a66091ad6ed4c7ba79c138ab4c30b1c9369394aa5d2b7e",
+    "gitBlobSha": "c350542dbde1d588c173e85c9ce8dc0d0989d7bc"
+  },
+  "145": {
+    "file": "data/editions/145.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/145",
+    "sourceFilename": "Uells_Demokratiya_v_zaplatah.77700.rtf",
+    "size": 11095,
+    "sha256": "84a8c06cc955502439625d61201491b1a1bf2c72965ab7a3ee9e3ca64c801dd4",
+    "gitBlobSha": "1e2dbe5128800c01bc8135a2883bb1fc717759fc"
+  },
+  "146": {
+    "file": "data/editions/146.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/146",
+    "sourceFilename": "Uells_Iskushenie_Herringeya.57345.rtf",
+    "size": 14540,
+    "sha256": "874aa419b20313e823aff0f8d598705fa70631dc15e600f6a92e5482f69ce8ad",
+    "gitBlobSha": "e4b6ab09b6adfa18fe35c313eeecb3e66bebe1ca"
+  },
+  "147": {
+    "file": "data/editions/147.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/147",
+    "sourceFilename": "Uells_Dokladom_Yad_imenuemyiy_istoriey_puteshestvennik_snova....77699.rtf",
+    "size": 45783,
+    "sha256": "2c23325c5b783c4bf2ef94c4823712efea151e2009a5b807cf8032acb07862fe",
+    "gitBlobSha": "13d5992d16331b956923b4638a90404bc6847803"
+  },
+  "148": {
+    "file": "data/editions/148.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/148",
+    "sourceFilename": "Uells_Ispanskaya_zagadka.77690.rtf",
+    "size": 6622,
+    "sha256": "2267226b795fe3f6ef4d4c2d319da7866930704d846ac32158160931af5f0701",
+    "gitBlobSha": "6f28fe4fe6d04aa0f019ab38af77245c67068fee"
+  },
+  "149": {
+    "file": "data/editions/149.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/149",
+    "sourceFilename": "Uells_Istoriya_mira.57347.rtf",
+    "size": 645508,
+    "sha256": "146a06557e2b33a41f8889a23fffb80b5cf66d06668f9f55997e4ebd449679d9",
+    "gitBlobSha": "b533eee0febe93ba3b563edc4f605a4b6fc71509"
+  },
+  "150": {
+    "file": "data/editions/150.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/150",
+    "sourceFilename": "Uells_Dolina_paukov.61865.rtf",
+    "size": 22524,
+    "sha256": "e55e1c72d64c055bd2b3c091904d642d0f885d55845ac8d712b8bdb4e67cb6a3",
+    "gitBlobSha": "eb43eaffdaf75557f6ee9e4f74a0c75ff086cc94"
+  },
+  "151": {
+    "file": "data/editions/151.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/151",
+    "sourceFilename": "Uells_Istoriya_mistera_Polli.57348.rtf",
+    "size": 437755,
+    "sha256": "dd9a57cc63d4b985e3f96faacf38ca9f4ae0560462abb480af7a510aad033b30",
+    "gitBlobSha": "5c1a6de3a51b4793408221b29dc72fbbe05515b3"
+  },
+  "152": {
+    "file": "data/editions/152.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/152",
+    "sourceFilename": "Uells_Dver_v_stene.151183.rtf",
+    "size": 41524,
+    "sha256": "da3bb089e2089bbf72d96d4e6e0381919d386ca1e24dfefe033fe974e933b9e5",
+    "gitBlobSha": "17947701ca8cb55dae1d42c61ce47b7101103b89"
+  },
+  "153": {
+    "file": "data/editions/153.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/153",
+    "sourceFilename": "Uells_Dzhimmi_-_pucheglazyiy_bog.77698.rtf",
+    "size": 27923,
+    "sha256": "b2e3a46a1e31ca4631edc9af9e11c126f5650715fba8c56c9e001b3a6c89c6f8",
+    "gitBlobSha": "10a3d6c739f2bb4197db823daae4b9c09d0c1403"
+  },
+  "154": {
+    "file": "data/editions/154.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/154",
+    "sourceFilename": "Uells_Istoriya_pokoynogo_mistera_Elveshema.57349.rtf",
+    "size": 39598,
+    "sha256": "3134fe3fce56ae384612b9fe3a9c8f1740bd40e6fe9ce0ce1ae2a2db25247916",
+    "gitBlobSha": "01ecd673d048c5975d76b78b6fa0af7aad9fd530"
+  },
+  "155": {
+    "file": "data/editions/155.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/155",
+    "sourceFilename": "Uells_Kanikulyi_mistera_Ledbettera.57350.rtf",
+    "size": 40009,
+    "sha256": "9502841a932a10143f505de99d10bf2e1ce70b59db7c10dbec5df025532944a7",
+    "gitBlobSha": "93b6aa8c12df0dd38e0a112b707cd18daf483ac5"
+  },
+  "156": {
+    "file": "data/editions/156.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/156",
+    "sourceFilename": "Uells_Eto_byilo_v_kamennom_veke.57341.rtf",
+    "size": 124917,
+    "sha256": "52f13c7e7e0165847625abb6456afc9acd0283168f3938f9286363f6a5be657c",
+    "gitBlobSha": "303f1348b179f0263075b6c6da1848b2fbd23cd7"
+  },
+  "157": {
+    "file": "data/editions/157.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/157",
+    "sourceFilename": "Uells_Kipps.77681.rtf",
+    "size": 663230,
+    "sha256": "01780eb1184675356e31c720b5a17b7506c87b9dc1d24e33980d5d3f9eedc8d8",
+    "gitBlobSha": "ffdd622e241ed698fcfe764b6a7c4f074489142a"
+  },
+  "158": {
+    "file": "data/editions/158.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/158",
+    "sourceFilename": "Uells_Filmer.57342.rtf",
+    "size": 39872,
+    "sha256": "c9d1e08cd55a45716314d428df5c5bcbf315a656d4f83e280b4b2706a00f7453",
+    "gitBlobSha": "2ba79ac69daf9a915cda4f42c30ae999bee0dd50"
+  },
+  "159": {
+    "file": "data/editions/159.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/159",
+    "sourceFilename": "Uells_Hrustalnoe_yaytso.57343.rtf",
+    "size": 40476,
+    "sha256": "137868d1b01448fad3c11f66c61331eb71604707492bbf563890ad775c8cc21c",
+    "gitBlobSha": "078143093b464d751ab12c03a5a3fb066ddf65a3"
+  },
+  "160": {
+    "file": "data/editions/160.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/160",
+    "sourceFilename": "Uells_Klad_mistera_Brishera.57352.rtf",
+    "size": 22512,
+    "sha256": "8ad28463377250d66b879ac3645a33db6f15293dc3acaafa52bddc515e6f7ae2",
+    "gitBlobSha": "f69a405ea3271eb30f6c21c44eaf461a0ba2aa1f"
+  },
+  "161": {
+    "file": "data/editions/161.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/161",
+    "sourceFilename": "Uells_Idealnyiy_grazhdanin.77691.rtf",
+    "size": 14338,
+    "sha256": "92913fd421e23447ccf7051c2f45685f9171ce510a077e7fa668013d7081831a",
+    "gitBlobSha": "0de2f1c38eeb85be07d4349f15991349f8b72b11"
+  },
+  "162": {
+    "file": "data/editions/162.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/162",
+    "sourceFilename": "Uells_Klang-utang_ostrova_Borneo.61867.rtf",
+    "size": 16619,
+    "sha256": "7f0928b053628ae95b7d4ce63a6042726ee141c19afabc07a9ab97aeeb234a68",
+    "gitBlobSha": "be04772758044f0749b61c2e2c7b83c94ecc16fb"
+  },
+  "163": {
+    "file": "data/editions/163.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/163",
+    "sourceFilename": "Uells_Kogda_spyaschiy_prosnetsya.77680.rtf",
+    "size": 488625,
+    "sha256": "757aeb3d6700e1b9bb2cd5d12d4c047f26ebf31fddd959a2f555797787449219",
+    "gitBlobSha": "815e5b354ea7dab7635bb2cf27fc456040cfb285"
+  },
+  "164": {
+    "file": "data/editions/164.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/164",
+    "sourceFilename": "Uells_Kolesa_fortunyi.57354.rtf",
+    "size": 345750,
+    "sha256": "a5da5c406d12ceca98934f0cb1d0917b7e26bfe1d1fb6e370c1f8f41a2d3b95b",
+    "gitBlobSha": "605e69dddf9650025cff55dcfeacbfc957c6e328"
+  },
+  "165": {
+    "file": "data/editions/165.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/165",
+    "sourceFilename": "Uells_Korol_po_pravu.151188.rtf",
+    "size": 265492,
+    "sha256": "f58957d2d176dcf518e2c024fcf2c90fd2e1629dc5f3f4fd7f73ba1acc217705",
+    "gitBlobSha": "4a31f21820453f81bf0823aca23584703a8d368a"
+  },
+  "166": {
+    "file": "data/editions/166.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/166",
+    "sourceFilename": "Uells_Krasnyiy_grib.57356.rtf",
+    "size": 27130,
+    "sha256": "3e5dbeaac623fdb2c31938bf1e84557a17ed5f2fd283b09ac7441f5d0348ed72",
+    "gitBlobSha": "2209d443a804a40f4f88dec21e4601273fc21864"
+  },
+  "167": {
+    "file": "data/editions/167.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/167",
+    "sourceFilename": "Uells_Kstati_o_Dolores.57357.rtf",
+    "size": 583556,
+    "sha256": "ae87d0e0e3fceffcc95fc4daa0b3571f4f5b015158b5aa7180802749c0ed83e4",
+    "gitBlobSha": "170fe79c44bf58c522c4d35009d4844a371dab81"
+  },
+  "168": {
+    "file": "data/editions/168.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/168",
+    "sourceFilename": "Uells_Tono_Benge.57394.rtf",
+    "size": 871676,
+    "sha256": "a2235418c5c3deba231aa50571615bcd7cf2812756a545c81a064789e0d47e8a",
+    "gitBlobSha": "07eb495621c7f63374a6b1f0c51ab6390e00641f"
+  },
+  "169": {
+    "file": "data/editions/169.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/169",
+    "sourceFilename": "Uells_Osvobozhdennyiy_mir.57371.rtf",
+    "size": 408417,
+    "sha256": "8dda844e08e190f716d030073ddfab06c59fe74c2ed90bcfcb46cc35d7faa598",
+    "gitBlobSha": "9b9bb987eff6498d83e0b8ed957a74fdf66da048"
+  },
+  "170": {
+    "file": "data/editions/170.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/170",
+    "sourceFilename": "Uells_Volshebnaya_lavka.57403.rtf",
+    "size": 24666,
+    "sha256": "91015c1dfc972ceda6c8793c20b87bea2bb0168bca06e024112f21e0836ab7d6",
+    "gitBlobSha": "900b61c845b1ffa32322ea861baa1d214c8175a7"
+  },
+  "171": {
+    "file": "data/editions/171.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/171",
+    "sourceFilename": "Uells_Sovremennaya_utopiya.57386.rtf",
+    "size": 70056,
+    "sha256": "bb5265433ac2ef35245b0a0bb4dbacf82aed08d9c4aeb87ed4884056abe3982d",
+    "gitBlobSha": "cf365886ff818c730961ca9d92609d6603b327fb"
+  },
+  "172": {
+    "file": "data/editions/172.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/172",
+    "sourceFilename": "Uells_Predislovie_k_pervomu_russkomu_sobraniyu_sochineniy.77684.rtf",
+    "size": 17030,
+    "sha256": "32c88dc4f526c99210ed7fcbb3e59e3d3fe6305f240a20eb482af4f274dfadb3",
+    "gitBlobSha": "498b607c1875e23e53a20e5886c75275b94e66fc"
+  },
+  "173": {
+    "file": "data/editions/173.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/173",
+    "sourceFilename": "Uells_Mister_Skelmersdeyl_v_strane_fey.57361.rtf",
+    "size": 30474,
+    "sha256": "7264a9045d095e6e41c5527c50cd935c6c958c8b9765b8f6cebd03bc7d8dffd5",
+    "gitBlobSha": "dc4f6a46601f0f3dde9bd8ad5a63a490f7d19e0d"
+  },
+  "174": {
+    "file": "data/editions/174.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/174",
+    "sourceFilename": "Uells_Lyubov_i_mister_Lyuishem.57358.rtf",
+    "size": 412397,
+    "sha256": "f0016aa72337e9beb1dafd1981ee97acbde1204736b9dca7089189142dc06f5c",
+    "gitBlobSha": "058b184893b8698971c5c551895ea2ab6f095d6b"
+  },
+  "175": {
+    "file": "data/editions/175.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/175",
+    "sourceFilename": "Uells_Torzhestvo_chuchelnika.57395.rtf",
+    "size": 10819,
+    "sha256": "47dc5bd5d79c0cbf80ebab5dae2ec173c5cc3c98a0e13601efceec6d44480aa6",
+    "gitBlobSha": "7b1385f94f366729356107bfa37cb369036dcfb5"
+  },
+  "176": {
+    "file": "data/editions/176.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/176",
+    "sourceFilename": "Uells_Lyudi_kak_bogi.98374.rtf",
+    "size": 511649,
+    "sha256": "d7f6cd13532c6164e5497b1788e92bb17e249fdf7af5579023488c4b48b044ce",
+    "gitBlobSha": "4d23a3c98763f3a323e0c4643ee66c40beefeedb"
+  },
+  "177": {
+    "file": "data/editions/177.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/177",
+    "sourceFilename": "Uells_O_Chestertone_i_Belloke.77679.rtf",
+    "size": 16529,
+    "sha256": "9affa21228f72596d819ac8d14e0e8a698ee6b5038c52fde72c70d02e45f265a",
+    "gitBlobSha": "a619839e30d4b7c41348fa242fb5e621f9b42b1b"
+  },
+  "178": {
+    "file": "data/editions/178.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/178",
+    "sourceFilename": "Uells_Voyna_mirov.77702.rtf",
+    "size": 444177,
+    "sha256": "f0b639733744d36597ae4227062eab0b93c2b252147edda13eb08b15eb6815f1",
+    "gitBlobSha": "a32c018e62a53d4e9788c8dd041ab85bdce1a9e7"
+  },
+  "179": {
+    "file": "data/editions/179.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/179",
+    "sourceFilename": "Uells_Otkryitoe_pismo_Anatolyu_Fransu_v_den_ego_vosmidesyatiletiya.77675.rtf",
+    "size": 7836,
+    "sha256": "3b3416405610356acacef5431e817d2d607a1f9d23cbbcb488d0d63b6bec5411",
+    "gitBlobSha": "88e44b921c7867151b324c75b62334ae8ee5646d"
+  },
+  "180": {
+    "file": "data/editions/180.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/180",
+    "sourceFilename": "Uells_Predislovie_k_romanu_Voyna_v_vozduhe.77685.rtf",
+    "size": 5610,
+    "sha256": "0ae16287765f22cad81b7921d8983f5df5b9f6e175e1f5d33df7c38493504915",
+    "gitBlobSha": "b47b9bb8edfc6520c5e48ab983e47116d581be84"
+  },
+  "181": {
+    "file": "data/editions/181.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/181",
+    "sourceFilename": "Uells_Sovremennyiy_roman.77693.rtf",
+    "size": 42469,
+    "sha256": "0b654dca1ae64ecfdc8fa5c1fc06e0c9134810ffde56765c0a3abaa3fda90fa0",
+    "gitBlobSha": "7061b30cc62b46c60023afd57ada012ad38a6421"
+  },
+  "182": {
+    "file": "data/editions/182.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/182",
+    "sourceFilename": "Uells_Tsarstvo_muravev.57331.rtf",
+    "size": 37714,
+    "sha256": "c54e467f500d9a3c51bca4d8b70e602b97aa1b6e1f77f52c6d017035ff607ce9",
+    "gitBlobSha": "9d1e969f99c18fc874f8364c1da3604f20f49bf2"
+  },
+  "183": {
+    "file": "data/editions/183.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/183",
+    "sourceFilename": "Uells_Mashina_vremeni.137029.rtf",
+    "size": 219085,
+    "sha256": "d010b1aeb240c9184a73d2ace17e48dce7cd3381d9d52304fa41164a438871e5",
+    "gitBlobSha": "1b4480102f26c2e7045a0a1f1e65cf59b67185af"
+  },
+  "184": {
+    "file": "data/editions/184.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/184",
+    "sourceFilename": "Uells_Morskaya_Dama.98115.rtf",
+    "size": 296353,
+    "sha256": "940385677376871dff51c6370df009e3c8769436b9e90a69353477384813b6c0",
+    "gitBlobSha": "c96f06af27c925547dd73007d342da9e16d95671"
+  },
+  "185": {
+    "file": "data/editions/185.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/185",
+    "sourceFilename": "Uells_Predislovie_k_sborniku_Sem_znamenityih_romanov.77686.rtf",
+    "size": 13290,
+    "sha256": "e904daafa356b977d4c4931f32ce1fad96a4e602fb3bda6565cbbd4116cb4cb8",
+    "gitBlobSha": "29837a87e422d846928f64ef43c64dd7907c7fb7"
+  },
+  "186": {
+    "file": "data/editions/186.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/186",
+    "sourceFilename": "Uells_Voyna_v_vozduhe.57402.rtf",
+    "size": 587474,
+    "sha256": "619e050e68768877a0fbde0e11aa235aedeb2346a1c4270725d78767ae5921b2",
+    "gitBlobSha": "b3c0b4cde170392a1f3cbb9c491e82ae1f7afc59"
+  },
+  "187": {
+    "file": "data/editions/187.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/187",
+    "sourceFilename": "Uells_Stati.57387.rtf",
+    "size": 240210,
+    "sha256": "f941f438797baca10fd870dd2ae91e4fe4bb23de49309c8858afbcf91bc67ac2",
+    "gitBlobSha": "0c33879060ab4190fb4c5cf5b5f8527a0c094a40"
+  },
+  "188": {
+    "file": "data/editions/188.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/188",
+    "sourceFilename": "Uells_Pauchya_dolina.151189.rtf",
+    "size": 25638,
+    "sha256": "8b174e0e69d97a525c34479fe274c037aae13e169cb87174fffcc4a57ffd83a4",
+    "gitBlobSha": "a64b8a60b66c355bd9c400c170e5069009664baa"
+  },
+  "189": {
+    "file": "data/editions/189.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/189",
+    "sourceFilename": "Uells_O_nekotoryih_vozmozhnyih_otkryitiyah.77677.rtf",
+    "size": 19255,
+    "sha256": "c20e70c49b6c68e6b892bfcf3a22ad4092ca2995e31dc00dd78e9644e6937680",
+    "gitBlobSha": "1ab8708b311ac5b8d7035ff87adfcdd5005a0490"
+  },
+  "190": {
+    "file": "data/editions/190.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/190",
+    "sourceFilename": "Uells_Mister_Bletsuorsi_na_ostrove_Rempol.57360.rtf",
+    "size": 537372,
+    "sha256": "2ccb4b8a155947ecf48076de63828d58dd0cf2a4aaf4fc410ac0eded18616960",
+    "gitBlobSha": "6ff40961e527dcb7c80eb6db9840b72d0135df33"
+  },
+  "191": {
+    "file": "data/editions/191.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/191",
+    "sourceFilename": "Uells_Tsvetenie_neobyiknovennoy_orhidei.57338.rtf",
+    "size": 19179,
+    "sha256": "ecb4dbfa342d54b41057318f2229bca8ceaca63080b163c25e29fd348a68c8ba",
+    "gitBlobSha": "1777e3fc1a2ee0a34b356d4faaf48ab624d40fe5"
+  },
+  "192": {
+    "file": "data/editions/192.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/192",
+    "sourceFilename": "Uells_Morskaya_Dama_Uzor_iz_lunnogo_sveta.61868.rtf",
+    "size": 255438,
+    "sha256": "88c17d77fedc433a1fdc947ef295b8c4950ed8be1239cefcdb8aaa6569aa48e7",
+    "gitBlobSha": "e832a27b7511d41771ebcd63871cccd8b12daf15"
+  },
+  "193": {
+    "file": "data/editions/193.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/193",
+    "sourceFilename": "Uells_Preparat_pod_mikroskopom.57378.rtf",
+    "size": 45254,
+    "sha256": "81ec9a34872930c956bb5825d383cdf001a29a48fa938c7564428ae53677cb41",
+    "gitBlobSha": "8f30b173579db93a07585f0fca16767a0ae97a0a"
+  },
+  "194": {
+    "file": "data/editions/194.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/194",
+    "sourceFilename": "Uells_Yabloko.61866.rtf",
+    "size": 19469,
+    "sha256": "a02411040e7e71a2763c299b169d16ea97d5be37a6a0b529803da1fa681f2f66",
+    "gitBlobSha": "2d195cb012c57d5070f3545da59982c0541f6f09"
+  },
+  "195": {
+    "file": "data/editions/195.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/195",
+    "sourceFilename": "Uells_Mister_Layons_zaschischaet_ot_moih_napadok_Gitlera.77688.rtf",
+    "size": 11788,
+    "sha256": "7808c31c106a97afe965919f12e5c3d2277d605b59b17deea3aa43262a487514",
+    "gitBlobSha": "2460ad5b9ee87d6dd0d2dd6929ea833f5514e124"
+  },
+  "196": {
+    "file": "data/editions/196.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/196",
+    "sourceFilename": "Uells_Stati_-_2.57388.rtf",
+    "size": 162602,
+    "sha256": "b493541948722af0fef2267f7815b9bbdd982df42c2d2fa99ee3da9670a059cf",
+    "gitBlobSha": "933b4e72ee0c75b70a4c02ac50e06e820f981430"
+  },
+  "197": {
+    "file": "data/editions/197.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/197",
+    "sourceFilename": "Uells_Pervyie_lyudi_na_Lune.57372.rtf",
+    "size": 395231,
+    "sha256": "98c5df9bfc6bf8fe37f9146de415ed440182cf0eeaff4d2c7a44d1e9530aa93c",
+    "gitBlobSha": "2d1608de40abaf2589eba1db701d139fa2c530ac"
+  },
+  "198": {
+    "file": "data/editions/198.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/198",
+    "sourceFilename": "Uells_V_bezdne.57396.rtf",
+    "size": 34070,
+    "sha256": "5d13787d56619b8950c64d673a8d34d523e322feaae70f589e8ff05ce21e6538",
+    "gitBlobSha": "b4cb154439196c662ec6beca36d509fea7ea0367"
+  },
+  "199": {
+    "file": "data/editions/199.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/199",
+    "sourceFilename": "Uells_O_sere_Tomase_More.77678.rtf",
+    "size": 9430,
+    "sha256": "422b6ef601283d9c16c01841d18d5b1365f74b8eebff6a735a7f522925991f48",
+    "gitBlobSha": "92542cd3fa32ff82c4b8ae1d11e38df2c718df6a"
+  },
+  "200": {
+    "file": "data/editions/200.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/200",
+    "sourceFilename": "Uells_Zhena_sera_Ayzeka_Harmana.57405.rtf",
+    "size": 728346,
+    "sha256": "9b9df13dbca270c72583ae705114e1574e2b9167045d665993a0baf61ea0e4c0",
+    "gitBlobSha": "1b1a770cbc909476542c3d9ce7e9a893869b0094"
+  },
+  "201": {
+    "file": "data/editions/201.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/201",
+    "sourceFilename": "Uells_Morskie_piratyi.57362.rtf",
+    "size": 23849,
+    "sha256": "0fefbd513607507a316fc997afbc37d67d61eeeb8b738cb6cec5d9c9b7b80c35",
+    "gitBlobSha": "f8bd994e4ae62ee74e298047a16a5c427fb66b05"
+  },
+  "202": {
+    "file": "data/editions/202.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/202",
+    "sourceFilename": "Uells_Strana_Slepyih.57389.rtf",
+    "size": 53280,
+    "sha256": "7d25392aa4784672c8f9dd11ade826356d87dcbe21cf65a18af51e6174b51921",
+    "gitBlobSha": "20061d7b1b25225869d5ebbf254a59668d4aea01"
+  },
+  "203": {
+    "file": "data/editions/203.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/203",
+    "sourceFilename": "Uells_Pischa_bogov.151195.rtf",
+    "size": 490064,
+    "sha256": "0620aa50967afadadabff8741a345282b0ac2d926db8fe3dfbf2c00dd82d250e",
+    "gitBlobSha": "89f6bd080746f1ec0b4774a81b2baa736daa48f8"
+  },
+  "204": {
+    "file": "data/editions/204.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/204",
+    "sourceFilename": "Uells_V_dni_kometyi.77704.rtf",
+    "size": 485555,
+    "sha256": "e2b453244fdcd129a33623227c191fe71efce0d4f95cbc429fc1d75bc50abed4",
+    "gitBlobSha": "43a038247c34cfa82bc1b4203e2f4d49beb7f015"
+  },
+  "205": {
+    "file": "data/editions/205.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/205",
+    "sourceFilename": "Uells_Priklyuchenie_chelovechestva.77682.rtf",
+    "size": 13286,
+    "sha256": "51cd82c3a588ecfd2a7ebab41c0263a8b947390343e523c06cdd708cd1ab5fcf",
+    "gitBlobSha": "f94bf3d295eee19a7990372af30ed2bd4a43e97a"
+  },
+  "206": {
+    "file": "data/editions/206.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/206",
+    "sourceFilename": "Uells_Zvezda.57406.rtf",
+    "size": 26637,
+    "sha256": "3d7179de17596e292452a99fa32a6da0365759759c40d62108e0b4d6bcd93462",
+    "gitBlobSha": "73b908205aa7336d790401174be54e97d0b3b0d4"
+  },
+  "207": {
+    "file": "data/editions/207.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/207",
+    "sourceFilename": "Uells_Ob_ume_i_umnichane.118982.rtf",
+    "size": 9028,
+    "sha256": "f4741b4a5df1b8e0a6c7e5355c8f5cb70eef59b75dc0ad951ee83b97e594c675",
+    "gitBlobSha": "5708841cc8e8192c36c8c7580f38e5cb05aadfd1"
+  },
+  "208": {
+    "file": "data/editions/208.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/208",
+    "sourceFilename": "Uells_Nauka_i_mirovoe_obschestvennoe_mnenie.77674.rtf",
+    "size": 58342,
+    "sha256": "62d06dec36db9def98d2182a6ba398a624e7951763fbe17e5015cee19b9fbd88",
+    "gitBlobSha": "929693fb4a713d239b7f9e9ac933bf19de33fc35"
+  },
+  "209": {
+    "file": "data/editions/209.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/209",
+    "sourceFilename": "Uells_Strannaya_orhideya.57390.rtf",
+    "size": 19217,
+    "sha256": "2e8a7c8a513a2dbc5d23a4dae68c4d68847b127b47659650b77d5773505f5361",
+    "gitBlobSha": "3d11b5e3e3ce76e343cd3fa9203ee576a4815d68"
+  },
+  "210": {
+    "file": "data/editions/210.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/210",
+    "sourceFilename": "Uells_V_observatorii_Avu.57398.rtf",
+    "size": 16489,
+    "sha256": "d214427750b347a4a0d1d239458051248fba2e6fc0674306b477954bf924b8b7",
+    "gitBlobSha": "fa2c5237ed6a1d0944e28c1522c6a1c2f6d3bc8e"
+  },
+  "211": {
+    "file": "data/editions/211.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/211",
+    "sourceFilename": "Uells_Rasskaz_o_XX_veke.57379.rtf",
+    "size": 12431,
+    "sha256": "2cffb5b7ec85941c01d030b162376fa0efaf4e762751852273dfa6671297f77b",
+    "gitBlobSha": "5dbc822a445d458f8c9a1d8f49f3012a6801723d"
+  },
+  "212": {
+    "file": "data/editions/212.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/212",
+    "sourceFilename": "Uells_Pohischennaya_batsilla.57374.rtf",
+    "size": 16618,
+    "sha256": "3fd8532b0d0a1941b462655ca450a196330fd91b6ffad5263376ffe1b81ec3be",
+    "gitBlobSha": "247a0da9ddb3e6ccb83c3bb23b35252e4f8d0f2a"
+  },
+  "213": {
+    "file": "data/editions/213.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/213",
+    "sourceFilename": "Aldani_Fata-Morgana_2_Fata-Morgana_N2.132583.rtf",
+    "size": 3415363,
+    "sha256": "5709e8fc0269048acdc661e936e7d05ad9b790dbc8b70b7955d18dc0aa218f08",
+    "gitBlobSha": "02498b31fa17b53e96e02b452953b5bb5f09fc96"
+  },
+  "214": {
+    "file": "data/editions/214.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/214",
+    "sourceFilename": "Uells_Ob_ume_i_umnichane_I_kstati_o_nekom_Krihtone_.57366.rtf",
+    "size": 9117,
+    "sha256": "ade7c03780615f621afc757e312213cc091a46fa27130bb19fc3f1ec1d230cca",
+    "gitBlobSha": "8c7e1357167a57126ffa32de03d73216c01ab42c"
+  },
+  "215": {
+    "file": "data/editions/215.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/215",
+    "sourceFilename": "Uells_Neizvestnyiy_soldat_Velikoy_voynyi.77673.rtf",
+    "size": 10938,
+    "sha256": "a9e813fb2273c954c385442822828135d46ca78279d47040355a5657a7fe34fc",
+    "gitBlobSha": "0bae8f4b5937e09ed4f4778bba10b2118fc47301"
+  },
+  "216": {
+    "file": "data/editions/216.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/216",
+    "sourceFilename": "Uells_Vayna_susvetay_na_belorusskom_yazyike_.57399.rtf",
+    "size": 357694,
+    "sha256": "86c1d035e64b31c010feb364fd50cad6d463287be295ba3f39e987e1bde1f663",
+    "gitBlobSha": "d2f848f57b7846a6e9898ec5804e92769dd560f8"
+  },
+  "217": {
+    "file": "data/editions/217.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/217",
+    "sourceFilename": "Uells_Razmyishleniya_o_deshevizne_i_tetushka_Sharlotta.151191.rtf",
+    "size": 11465,
+    "sha256": "c13db9549049bf090e390fb73fee77fec253e45cdb68c94f7f62e12212891977",
+    "gitBlobSha": "9e8302d1d7f34a0f862a13406446eb9704a4524c"
+  },
+  "218": {
+    "file": "data/editions/218.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/218",
+    "sourceFilename": "Uells_Strausyi_s_molotka.57391.rtf",
+    "size": 13432,
+    "sha256": "c7337029efe4faaf18133100f4f3fb1f612e5e87c320d0ac6b4172da3ba5501c",
+    "gitBlobSha": "28d7ad88823e646d661f2f3164c33a1ae21beb63"
+  },
+  "219": {
+    "file": "data/editions/219.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/219",
+    "sourceFilename": "Uells_Poteryannoe_nasledstvo.57376.rtf",
+    "size": 17419,
+    "sha256": "8ee16628f4bd6550ac19803483404bbf11e9fa68b868e29e482b033ecbf113a4",
+    "gitBlobSha": "cdef4ca3eed09598667011fc8d7a184017ee9ee4"
+  },
+  "220": {
+    "file": "data/editions/220.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/220",
+    "sourceFilename": "Uells_Anna-Veronika.57325.rtf",
+    "size": 581784,
+    "sha256": "53a31d36816938258d28e63fb623c3be73625e2e188808ff55a77a031834f65b",
+    "gitBlobSha": "8c8c5f0631fe1876fc4eb8d8f7a38c95644f9fee"
+  },
+  "221": {
+    "file": "data/editions/221.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/221",
+    "sourceFilename": "Uells_Vek_spetsializatsii.77703.rtf",
+    "size": 10340,
+    "sha256": "a3a242c69b7898436b97d5297dbe351f22082445c441599ca4b66efeca97c795",
+    "gitBlobSha": "6d176430f53c279fd95f051bc62e06fac5faaa3b"
+  },
+  "222": {
+    "file": "data/editions/222.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/222",
+    "sourceFilename": "Uells_Oblik_gryaduschego.118985.rtf",
+    "size": 206941,
+    "sha256": "36ae9097d22d0ad373fc84237fbfb22dd25ddc116bfacf73ed29656b6288f6fa",
+    "gitBlobSha": "c42bc3e219f2a65819a8fe9d86fbf0dc3ff9cfcf"
+  },
+  "223": {
+    "file": "data/editions/223.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/223",
+    "sourceFilename": "Uells_Neobhodima_ostorozhnost.57363.rtf",
+    "size": 613545,
+    "sha256": "fc726b1bd508abf2f3e1e08bb2cdedd3c0075ac5c428ffbbf8c52c9db6bbf22c",
+    "gitBlobSha": "6230311d1cd0377698e6f368cd146b12d3705bca"
+  },
+  "224": {
+    "file": "data/editions/224.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/224",
+    "sourceFilename": "Uells_Suschestva_kotoryie_zhivut_na_Marse.151192.rtf",
+    "size": 25499,
+    "sha256": "ba8ebfbde65f73956d6fe97168643af0be62b30258b64267113ca8182dd3f755",
+    "gitBlobSha": "02d6cfd4ff86212f669929dd26394e308fda90d9"
+  },
+  "225": {
+    "file": "data/editions/225.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/225",
+    "sourceFilename": "Uells_Rod_di_Sorno.118983.rtf",
+    "size": 10772,
+    "sha256": "38e26311aa6368d505200305094eff3ebc1bde65966366aa63de1c58a491bf79",
+    "gitBlobSha": "de5fe0517afacacf1e7fbfb4a160aa9658031657"
+  },
+  "226": {
+    "file": "data/editions/226.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/226",
+    "sourceFilename": "Uells_Armageddon.151184.rtf",
+    "size": 54955,
+    "sha256": "5b2ae1d25558a49dbec4b7a9211d6b1cbe80ecf3754e3a880335dc95479d3bb7",
+    "gitBlobSha": "10fae8af13ed1035f7200be90d909810172f8816"
+  },
+  "227": {
+    "file": "data/editions/227.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/227",
+    "sourceFilename": "Uells_Pravda_o_Paykrafte.57377.rtf",
+    "size": 24475,
+    "sha256": "7c2c19a7ddcf99b1dec9a8443f4f088c494b14a7c7e68ea96ffb1e2e8a3bb38a",
+    "gitBlobSha": "25ae60f593b471214a058d706a50e03a2c156440"
+  },
+  "228": {
+    "file": "data/editions/228.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/228",
+    "sourceFilename": "Uells_Videnie_Strashnogo_suda.57400.rtf",
+    "size": 12604,
+    "sha256": "9027fcdf93e0249cc12414f03a7335582397ce463451d00dcfe71e5321facd5f",
+    "gitBlobSha": "526bbb4d37dae58ff73c9e707b5892ee070b3760"
+  },
+  "229": {
+    "file": "data/editions/229.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/229",
+    "sourceFilename": "Uells_Oblik_gryaduschego_stsenariy_.57367.rtf",
+    "size": 202914,
+    "sha256": "9ae7fb1e17b289dc5071e32c0ddbcc10258002b089fdfec3c011b393f3810d35",
+    "gitBlobSha": "15a2b32dd4e196eb3eceeb981dc6cd0289cb0ad5"
+  },
+  "230": {
+    "file": "data/editions/230.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/230",
+    "sourceFilename": "Uells_Svod_proklyatiy.151193.rtf",
+    "size": 10798,
+    "sha256": "3cbced162834d878eb50b84a946a473d0d337c15659bd2bd353f64acf1864f90",
+    "gitBlobSha": "02702fda99032830c0e2f40e3a4708bb542febf6"
+  },
+  "231": {
+    "file": "data/editions/231.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/231",
+    "sourceFilename": "Uells_Neopyitnoe_prividenie.151194.rtf",
+    "size": 30735,
+    "sha256": "a557e96b3938d6cc70a3a23d2214a611bb287eb4822759ab3074670035c982ee",
+    "gitBlobSha": "18238a3a0a0616a6ba23cb36b4b756f0428f0260"
+  },
+  "232": {
+    "file": "data/editions/232.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/232",
+    "sourceFilename": "Uells_Rod_di_Sorno_Rukopis_naydennaya_v_kartonke_.57381.rtf",
+    "size": 10686,
+    "sha256": "3df736a819e9d06cd1fa49c422bdcb1f5486dc1eb741483e26bfba32af2da325",
+    "gitBlobSha": "a6e75d6d0444a6a9fe9a6068ce44dd6e2178d015"
+  },
+  "233": {
+    "file": "data/editions/233.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/233",
+    "sourceFilename": "Uells_Babochka.151185.rtf",
+    "size": 26297,
+    "sha256": "f8164d4ad52fe59a5108b03e6d3e66b52363e8fdce32cc490b9c645f1bf68675",
+    "gitBlobSha": "268e8d8bbdac484d6f4999303cc9358e9ca1bf9d"
+  },
+  "234": {
+    "file": "data/editions/234.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/234",
+    "sourceFilename": "Uells_Predislovie_k_knige_Dzhordzha_Miyka.77683.rtf",
+    "size": 20274,
+    "sha256": "a65ff5aaa8e5f125f124119003477c8e516845319c95ec980a41a9fa029c781d",
+    "gitBlobSha": "df305110c4f7f6fda13b13bf43d25327ef68c788"
+  },
+  "235": {
+    "file": "data/editions/235.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/235",
+    "sourceFilename": "Uells_Ograblenie_v_Hemmerpond-parke.57368.rtf",
+    "size": 18132,
+    "sha256": "ce41b99e842d02b0f1eadf1da29c22e30d1a7b09e803bdc20454826f1292a19e",
+    "gitBlobSha": "56423fffcfaa45f15d9ad2669f78470f0455e0d2"
+  },
+  "236": {
+    "file": "data/editions/236.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/236",
+    "sourceFilename": "Uells_Rossiya_vo_mgle.57382.rtf",
+    "size": 131081,
+    "sha256": "3de59373a1bdc13f298483a7388a450c93a7cf715362a1f23d4116faf5305234",
+    "gitBlobSha": "1d7ddefd9cdd1f87db87b9d52cb3a6cb730e1c7f"
+  },
+  "237": {
+    "file": "data/editions/237.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/237",
+    "sourceFilename": "Uells_Tak_nazyivaemaya_sotsiologicheskaya_nauka.77692.rtf",
+    "size": 28419,
+    "sha256": "81159e27f91b5540bc97f3fde3b8703424882c621e1e9aa8fa232cf1c3af8e3c",
+    "gitBlobSha": "83607ce3b18424bc67b3eb35efa4274c4ed22153"
+  },
+  "238": {
+    "file": "data/editions/238.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/238",
+    "sourceFilename": "Uells_Nepriglyadnaya_storona_Ameriki.77672.rtf",
+    "size": 10327,
+    "sha256": "0a34892e86d6a262c513cdc3bee6c66281255a0bad882564f77f57811a020a57",
+    "gitBlobSha": "4a7506d5b3a4182fbdae6ed1ed1a6bb41721ebba"
+  },
+  "239": {
+    "file": "data/editions/239.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/239",
+    "sourceFilename": "Uells_Predislovie_k_Mashine_vremeni.77687.rtf",
+    "size": 9145,
+    "sha256": "76b9da5b3a142372b0c1bc4016b26bb957e44ecdc583981975c915126ee195ba",
+    "gitBlobSha": "d388950456a2d3f7a4752674f9642bbd7f2192a9"
+  },
+  "240": {
+    "file": "data/editions/240.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/240",
+    "sourceFilename": "Uells_Ostrov_doktora_Moro.77676.rtf",
+    "size": 280294,
+    "sha256": "d930661629ce2e24fdf8f8bbccdbd39c9ebba5bec4ceeab9e72496db013498ee",
+    "gitBlobSha": "71ff4cf8569c5887f0dcd920259eba475df9ea4e"
+  },
+  "241": {
+    "file": "data/editions/241.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/241",
+    "sourceFilename": "Uells_Ostrov_Epiornisa.57370.rtf",
+    "size": 29214,
+    "sha256": "75a27abcec96091964972dcb190e56b143da026c60087c4fe3e389d716032943",
+    "gitBlobSha": "65c52ab2552245660aa3b9c6cfb4d0d194eff541"
+  },
+  "242": {
+    "file": "data/editions/242.rtf",
+    "format": "rtf",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied file for https://t.me/HW_books/242",
+    "sourceFilename": "Uells_Noveyshiy_uskoritel.57365.rtf",
+    "size": 31702,
+    "sha256": "c3e06dcf3ffb82b81da9ea6668de277eacc6a4aebffcf3ad601e836826710363",
+    "gitBlobSha": "cb259c3494534d5572f45c0f93ea76d8c2656490"
+  }
+}
