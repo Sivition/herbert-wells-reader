@@ -1,0 +1,1659 @@
+{
+  "channel": "HW_books",
+  "expected_count": 236,
+  "source": "Public channel history and individual Telegram message previews, 2026-11-29",
+  "messages": [
+    {
+      "id": 7,
+      "name": "Uells_Tsvetenie_neobyiknovennoy_orhidei.57338.fb2",
+      "url": "https://t.me/HW_books/7",
+      "bookId": 61,
+      "format": "fb2"
+    },
+    {
+      "id": 8,
+      "name": "Uells_Stati_-_2.57388.fb2",
+      "url": "https://t.me/HW_books/8",
+      "bookId": 110,
+      "format": "fb2"
+    },
+    {
+      "id": 9,
+      "name": "Uells_V_bezdne.57396.fb2",
+      "url": "https://t.me/HW_books/9",
+      "bookId": 65,
+      "format": "fb2"
+    },
+    {
+      "id": 10,
+      "name": "Uells_Strana_Slepyih.57389.fb2",
+      "url": "https://t.me/HW_books/10",
+      "bookId": 60,
+      "format": "fb2"
+    },
+    {
+      "id": 11,
+      "name": "Uells_V_dni_kometyi.77704.fb2",
+      "url": "https://t.me/HW_books/11",
+      "bookId": 13,
+      "format": "fb2"
+    },
+    {
+      "id": 12,
+      "name": "Uells_Strannaya_orhideya.57390.fb2",
+      "url": "https://t.me/HW_books/12",
+      "bookId": 61,
+      "format": "fb2"
+    },
+    {
+      "id": 13,
+      "name": "Uells_V_observatorii_Avu.57398.fb2",
+      "url": "https://t.me/HW_books/13",
+      "bookId": 66,
+      "format": "fb2"
+    },
+    {
+      "id": 14,
+      "name": "Uells_Strausyi_s_molotka.57391.fb2",
+      "url": "https://t.me/HW_books/14",
+      "bookId": 62,
+      "format": "fb2"
+    },
+    {
+      "id": 15,
+      "name": "Uells_Vayna_susvetay_na_belorusskom_yazyike_.57399.fb2",
+      "url": "https://t.me/HW_books/15",
+      "bookId": 6,
+      "format": "fb2"
+    },
+    {
+      "id": 16,
+      "name": "Uells_Suschestva_kotoryie_zhivut_na_Marse.151192.fb2",
+      "url": "https://t.me/HW_books/16",
+      "bookId": 100,
+      "format": "fb2"
+    },
+    {
+      "id": 17,
+      "name": "Uells_Vek_spetsializatsii.77703.fb2",
+      "url": "https://t.me/HW_books/17",
+      "bookId": 103,
+      "format": "fb2"
+    },
+    {
+      "id": 18,
+      "name": "Uells_Svod_proklyatiy.151193.fb2",
+      "url": "https://t.me/HW_books/18",
+      "bookId": 101,
+      "format": "fb2"
+    },
+    {
+      "id": 19,
+      "name": "Uells_Videnie_Strashnogo_suda.57400.fb2",
+      "url": "https://t.me/HW_books/19",
+      "bookId": 67,
+      "format": "fb2"
+    },
+    {
+      "id": 20,
+      "name": "Uells_Tak_nazyivaemaya_sotsiologicheskaya_nauka.77692.fb2",
+      "url": "https://t.me/HW_books/20",
+      "bookId": 102,
+      "format": "fb2"
+    },
+    {
+      "id": 21,
+      "name": "Uells_Volshebnaya_lavka.57403.fb2",
+      "url": "https://t.me/HW_books/21",
+      "bookId": 68,
+      "format": "fb2"
+    },
+    {
+      "id": 22,
+      "name": "Uells_Tono_Benge.57394.fb2",
+      "url": "https://t.me/HW_books/22",
+      "bookId": 16,
+      "format": "fb2"
+    },
+    {
+      "id": 23,
+      "name": "Uells_Torzhestvo_chuchelnika.57395.fb2",
+      "url": "https://t.me/HW_books/23",
+      "bookId": 63,
+      "format": "fb2"
+    },
+    {
+      "id": 24,
+      "name": "Uells_Voyna_mirov.77702.fb2",
+      "url": "https://t.me/HW_books/24",
+      "bookId": 6,
+      "format": "fb2"
+    },
+    {
+      "id": 25,
+      "name": "Uells_Tsarstvo_muravev.57331.fb2",
+      "url": "https://t.me/HW_books/25",
+      "bookId": 64,
+      "format": "fb2"
+    },
+    {
+      "id": 26,
+      "name": "Uells_Voyna_v_vozduhe.57402.fb2",
+      "url": "https://t.me/HW_books/26",
+      "bookId": 14,
+      "format": "fb2"
+    },
+    {
+      "id": 27,
+      "name": "Uells_Yabloko.61866.fb2",
+      "url": "https://t.me/HW_books/27",
+      "bookId": 69,
+      "format": "fb2"
+    },
+    {
+      "id": 28,
+      "name": "Uells_Zamechatelnyiy_sluchay_s_glazami_Devidsona.151196.fb2",
+      "url": "https://t.me/HW_books/28",
+      "bookId": 70,
+      "format": "fb2"
+    },
+    {
+      "id": 29,
+      "name": "Uells_Zhena_sera_Ayzeka_Harmana.57405.fb2",
+      "url": "https://t.me/HW_books/29",
+      "bookId": 19,
+      "format": "fb2"
+    },
+    {
+      "id": 30,
+      "name": "Uells_Zvezda.57406.fb2",
+      "url": "https://t.me/HW_books/30",
+      "bookId": 71,
+      "format": "fb2"
+    },
+    {
+      "id": 31,
+      "name": "Aldani_Fata-Morgana_2_Fata-Morgana_N2.132583.fb2",
+      "url": "https://t.me/HW_books/31",
+      "bookId": 113,
+      "format": "fb2"
+    },
+    {
+      "id": 32,
+      "name": "Uells_Anna-Veronika.57325.fb2",
+      "url": "https://t.me/HW_books/32",
+      "bookId": 15,
+      "format": "fb2"
+    },
+    {
+      "id": 33,
+      "name": "Uells_Armageddon.151184.fb2",
+      "url": "https://t.me/HW_books/33",
+      "bookId": 28,
+      "format": "fb2"
+    },
+    {
+      "id": 34,
+      "name": "Uells_Babochka.151185.fb2",
+      "url": "https://t.me/HW_books/34",
+      "bookId": 29,
+      "format": "fb2"
+    },
+    {
+      "id": 35,
+      "name": "Uells_Belpington_Blepskiy.57327.fb2",
+      "url": "https://t.me/HW_books/35",
+      "bookId": 25,
+      "format": "fb2"
+    },
+    {
+      "id": 36,
+      "name": "Uells_Bilbi_Bezdelushka_.57328.fb2",
+      "url": "https://t.me/HW_books/36",
+      "bookId": 20,
+      "format": "fb2"
+    },
+    {
+      "id": 37,
+      "name": "Uells_Igrok_v_kroket.57344.fb2",
+      "url": "https://t.me/HW_books/37",
+      "bookId": 39,
+      "format": "fb2"
+    },
+    {
+      "id": 38,
+      "name": "Uells_Iskushenie_Herringeya.57345.fb2",
+      "url": "https://t.me/HW_books/38",
+      "bookId": 40,
+      "format": "fb2"
+    },
+    {
+      "id": 39,
+      "name": "Uells_Ispanskaya_zagadka.77690.fb2",
+      "url": "https://t.me/HW_books/39",
+      "bookId": 80,
+      "format": "fb2"
+    },
+    {
+      "id": 40,
+      "name": "Uells_Istoriya_dvadtsatogo_veka.151187.fb2",
+      "url": "https://t.me/HW_books/40",
+      "bookId": 41,
+      "format": "fb2"
+    },
+    {
+      "id": 41,
+      "name": "Uells_Istoriya_mira.57347.fb2",
+      "url": "https://t.me/HW_books/41",
+      "bookId": 105,
+      "format": "fb2"
+    },
+    {
+      "id": 42,
+      "name": "Uells_Istoriya_mistera_Polli.57348.fb2",
+      "url": "https://t.me/HW_books/42",
+      "bookId": 17,
+      "format": "fb2"
+    },
+    {
+      "id": 43,
+      "name": "Uells_Istoriya_pokoynogo_mistera_Elveshema.57349.fb2",
+      "url": "https://t.me/HW_books/43",
+      "bookId": 42,
+      "format": "fb2"
+    },
+    {
+      "id": 44,
+      "name": "Uells_Kanikulyi_mistera_Ledbettera.57350.fb2",
+      "url": "https://t.me/HW_books/44",
+      "bookId": 43,
+      "format": "fb2"
+    },
+    {
+      "id": 45,
+      "name": "Uells_Kipps.77681.fb2",
+      "url": "https://t.me/HW_books/45",
+      "bookId": 12,
+      "format": "fb2"
+    },
+    {
+      "id": 46,
+      "name": "Uells_Klad_mistera_Brishera.57352.fb2",
+      "url": "https://t.me/HW_books/46",
+      "bookId": 44,
+      "format": "fb2"
+    },
+    {
+      "id": 47,
+      "name": "Uells_Klang-utang_ostrova_Borneo.61867.fb2",
+      "url": "https://t.me/HW_books/47",
+      "bookId": 45,
+      "format": "fb2"
+    },
+    {
+      "id": 48,
+      "name": "Uells_Kogda_spyaschiy_prosnetsya.77680.fb2",
+      "url": "https://t.me/HW_books/48",
+      "bookId": 7,
+      "format": "fb2"
+    },
+    {
+      "id": 49,
+      "name": "Uells_Kolesa_fortunyi.57354.fb2",
+      "url": "https://t.me/HW_books/49",
+      "bookId": 4,
+      "format": "fb2"
+    },
+    {
+      "id": 50,
+      "name": "Uells_Korol_po_pravu.151188.fb2",
+      "url": "https://t.me/HW_books/50",
+      "bookId": 107,
+      "format": "fb2"
+    },
+    {
+      "id": 51,
+      "name": "Uells_Noveyshiy_uskoritel.57365.fb2",
+      "url": "https://t.me/HW_books/51",
+      "bookId": 50,
+      "format": "fb2"
+    },
+    {
+      "id": 52,
+      "name": "Uells_Krasnyiy_grib.57356.fb2",
+      "url": "https://t.me/HW_books/52",
+      "bookId": 46,
+      "format": "fb2"
+    },
+    {
+      "id": 53,
+      "name": "Uells_O_Chestertone_i_Belloke.77679.fb2",
+      "url": "https://t.me/HW_books/53",
+      "bookId": 85,
+      "format": "fb2"
+    },
+    {
+      "id": 54,
+      "name": "Uells_Kstati_o_Dolores.57357.fb2",
+      "url": "https://t.me/HW_books/54",
+      "bookId": 26,
+      "format": "fb2"
+    },
+    {
+      "id": 55,
+      "name": "Uells_O_nekotoryih_vozmozhnyih_otkryitiyah.77677.fb2",
+      "url": "https://t.me/HW_books/55",
+      "bookId": 86,
+      "format": "fb2"
+    },
+    {
+      "id": 56,
+      "name": "Uells_Lyubov_i_mister_Lyuishem.57358.fb2",
+      "url": "https://t.me/HW_books/56",
+      "bookId": 8,
+      "format": "fb2"
+    },
+    {
+      "id": 57,
+      "name": "Uells_O_sere_Tomase_More.77678.fb2",
+      "url": "https://t.me/HW_books/57",
+      "bookId": 87,
+      "format": "fb2"
+    },
+    {
+      "id": 58,
+      "name": "Uells_Lyudi_kak_bogi.98374.fb2",
+      "url": "https://t.me/HW_books/58",
+      "bookId": 21,
+      "format": "fb2"
+    },
+    {
+      "id": 59,
+      "name": "Uells_Ob_ume_i_umnichane.118982.fb2",
+      "url": "https://t.me/HW_books/59",
+      "bookId": 88,
+      "format": "fb2"
+    },
+    {
+      "id": 60,
+      "name": "Uells_Mashina_vremeni.137029.fb2",
+      "url": "https://t.me/HW_books/60",
+      "bookId": 1,
+      "format": "fb2"
+    },
+    {
+      "id": 61,
+      "name": "Uells_Ob_ume_i_umnichane_I_kstati_o_nekom_Krihtone_.57366.fb2",
+      "url": "https://t.me/HW_books/61",
+      "bookId": 88,
+      "format": "fb2"
+    },
+    {
+      "id": 62,
+      "name": "Uells_Mister_Bletsuorsi_na_ostrove_Rempol.57360.fb2",
+      "url": "https://t.me/HW_books/62",
+      "bookId": 23,
+      "format": "fb2"
+    },
+    {
+      "id": 63,
+      "name": "Uells_Oblik_gryaduschego.118985.fb2",
+      "url": "https://t.me/HW_books/63",
+      "bookId": 111,
+      "format": "fb2"
+    },
+    {
+      "id": 64,
+      "name": "Uells_Oblik_gryaduschego_stsenariy_.57367.fb2",
+      "url": "https://t.me/HW_books/64",
+      "bookId": 108,
+      "format": "fb2"
+    },
+    {
+      "id": 65,
+      "name": "Uells_Ograblenie_v_Hemmerpond-parke.57368.fb2",
+      "url": "https://t.me/HW_books/65",
+      "bookId": 51,
+      "format": "fb2"
+    },
+    {
+      "id": 66,
+      "name": "Uells_Ostrov_doktora_Moro.77676.fb2",
+      "url": "https://t.me/HW_books/66",
+      "bookId": 3,
+      "format": "fb2"
+    },
+    {
+      "id": 67,
+      "name": "Uells_Mister_Layons_zaschischaet_ot_moih_napadok_Gitlera_77688.fb2",
+      "url": "https://t.me/HW_books/67",
+      "bookId": 82,
+      "format": "fb2"
+    },
+    {
+      "id": 68,
+      "name": "Uells_Mister_Skelmersdeyl_v_strane_fey.57361.fb2",
+      "url": "https://t.me/HW_books/68",
+      "bookId": 47,
+      "format": "fb2"
+    },
+    {
+      "id": 69,
+      "name": "Uells_Morskaya_Dama.98115.fb2",
+      "url": "https://t.me/HW_books/69",
+      "bookId": 10,
+      "format": "fb2"
+    },
+    {
+      "id": 70,
+      "name": "Uells_Morskaya_Dama_Uzor_iz_lunnogo_sveta.61868.fb2",
+      "url": "https://t.me/HW_books/70",
+      "bookId": 10,
+      "format": "fb2"
+    },
+    {
+      "id": 71,
+      "name": "Uells_Morskie_piratyi.57362.fb2",
+      "url": "https://t.me/HW_books/71",
+      "bookId": 48,
+      "format": "fb2"
+    },
+    {
+      "id": 72,
+      "name": "Uells_Nauka_i_mirovoe_obschestvennoe_mnenie.77674.fb2",
+      "url": "https://t.me/HW_books/72",
+      "bookId": 81,
+      "format": "fb2"
+    },
+    {
+      "id": 73,
+      "name": "Uells_Neizvestnyiy_soldat_Velikoy_voynyi.77673.fb2",
+      "url": "https://t.me/HW_books/73",
+      "bookId": 83,
+      "format": "fb2"
+    },
+    {
+      "id": 74,
+      "name": "Uells_Neobhodima_ostorozhnost.57363.fb2",
+      "url": "https://t.me/HW_books/74",
+      "bookId": 27,
+      "format": "fb2"
+    },
+    {
+      "id": 75,
+      "name": "Uells_Neopyitnoe_prividenie.151194.fb2",
+      "url": "https://t.me/HW_books/75",
+      "bookId": 49,
+      "format": "fb2"
+    },
+    {
+      "id": 76,
+      "name": "Uells_Nepriglyadnaya_storona_Ameriki.77672.fb2",
+      "url": "https://t.me/HW_books/76",
+      "bookId": 84,
+      "format": "fb2"
+    },
+    {
+      "id": 77,
+      "name": "Ocherki istorii civilizacii.html",
+      "url": "https://t.me/HW_books/77",
+      "bookId": 106,
+      "format": "html"
+    },
+    {
+      "id": 78,
+      "name": "Uells_Chudotvorets.151182.fb2",
+      "url": "https://t.me/HW_books/78",
+      "bookId": 33,
+      "format": "fb2"
+    },
+    {
+      "id": 79,
+      "name": "Uells_Demokratiya_v_zaplatah.77700.fb2",
+      "url": "https://t.me/HW_books/79",
+      "bookId": 77,
+      "format": "fb2"
+    },
+    {
+      "id": 80,
+      "name": "Uells_Dokladom_Yad_imenuemyiy_istoriey_puteshestvennik_snova_77699.fb2",
+      "url": "https://t.me/HW_books/80",
+      "bookId": 112,
+      "format": "fb2"
+    },
+    {
+      "id": 81,
+      "name": "Uells_Dolina_paukov.61865.fb2",
+      "url": "https://t.me/HW_books/81",
+      "bookId": 34,
+      "format": "fb2"
+    },
+    {
+      "id": 82,
+      "name": "Uells_Dver_v_stene.151183.fb2",
+      "url": "https://t.me/HW_books/82",
+      "bookId": 35,
+      "format": "fb2"
+    },
+    {
+      "id": 83,
+      "name": "Uells_Dzhimmi_-_pucheglazyiy_bog.77698.fb2",
+      "url": "https://t.me/HW_books/83",
+      "bookId": 78,
+      "format": "fb2"
+    },
+    {
+      "id": 84,
+      "name": "Uells_Eto_byilo_v_kamennom_veke.57341.fb2",
+      "url": "https://t.me/HW_books/84",
+      "bookId": 36,
+      "format": "fb2"
+    },
+    {
+      "id": 85,
+      "name": "Uells_Filmer.57342.fb2",
+      "url": "https://t.me/HW_books/85",
+      "bookId": 37,
+      "format": "fb2"
+    },
+    {
+      "id": 86,
+      "name": "Uells_Hrustalnoe_yaytso.57343.fb2",
+      "url": "https://t.me/HW_books/86",
+      "bookId": 38,
+      "format": "fb2"
+    },
+    {
+      "id": 87,
+      "name": "Uells_Idealnyiy_grazhdanin.77691.fb2",
+      "url": "https://t.me/HW_books/87",
+      "bookId": 79,
+      "format": "fb2"
+    },
+    {
+      "id": 88,
+      "name": "Uells_Bog_Dinamo.57329.fb2",
+      "url": "https://t.me/HW_books/88",
+      "bookId": 30,
+      "format": "fb2"
+    },
+    {
+      "id": 89,
+      "name": "Uells_Bog_Dollar.77696.fb2",
+      "url": "https://t.me/HW_books/89",
+      "bookId": 73,
+      "format": "fb2"
+    },
+    {
+      "id": 90,
+      "name": "Uells_Bolezn_parlamentov.77695.fb2",
+      "url": "https://t.me/HW_books/90",
+      "bookId": 74,
+      "format": "fb2"
+    },
+    {
+      "id": 91,
+      "name": "Uells_Bolshoy_zhavoronok.151181.fb2",
+      "url": "https://t.me/HW_books/91",
+      "bookId": 31,
+      "format": "fb2"
+    },
+    {
+      "id": 92,
+      "name": "Uells_Chalavek-nevidzimka_na_belorusskom_yazyike_.57332.fb2",
+      "url": "https://t.me/HW_books/92",
+      "bookId": 5,
+      "format": "fb2"
+    },
+    {
+      "id": 93,
+      "name": "Uells_Chelovek_kotoryiy_delal_almazyi.57333.fb2",
+      "url": "https://t.me/HW_books/93",
+      "bookId": 32,
+      "format": "fb2"
+    },
+    {
+      "id": 94,
+      "name": "Uells_Chelovek-nevidimka.77705.fb2",
+      "url": "https://t.me/HW_books/94",
+      "bookId": 5,
+      "format": "fb2"
+    },
+    {
+      "id": 95,
+      "name": "Uells_Chto_edyat_pisateli.151186.fb2",
+      "url": "https://t.me/HW_books/95",
+      "bookId": 75,
+      "format": "fb2"
+    },
+    {
+      "id": 96,
+      "name": "Uells_Chto_oznachaet_dlya_chelovechestva_prochnyiy_mir.77706.fb2",
+      "url": "https://t.me/HW_books/96",
+      "bookId": 76,
+      "format": "fb2"
+    },
+    {
+      "id": 97,
+      "name": "Uells_Chudesnoe_poseschenie.57336.fb2",
+      "url": "https://t.me/HW_books/97",
+      "bookId": 2,
+      "format": "fb2"
+    },
+    {
+      "id": 98,
+      "name": "Uells_Rozhdennyie_zvezdami.118984.rtf",
+      "url": "https://t.me/HW_books/98",
+      "bookId": 72,
+      "format": "rtf"
+    },
+    {
+      "id": 99,
+      "name": "Uells_Rozhdyonnyie_zvyozdami_otryivok_iz_romana_.61870.rtf",
+      "url": "https://t.me/HW_books/99",
+      "bookId": 72,
+      "format": "rtf"
+    },
+    {
+      "id": 100,
+      "name": "Uells_Samovlastie_mistera_Parema.77694.rtf",
+      "url": "https://t.me/HW_books/100",
+      "bookId": 24,
+      "format": "rtf"
+    },
+    {
+      "id": 101,
+      "name": "Uells_Sokrovische_v_lesu.57384.rtf",
+      "url": "https://t.me/HW_books/101",
+      "bookId": 59,
+      "format": "rtf"
+    },
+    {
+      "id": 102,
+      "name": "Uells_Son.57385.rtf",
+      "url": "https://t.me/HW_books/102",
+      "bookId": 22,
+      "format": "rtf"
+    },
+    {
+      "id": 103,
+      "name": "Uells_Ostrov_Epiornisa.57370.fb2",
+      "url": "https://t.me/HW_books/103",
+      "bookId": 52,
+      "format": "fb2"
+    },
+    {
+      "id": 104,
+      "name": "Uells_Predislovie_k_knige_Dzhordzha_Miyka.77683.fb2",
+      "url": "https://t.me/HW_books/104",
+      "bookId": 91,
+      "format": "fb2"
+    },
+    {
+      "id": 105,
+      "name": "Uells_Osvobozhdennyiy_mir.57371.fb2",
+      "url": "https://t.me/HW_books/105",
+      "bookId": 18,
+      "format": "fb2"
+    },
+    {
+      "id": 106,
+      "name": "Uells_Otkryitoe_pismo_Anatolyu_Fransu_v_den_ego_vosmidesyatiletiya.fb2",
+      "url": "https://t.me/HW_books/106",
+      "bookId": 89,
+      "format": "fb2"
+    },
+    {
+      "id": 107,
+      "name": "Uells_Predislovie_k_Mashine_vremeni.77687.fb2",
+      "url": "https://t.me/HW_books/107",
+      "bookId": 92,
+      "format": "fb2"
+    },
+    {
+      "id": 108,
+      "name": "Uells_Pauchya_dolina.151189.fb2",
+      "url": "https://t.me/HW_books/108",
+      "bookId": 34,
+      "format": "fb2"
+    },
+    {
+      "id": 109,
+      "name": "Uells_Predislovie_k_pervomu_russkomu_sobraniyu_sochineniy_77684.fb2",
+      "url": "https://t.me/HW_books/109",
+      "bookId": 93,
+      "format": "fb2"
+    },
+    {
+      "id": 110,
+      "name": "Uells_Pervyie_lyudi_na_Lune.57372.fb2",
+      "url": "https://t.me/HW_books/110",
+      "bookId": 9,
+      "format": "fb2"
+    },
+    {
+      "id": 111,
+      "name": "Uells_Predislovie_k_romanu_Voyna_v_vozduhe.77685.fb2",
+      "url": "https://t.me/HW_books/111",
+      "bookId": 94,
+      "format": "fb2"
+    },
+    {
+      "id": 112,
+      "name": "Uells_Pischa_bogov.151195.fb2",
+      "url": "https://t.me/HW_books/112",
+      "bookId": 11,
+      "format": "fb2"
+    },
+    {
+      "id": 113,
+      "name": "Uells_Predislovie_k_sborniku_Sem_znamenityih_romanov.77686.fb2",
+      "url": "https://t.me/HW_books/113",
+      "bookId": 95,
+      "format": "fb2"
+    },
+    {
+      "id": 114,
+      "name": "Uells_Pohischennaya_batsilla.57374.fb2",
+      "url": "https://t.me/HW_books/114",
+      "bookId": 53,
+      "format": "fb2"
+    },
+    {
+      "id": 115,
+      "name": "Uells_Belpington_Blepskiy.57327.rtf",
+      "url": "https://t.me/HW_books/115",
+      "bookId": 25,
+      "format": "rtf"
+    },
+    {
+      "id": 116,
+      "name": "Uells_Rod_di_Sorno_Rukopis_naydennaya_v_kartonke_.57381.fb2",
+      "url": "https://t.me/HW_books/116",
+      "bookId": 58,
+      "format": "fb2"
+    },
+    {
+      "id": 117,
+      "name": "Uells_Preparat_pod_mikroskopom.57378.fb2",
+      "url": "https://t.me/HW_books/117",
+      "bookId": 56,
+      "format": "fb2"
+    },
+    {
+      "id": 118,
+      "name": "Uells_Poiski_kvartiryi_kak_vid_sporta.151190.fb2",
+      "url": "https://t.me/HW_books/118",
+      "bookId": 90,
+      "format": "fb2"
+    },
+    {
+      "id": 119,
+      "name": "Uells_Poteryannoe_nasledstvo.57376.fb2",
+      "url": "https://t.me/HW_books/119",
+      "bookId": 54,
+      "format": "fb2"
+    },
+    {
+      "id": 120,
+      "name": "Uells_Bilbi_Bezdelushka_.57328.rtf",
+      "url": "https://t.me/HW_books/120",
+      "bookId": 20,
+      "format": "rtf"
+    },
+    {
+      "id": 121,
+      "name": "Uells_Rossiya_vo_mgle.57382.fb2",
+      "url": "https://t.me/HW_books/121",
+      "bookId": 98,
+      "format": "fb2"
+    },
+    {
+      "id": 122,
+      "name": "Uells_Priklyuchenie_chelovechestva.77682.fb2",
+      "url": "https://t.me/HW_books/122",
+      "bookId": 96,
+      "format": "fb2"
+    },
+    {
+      "id": 123,
+      "name": "Uells_Pravda_o_Paykrafte.57377.fb2",
+      "url": "https://t.me/HW_books/123",
+      "bookId": 55,
+      "format": "fb2"
+    },
+    {
+      "id": 124,
+      "name": "Uells_Bog_Dinamo.57329.rtf",
+      "url": "https://t.me/HW_books/124",
+      "bookId": 30,
+      "format": "rtf"
+    },
+    {
+      "id": 125,
+      "name": "Uells_Rozhdennyie_zvezdami.118984.fb2",
+      "url": "https://t.me/HW_books/125",
+      "bookId": 72,
+      "format": "fb2"
+    },
+    {
+      "id": 126,
+      "name": "Uells_Rasskaz_o_XX_veke.57379.fb2",
+      "url": "https://t.me/HW_books/126",
+      "bookId": 57,
+      "format": "fb2"
+    },
+    {
+      "id": 127,
+      "name": "Uells_Bog_Dollar.77696.rtf",
+      "url": "https://t.me/HW_books/127",
+      "bookId": 73,
+      "format": "rtf"
+    },
+    {
+      "id": 128,
+      "name": "Uells_Rozhdyonnyie_zvyozdami_otryivok_iz_romana_.61870.fb2",
+      "url": "https://t.me/HW_books/128",
+      "bookId": 72,
+      "format": "fb2"
+    },
+    {
+      "id": 129,
+      "name": "Uells_Razmyishleniya_o_deshevizne_i_tetushka_Sharlotta_151191.fb2",
+      "url": "https://t.me/HW_books/129",
+      "bookId": 97,
+      "format": "fb2"
+    },
+    {
+      "id": 130,
+      "name": "Uells_Bolezn_parlamentov.77695.rtf",
+      "url": "https://t.me/HW_books/130",
+      "bookId": 74,
+      "format": "rtf"
+    },
+    {
+      "id": 131,
+      "name": "Uells_Samovlastie_mistera_Parema.77694.fb2",
+      "url": "https://t.me/HW_books/131",
+      "bookId": 24,
+      "format": "fb2"
+    },
+    {
+      "id": 132,
+      "name": "Uells_Rod_di_Sorno.118983.fb2",
+      "url": "https://t.me/HW_books/132",
+      "bookId": 58,
+      "format": "fb2"
+    },
+    {
+      "id": 133,
+      "name": "Uells_Chalavek-nevidzimka_na_belorusskom_yazyike_.57332.rtf",
+      "url": "https://t.me/HW_books/133",
+      "bookId": 5,
+      "format": "rtf"
+    },
+    {
+      "id": 134,
+      "name": "Uells_Sokrovische_v_lesu.57384.fb2",
+      "url": "https://t.me/HW_books/134",
+      "bookId": 59,
+      "format": "fb2"
+    },
+    {
+      "id": 135,
+      "name": "Uells_Chelovek_kotoryiy_delal_almazyi.57333.rtf",
+      "url": "https://t.me/HW_books/135",
+      "bookId": 32,
+      "format": "rtf"
+    },
+    {
+      "id": 136,
+      "name": "Uells_Son.57385.fb2",
+      "url": "https://t.me/HW_books/136",
+      "bookId": 22,
+      "format": "fb2"
+    },
+    {
+      "id": 137,
+      "name": "Uells_Chelovek-nevidimka.77705.rtf",
+      "url": "https://t.me/HW_books/137",
+      "bookId": 5,
+      "format": "rtf"
+    },
+    {
+      "id": 138,
+      "name": "Uells_Sovremennaya_utopiya.57386.fb2",
+      "url": "https://t.me/HW_books/138",
+      "bookId": 104,
+      "format": "fb2"
+    },
+    {
+      "id": 139,
+      "name": "Uells_Chto_edyat_pisateli.151186.rtf",
+      "url": "https://t.me/HW_books/139",
+      "bookId": 75,
+      "format": "rtf"
+    },
+    {
+      "id": 140,
+      "name": "Uells_Sovremennyiy_roman.77693.fb2",
+      "url": "https://t.me/HW_books/140",
+      "bookId": 99,
+      "format": "fb2"
+    },
+    {
+      "id": 141,
+      "name": "Uells_Stati.57387.fb2",
+      "url": "https://t.me/HW_books/141",
+      "bookId": 109,
+      "format": "fb2"
+    },
+    {
+      "id": 142,
+      "name": "Uells_Chto_oznachaet_dlya_chelovechestva_prochnyiy_mir.77706.rtf",
+      "url": "https://t.me/HW_books/142",
+      "bookId": 76,
+      "format": "rtf"
+    },
+    {
+      "id": 143,
+      "name": "Uells_Chudesnoe_poseschenie.57336.rtf",
+      "url": "https://t.me/HW_books/143",
+      "bookId": 2,
+      "format": "rtf"
+    },
+    {
+      "id": 144,
+      "name": "Uells_Igrok_v_kroket.57344.rtf",
+      "url": "https://t.me/HW_books/144",
+      "bookId": 39,
+      "format": "rtf"
+    },
+    {
+      "id": 145,
+      "name": "Uells_Demokratiya_v_zaplatah.77700.rtf",
+      "url": "https://t.me/HW_books/145",
+      "bookId": 77,
+      "format": "rtf"
+    },
+    {
+      "id": 146,
+      "name": "Uells_Iskushenie_Herringeya.57345.rtf",
+      "url": "https://t.me/HW_books/146",
+      "bookId": 40,
+      "format": "rtf"
+    },
+    {
+      "id": 147,
+      "name": "Uells_Dokladom_Yad_imenuemyiy_istoriey_puteshestvennik_snova_77699.rtf",
+      "url": "https://t.me/HW_books/147",
+      "bookId": 112,
+      "format": "rtf"
+    },
+    {
+      "id": 148,
+      "name": "Uells_Ispanskaya_zagadka.77690.rtf",
+      "url": "https://t.me/HW_books/148",
+      "bookId": 80,
+      "format": "rtf"
+    },
+    {
+      "id": 149,
+      "name": "Uells_Istoriya_mira.57347.rtf",
+      "url": "https://t.me/HW_books/149",
+      "bookId": 105,
+      "format": "rtf"
+    },
+    {
+      "id": 150,
+      "name": "Uells_Dolina_paukov.61865.rtf",
+      "url": "https://t.me/HW_books/150",
+      "bookId": 34,
+      "format": "rtf"
+    },
+    {
+      "id": 151,
+      "name": "Uells_Istoriya_mistera_Polli.57348.rtf",
+      "url": "https://t.me/HW_books/151",
+      "bookId": 17,
+      "format": "rtf"
+    },
+    {
+      "id": 152,
+      "name": "Uells_Dver_v_stene.151183.rtf",
+      "url": "https://t.me/HW_books/152",
+      "bookId": 35,
+      "format": "rtf"
+    },
+    {
+      "id": 153,
+      "name": "Uells_Dzhimmi_-_pucheglazyiy_bog.77698.rtf",
+      "url": "https://t.me/HW_books/153",
+      "bookId": 78,
+      "format": "rtf"
+    },
+    {
+      "id": 154,
+      "name": "Uells_Istoriya_pokoynogo_mistera_Elveshema.57349.rtf",
+      "url": "https://t.me/HW_books/154",
+      "bookId": 42,
+      "format": "rtf"
+    },
+    {
+      "id": 155,
+      "name": "Uells_Kanikulyi_mistera_Ledbettera.57350.rtf",
+      "url": "https://t.me/HW_books/155",
+      "bookId": 43,
+      "format": "rtf"
+    },
+    {
+      "id": 156,
+      "name": "Uells_Eto_byilo_v_kamennom_veke.57341.rtf",
+      "url": "https://t.me/HW_books/156",
+      "bookId": 36,
+      "format": "rtf"
+    },
+    {
+      "id": 157,
+      "name": "Uells_Kipps.77681.rtf",
+      "url": "https://t.me/HW_books/157",
+      "bookId": 12,
+      "format": "rtf"
+    },
+    {
+      "id": 158,
+      "name": "Uells_Filmer.57342.rtf",
+      "url": "https://t.me/HW_books/158",
+      "bookId": 37,
+      "format": "rtf"
+    },
+    {
+      "id": 159,
+      "name": "Uells_Hrustalnoe_yaytso.57343.rtf",
+      "url": "https://t.me/HW_books/159",
+      "bookId": 38,
+      "format": "rtf"
+    },
+    {
+      "id": 160,
+      "name": "Uells_Klad_mistera_Brishera.57352.rtf",
+      "url": "https://t.me/HW_books/160",
+      "bookId": 44,
+      "format": "rtf"
+    },
+    {
+      "id": 161,
+      "name": "Uells_Idealnyiy_grazhdanin.77691.rtf",
+      "url": "https://t.me/HW_books/161",
+      "bookId": 79,
+      "format": "rtf"
+    },
+    {
+      "id": 162,
+      "name": "Uells_Klang-utang_ostrova_Borneo.61867.rtf",
+      "url": "https://t.me/HW_books/162",
+      "bookId": 45,
+      "format": "rtf"
+    },
+    {
+      "id": 163,
+      "name": "Uells_Kogda_spyaschiy_prosnetsya.77680.rtf",
+      "url": "https://t.me/HW_books/163",
+      "bookId": 7,
+      "format": "rtf"
+    },
+    {
+      "id": 164,
+      "name": "Uells_Kolesa_fortunyi.57354.rtf",
+      "url": "https://t.me/HW_books/164",
+      "bookId": 4,
+      "format": "rtf"
+    },
+    {
+      "id": 165,
+      "name": "Uells_Korol_po_pravu.151188.rtf",
+      "url": "https://t.me/HW_books/165",
+      "bookId": 107,
+      "format": "rtf"
+    },
+    {
+      "id": 166,
+      "name": "Uells_Krasnyiy_grib.57356.rtf",
+      "url": "https://t.me/HW_books/166",
+      "bookId": 46,
+      "format": "rtf"
+    },
+    {
+      "id": 167,
+      "name": "Uells_Kstati_o_Dolores.57357.rtf",
+      "url": "https://t.me/HW_books/167",
+      "bookId": 26,
+      "format": "rtf"
+    },
+    {
+      "id": 168,
+      "name": "Uells_Tono_Benge.57394.rtf",
+      "url": "https://t.me/HW_books/168",
+      "bookId": 16,
+      "format": "rtf"
+    },
+    {
+      "id": 169,
+      "name": "Uells_Osvobozhdennyiy_mir.57371.rtf",
+      "url": "https://t.me/HW_books/169",
+      "bookId": 18,
+      "format": "rtf"
+    },
+    {
+      "id": 170,
+      "name": "Uells_Volshebnaya_lavka.57403.rtf",
+      "url": "https://t.me/HW_books/170",
+      "bookId": 68,
+      "format": "rtf"
+    },
+    {
+      "id": 171,
+      "name": "Uells_Sovremennaya_utopiya.57386.rtf",
+      "url": "https://t.me/HW_books/171",
+      "bookId": 104,
+      "format": "rtf"
+    },
+    {
+      "id": 172,
+      "name": "Uells_Predislovie_k_pervomu_russkomu_sobraniyu_sochineniy_77684.rtf",
+      "url": "https://t.me/HW_books/172",
+      "bookId": 93,
+      "format": "rtf"
+    },
+    {
+      "id": 173,
+      "name": "Uells_Mister_Skelmersdeyl_v_strane_fey.57361.rtf",
+      "url": "https://t.me/HW_books/173",
+      "bookId": 47,
+      "format": "rtf"
+    },
+    {
+      "id": 174,
+      "name": "Uells_Lyubov_i_mister_Lyuishem.57358.rtf",
+      "url": "https://t.me/HW_books/174",
+      "bookId": 8,
+      "format": "rtf"
+    },
+    {
+      "id": 175,
+      "name": "Uells_Torzhestvo_chuchelnika.57395.rtf",
+      "url": "https://t.me/HW_books/175",
+      "bookId": 63,
+      "format": "rtf"
+    },
+    {
+      "id": 176,
+      "name": "Uells_Lyudi_kak_bogi.98374.rtf",
+      "url": "https://t.me/HW_books/176",
+      "bookId": 21,
+      "format": "rtf"
+    },
+    {
+      "id": 177,
+      "name": "Uells_O_Chestertone_i_Belloke.77679.rtf",
+      "url": "https://t.me/HW_books/177",
+      "bookId": 85,
+      "format": "rtf"
+    },
+    {
+      "id": 178,
+      "name": "Uells_Voyna_mirov.77702.rtf",
+      "url": "https://t.me/HW_books/178",
+      "bookId": 6,
+      "format": "rtf"
+    },
+    {
+      "id": 179,
+      "name": "Uells_Otkryitoe_pismo_Anatolyu_Fransu_v_den_ego_vosmidesyatiletiya.rtf",
+      "url": "https://t.me/HW_books/179",
+      "bookId": 89,
+      "format": "rtf"
+    },
+    {
+      "id": 180,
+      "name": "Uells_Predislovie_k_romanu_Voyna_v_vozduhe.77685.rtf",
+      "url": "https://t.me/HW_books/180",
+      "bookId": 94,
+      "format": "rtf"
+    },
+    {
+      "id": 181,
+      "name": "Uells_Sovremennyiy_roman.77693.rtf",
+      "url": "https://t.me/HW_books/181",
+      "bookId": 99,
+      "format": "rtf"
+    },
+    {
+      "id": 182,
+      "name": "Uells_Tsarstvo_muravev.57331.rtf",
+      "url": "https://t.me/HW_books/182",
+      "bookId": 64,
+      "format": "rtf"
+    },
+    {
+      "id": 183,
+      "name": "Uells_Mashina_vremeni.137029.rtf",
+      "url": "https://t.me/HW_books/183",
+      "bookId": 1,
+      "format": "rtf"
+    },
+    {
+      "id": 184,
+      "name": "Uells_Morskaya_Dama.98115.rtf",
+      "url": "https://t.me/HW_books/184",
+      "bookId": 10,
+      "format": "rtf"
+    },
+    {
+      "id": 185,
+      "name": "Uells_Predislovie_k_sborniku_Sem_znamenityih_romanov.77686.rtf",
+      "url": "https://t.me/HW_books/185",
+      "bookId": 95,
+      "format": "rtf"
+    },
+    {
+      "id": 186,
+      "name": "Uells_Voyna_v_vozduhe.57402.rtf",
+      "url": "https://t.me/HW_books/186",
+      "bookId": 14,
+      "format": "rtf"
+    },
+    {
+      "id": 187,
+      "name": "Uells_Stati.57387.rtf",
+      "url": "https://t.me/HW_books/187",
+      "bookId": 109,
+      "format": "rtf"
+    },
+    {
+      "id": 188,
+      "name": "Uells_Pauchya_dolina.151189.rtf",
+      "url": "https://t.me/HW_books/188",
+      "bookId": 34,
+      "format": "rtf"
+    },
+    {
+      "id": 189,
+      "name": "Uells_O_nekotoryih_vozmozhnyih_otkryitiyah.77677.rtf",
+      "url": "https://t.me/HW_books/189",
+      "bookId": 86,
+      "format": "rtf"
+    },
+    {
+      "id": 190,
+      "name": "Uells_Mister_Bletsuorsi_na_ostrove_Rempol.57360.rtf",
+      "url": "https://t.me/HW_books/190",
+      "bookId": 23,
+      "format": "rtf"
+    },
+    {
+      "id": 191,
+      "name": "Uells_Tsvetenie_neobyiknovennoy_orhidei.57338.rtf",
+      "url": "https://t.me/HW_books/191",
+      "bookId": 61,
+      "format": "rtf"
+    },
+    {
+      "id": 192,
+      "name": "Uells_Morskaya_Dama_Uzor_iz_lunnogo_sveta.61868.rtf",
+      "url": "https://t.me/HW_books/192",
+      "bookId": 10,
+      "format": "rtf"
+    },
+    {
+      "id": 193,
+      "name": "Uells_Preparat_pod_mikroskopom.57378.rtf",
+      "url": "https://t.me/HW_books/193",
+      "bookId": 56,
+      "format": "rtf"
+    },
+    {
+      "id": 194,
+      "name": "Uells_Yabloko.61866.rtf",
+      "url": "https://t.me/HW_books/194",
+      "bookId": 69,
+      "format": "rtf"
+    },
+    {
+      "id": 195,
+      "name": "Uells_Mister_Layons_zaschischaet_ot_moih_napadok_Gitlera_77688.rtf",
+      "url": "https://t.me/HW_books/195",
+      "bookId": 82,
+      "format": "rtf"
+    },
+    {
+      "id": 196,
+      "name": "Uells_Stati_-_2.57388.rtf",
+      "url": "https://t.me/HW_books/196",
+      "bookId": 110,
+      "format": "rtf"
+    },
+    {
+      "id": 197,
+      "name": "Uells_Pervyie_lyudi_na_Lune.57372.rtf",
+      "url": "https://t.me/HW_books/197",
+      "bookId": 9,
+      "format": "rtf"
+    },
+    {
+      "id": 198,
+      "name": "Uells_V_bezdne.57396.rtf",
+      "url": "https://t.me/HW_books/198",
+      "bookId": 65,
+      "format": "rtf"
+    },
+    {
+      "id": 199,
+      "name": "Uells_O_sere_Tomase_More.77678.rtf",
+      "url": "https://t.me/HW_books/199",
+      "bookId": 87,
+      "format": "rtf"
+    },
+    {
+      "id": 200,
+      "name": "Uells_Zhena_sera_Ayzeka_Harmana.57405.rtf",
+      "url": "https://t.me/HW_books/200",
+      "bookId": 19,
+      "format": "rtf"
+    },
+    {
+      "id": 201,
+      "name": "Uells_Morskie_piratyi.57362.rtf",
+      "url": "https://t.me/HW_books/201",
+      "bookId": 48,
+      "format": "rtf"
+    },
+    {
+      "id": 202,
+      "name": "Uells_Strana_Slepyih.57389.rtf",
+      "url": "https://t.me/HW_books/202",
+      "bookId": 60,
+      "format": "rtf"
+    },
+    {
+      "id": 203,
+      "name": "Uells_Pischa_bogov.151195.rtf",
+      "url": "https://t.me/HW_books/203",
+      "bookId": 11,
+      "format": "rtf"
+    },
+    {
+      "id": 204,
+      "name": "Uells_V_dni_kometyi.77704.rtf",
+      "url": "https://t.me/HW_books/204",
+      "bookId": 13,
+      "format": "rtf"
+    },
+    {
+      "id": 205,
+      "name": "Uells_Priklyuchenie_chelovechestva.77682.rtf",
+      "url": "https://t.me/HW_books/205",
+      "bookId": 96,
+      "format": "rtf"
+    },
+    {
+      "id": 206,
+      "name": "Uells_Zvezda.57406.rtf",
+      "url": "https://t.me/HW_books/206",
+      "bookId": 71,
+      "format": "rtf"
+    },
+    {
+      "id": 207,
+      "name": "Uells_Ob_ume_i_umnichane.118982.rtf",
+      "url": "https://t.me/HW_books/207",
+      "bookId": 88,
+      "format": "rtf"
+    },
+    {
+      "id": 208,
+      "name": "Uells_Nauka_i_mirovoe_obschestvennoe_mnenie.77674.rtf",
+      "url": "https://t.me/HW_books/208",
+      "bookId": 81,
+      "format": "rtf"
+    },
+    {
+      "id": 209,
+      "name": "Uells_Strannaya_orhideya.57390.rtf",
+      "url": "https://t.me/HW_books/209",
+      "bookId": 61,
+      "format": "rtf"
+    },
+    {
+      "id": 210,
+      "name": "Uells_V_observatorii_Avu.57398.rtf",
+      "url": "https://t.me/HW_books/210",
+      "bookId": 66,
+      "format": "rtf"
+    },
+    {
+      "id": 211,
+      "name": "Uells_Rasskaz_o_XX_veke.57379.rtf",
+      "url": "https://t.me/HW_books/211",
+      "bookId": 57,
+      "format": "rtf"
+    },
+    {
+      "id": 212,
+      "name": "Uells_Pohischennaya_batsilla.57374.rtf",
+      "url": "https://t.me/HW_books/212",
+      "bookId": 53,
+      "format": "rtf"
+    },
+    {
+      "id": 213,
+      "name": "Aldani_Fata-Morgana_2_Fata-Morgana_N2.132583.rtf",
+      "url": "https://t.me/HW_books/213",
+      "bookId": 113,
+      "format": "rtf"
+    },
+    {
+      "id": 214,
+      "name": "Uells_Ob_ume_i_umnichane_I_kstati_o_nekom_Krihtone_.57366.rtf",
+      "url": "https://t.me/HW_books/214",
+      "bookId": 88,
+      "format": "rtf"
+    },
+    {
+      "id": 215,
+      "name": "Uells_Neizvestnyiy_soldat_Velikoy_voynyi.77673.rtf",
+      "url": "https://t.me/HW_books/215",
+      "bookId": 83,
+      "format": "rtf"
+    },
+    {
+      "id": 216,
+      "name": "Uells_Vayna_susvetay_na_belorusskom_yazyike_.57399.rtf",
+      "url": "https://t.me/HW_books/216",
+      "bookId": 6,
+      "format": "rtf"
+    },
+    {
+      "id": 217,
+      "name": "Uells_Razmyishleniya_o_deshevizne_i_tetushka_Sharlotta_151191.rtf",
+      "url": "https://t.me/HW_books/217",
+      "bookId": 97,
+      "format": "rtf"
+    },
+    {
+      "id": 218,
+      "name": "Uells_Strausyi_s_molotka.57391.rtf",
+      "url": "https://t.me/HW_books/218",
+      "bookId": 62,
+      "format": "rtf"
+    },
+    {
+      "id": 219,
+      "name": "Uells_Poteryannoe_nasledstvo.57376.rtf",
+      "url": "https://t.me/HW_books/219",
+      "bookId": 54,
+      "format": "rtf"
+    },
+    {
+      "id": 220,
+      "name": "Uells_Anna-Veronika.57325.rtf",
+      "url": "https://t.me/HW_books/220",
+      "bookId": 15,
+      "format": "rtf"
+    },
+    {
+      "id": 221,
+      "name": "Uells_Vek_spetsializatsii.77703.rtf",
+      "url": "https://t.me/HW_books/221",
+      "bookId": 103,
+      "format": "rtf"
+    },
+    {
+      "id": 222,
+      "name": "Uells_Oblik_gryaduschego.118985.rtf",
+      "url": "https://t.me/HW_books/222",
+      "bookId": 111,
+      "format": "rtf"
+    },
+    {
+      "id": 223,
+      "name": "Uells_Neobhodima_ostorozhnost.57363.rtf",
+      "url": "https://t.me/HW_books/223",
+      "bookId": 27,
+      "format": "rtf"
+    },
+    {
+      "id": 224,
+      "name": "Uells_Suschestva_kotoryie_zhivut_na_Marse.151192.rtf",
+      "url": "https://t.me/HW_books/224",
+      "bookId": 100,
+      "format": "rtf"
+    },
+    {
+      "id": 225,
+      "name": "Uells_Rod_di_Sorno.118983.rtf",
+      "url": "https://t.me/HW_books/225",
+      "bookId": 58,
+      "format": "rtf"
+    },
+    {
+      "id": 226,
+      "name": "Uells_Armageddon.151184.rtf",
+      "url": "https://t.me/HW_books/226",
+      "bookId": 28,
+      "format": "rtf"
+    },
+    {
+      "id": 227,
+      "name": "Uells_Pravda_o_Paykrafte.57377.rtf",
+      "url": "https://t.me/HW_books/227",
+      "bookId": 55,
+      "format": "rtf"
+    },
+    {
+      "id": 228,
+      "name": "Uells_Videnie_Strashnogo_suda.57400.rtf",
+      "url": "https://t.me/HW_books/228",
+      "bookId": 67,
+      "format": "rtf"
+    },
+    {
+      "id": 229,
+      "name": "Uells_Oblik_gryaduschego_stsenariy_.57367.rtf",
+      "url": "https://t.me/HW_books/229",
+      "bookId": 108,
+      "format": "rtf"
+    },
+    {
+      "id": 230,
+      "name": "Uells_Svod_proklyatiy.151193.rtf",
+      "url": "https://t.me/HW_books/230",
+      "bookId": 101,
+      "format": "rtf"
+    },
+    {
+      "id": 231,
+      "name": "Uells_Neopyitnoe_prividenie.151194.rtf",
+      "url": "https://t.me/HW_books/231",
+      "bookId": 49,
+      "format": "rtf"
+    },
+    {
+      "id": 232,
+      "name": "Uells_Rod_di_Sorno_Rukopis_naydennaya_v_kartonke_.57381.rtf",
+      "url": "https://t.me/HW_books/232",
+      "bookId": 58,
+      "format": "rtf"
+    },
+    {
+      "id": 233,
+      "name": "Uells_Babochka.151185.rtf",
+      "url": "https://t.me/HW_books/233",
+      "bookId": 29,
+      "format": "rtf"
+    },
+    {
+      "id": 234,
+      "name": "Uells_Predislovie_k_knige_Dzhordzha_Miyka.77683.rtf",
+      "url": "https://t.me/HW_books/234",
+      "bookId": 91,
+      "format": "rtf"
+    },
+    {
+      "id": 235,
+      "name": "Uells_Ograblenie_v_Hemmerpond-parke.57368.rtf",
+      "url": "https://t.me/HW_books/235",
+      "bookId": 51,
+      "format": "rtf"
+    },
+    {
+      "id": 236,
+      "name": "Uells_Rossiya_vo_mgle.57382.rtf",
+      "url": "https://t.me/HW_books/236",
+      "bookId": 98,
+      "format": "rtf"
+    },
+    {
+      "id": 237,
+      "name": "Uells_Tak_nazyivaemaya_sotsiologicheskaya_nauka.77692.rtf",
+      "url": "https://t.me/HW_books/237",
+      "bookId": 102,
+      "format": "rtf"
+    },
+    {
+      "id": 238,
+      "name": "Uells_Nepriglyadnaya_storona_Ameriki.77672.rtf",
+      "url": "https://t.me/HW_books/238",
+      "bookId": 84,
+      "format": "rtf"
+    },
+    {
+      "id": 239,
+      "name": "Uells_Predislovie_k_Mashine_vremeni.77687.rtf",
+      "url": "https://t.me/HW_books/239",
+      "bookId": 92,
+      "format": "rtf"
+    },
+    {
+      "id": 240,
+      "name": "Uells_Ostrov_doktora_Moro.77676.rtf",
+      "url": "https://t.me/HW_books/240",
+      "bookId": 3,
+      "format": "rtf"
+    },
+    {
+      "id": 241,
+      "name": "Uells_Ostrov_Epiornisa.57370.rtf",
+      "url": "https://t.me/HW_books/241",
+      "bookId": 52,
+      "format": "rtf"
+    },
+    {
+      "id": 242,
+      "name": "Uells_Noveyshiy_uskoritel.57365.rtf",
+      "url": "https://t.me/HW_books/242",
+      "bookId": 50,
+      "format": "rtf"
+    }
+  ]
+}
