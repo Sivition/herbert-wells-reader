@@ -1,1 +1,1102 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "Машина времени",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Чудесное посещение",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Остров доктора Моро",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Колёса фортуны",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Человек-невидимка",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Война миров",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Когда спящий проснётся",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Любовь и мистер Люишем",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 9,
+    "title": "Первые люди на Луне",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Морская дама",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 11,
+    "title": "Пища богов",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 12,
+    "title": "Киппс",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 13,
+    "title": "В дни кометы",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 14,
+    "title": "Война в воздухе",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 15,
+    "title": "Анна-Вероника",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 16,
+    "title": "Тоно Бенге",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 17,
+    "title": "История мистера Полли",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 18,
+    "title": "Освобождённый мир",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 19,
+    "title": "Жена сэра Айзека Хармана",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 20,
+    "title": "Билби (Бездельник)",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 21,
+    "title": "Люди как боги",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 22,
+    "title": "Сон",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 23,
+    "title": "Мистер Блетсуорси на острове Рэмполь",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 24,
+    "title": "Самовластие мистера Парэма",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 25,
+    "title": "Белпингтон Блепский",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 26,
+    "title": "Кстати о Долорес",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 27,
+    "title": "Необходима осторожность",
+    "category": "novels",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 28,
+    "title": "Армагеддон",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 29,
+    "title": "Бабочка",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 30,
+    "title": "Бог Динамо",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 31,
+    "title": "Большой жаворонок",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 32,
+    "title": "Человек, который делал алмазы",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 33,
+    "title": "Чудотворец",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 34,
+    "title": "Долина пауков",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 35,
+    "title": "Дверь в стене",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 36,
+    "title": "Это было в каменном веке",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 37,
+    "title": "Филмер",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 38,
+    "title": "Хрустальное яйцо",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 39,
+    "title": "Игрок в крокет",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 40,
+    "title": "Искушение Херрингея",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 41,
+    "title": "История двадцатого века",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 42,
+    "title": "История покойного мистера Элвешема",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 43,
+    "title": "Каникулы мистера Ледбеттера",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 44,
+    "title": "Клад мистера Бришера",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 45,
+    "title": "Кланг-утанг острова Борнео",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 46,
+    "title": "Красный гриб",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 47,
+    "title": "Мистер Скелмерсдейл в стране фей",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 48,
+    "title": "Морские пираты",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 49,
+    "title": "Неопытное привидение",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 50,
+    "title": "Новейший ускоритель",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 51,
+    "title": "Ограбление в Хэммерпонд-парке",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 52,
+    "title": "Остров Эпиорниса",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 53,
+    "title": "Похищенная бацилла",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 54,
+    "title": "Потерянное наследство",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 55,
+    "title": "Правда о Пайкрафте",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 56,
+    "title": "Препарат под микроскопом",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 57,
+    "title": "Рассказ о XX веке",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 58,
+    "title": "Род ди Сорно",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 59,
+    "title": "Сокровище в лесу",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 60,
+    "title": "Страна слепых",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 61,
+    "title": "Странная орхидея",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 62,
+    "title": "Страусы с молотка",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 63,
+    "title": "Торжество чучельника",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 64,
+    "title": "Царство муравьёв",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 65,
+    "title": "В бездне",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 66,
+    "title": "В обсерватории Аву",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 67,
+    "title": "Видение Страшного суда",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 68,
+    "title": "Волшебная лавка",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 69,
+    "title": "Яблоко",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 70,
+    "title": "Замечательный случай с глазами Дэвидсона",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 71,
+    "title": "Звезда",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 72,
+    "title": "Рождённые звёздами (отрывок)",
+    "category": "stories",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 73,
+    "title": "Бог Доллар",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 74,
+    "title": "Болезнь парламентов",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 75,
+    "title": "Что едят писатели",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 76,
+    "title": "Что означает для человечества прочный мир",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 77,
+    "title": "Демократия в заплатах",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 78,
+    "title": "Джимми — пучеглазый бог",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 79,
+    "title": "Идеальный гражданин",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 80,
+    "title": "Испанская загадка",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 81,
+    "title": "Наука и мировое общественное мнение",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 82,
+    "title": "Мистер Лайонс защищает от моих «нападок» Гитлера",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 83,
+    "title": "Неизвестный солдат Великой войны",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 84,
+    "title": "Неприглядная сторона Америки",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 85,
+    "title": "О Честертоне и Беллоке",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 86,
+    "title": "О некоторых возможных открытиях",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 87,
+    "title": "О сэре Томасе Море",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 88,
+    "title": "Об уме и умничанье",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 89,
+    "title": "Открытое письмо Анатолю Франсу в день его восьмидесятилетия",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 90,
+    "title": "Поиски квартиры как вид спорта",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 91,
+    "title": "Предисловие к книге Джорджа Мийка",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 92,
+    "title": "Предисловие к «Машине времени»",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 93,
+    "title": "Предисловие к первому русскому собранию сочинений",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 94,
+    "title": "Предисловие к роману «Война в воздухе»",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 95,
+    "title": "Предисловие к сборнику «Семь знаменитых романов»",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 96,
+    "title": "Приключение человечества",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 97,
+    "title": "Размышления о дешевизне и тетушка Шарлотта",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 98,
+    "title": "Россия во мгле",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 99,
+    "title": "Современный роман",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 100,
+    "title": "Существа, которые живут на Марсе",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 101,
+    "title": "Свод проклятий",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 102,
+    "title": "Так называемая социологическая наука",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 103,
+    "title": "Век специализации",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 104,
+    "title": "Современная утопия",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 105,
+    "title": "История мира",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 106,
+    "title": "Очерки истории цивилизации",
+    "category": "nonfiction",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 107,
+    "title": "Король по праву",
+    "category": "plays",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 108,
+    "title": "Облик грядущего (сценарий)",
+    "category": "plays",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 109,
+    "title": "Статьи",
+    "category": "collections",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": 110,
+    "title": "Статьи — 2",
+    "category": "collections",
+    "original": "",
+    "available": false,
+    "rights": {
+      "status": "pending"
+    }
+  }
+]
