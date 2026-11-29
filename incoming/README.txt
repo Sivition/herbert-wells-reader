@@ -1,0 +1,1 @@
+Temporary source staging for batch import from the owner-supplied local Wells collection. Not part of the deployed Pages site. Preserve source filenames and bytes; map to numbered data/editions paths only after validation.
