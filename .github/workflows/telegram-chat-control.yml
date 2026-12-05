@@ -1,0 +1,30 @@
+name: Telegram chat control
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'telegram-control/command.json'
+      - '.github/workflows/telegram-chat-control.yml'
+permissions:
+  contents: read
+concurrency:
+  group: telegram-chat-control
+  cancel-in-progress: false
+jobs:
+  command:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run offline safety tests
+        run: python3 -m unittest discover -s telegram-control -v
+      - name: Run validated Telegram command
+        env:
+          GH_LEDGER_TOKEN: ${{ github.token }}
+          TG_CHEKHOV_BOT_TOKEN: ${{ secrets.TG_CHEKHOV_BOT_TOKEN }}
+          TG_WELLS_BOT_TOKEN: ${{ secrets.TG_WELLS_BOT_TOKEN }}
+        run: python3 telegram-control/control.py
