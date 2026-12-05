@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 COMMAND = "telegram-control/command.json"
 LEDGER = "telegram-control/ledger.json"
 TARGETS = {
-    "chekhov": ("chehov_books", "ChehovReadingRoomBot", "TG_CHEKHOV_BOT_TOKEN"),
+    "chekhov": ("chehov_books", "", "TG_CHEKHOV_BOT_TOKEN"),
     "wells": ("HW_books", "WellsReadingRoomBot", "TG_WELLS_BOT_TOKEN"),
 }
 
@@ -93,12 +93,18 @@ def save(ledger, sha, request_id):
                     "sha": sha, "content": base64.b64encode((canonical(ledger) + "\n").encode()).decode()})
     return r["content"]["sha"]
 
-def connect(target):
+def connect(target, allow_discovery=False):
     channel, bot, secret = TARGETS[target]
     token = os.environ.get(secret, "").strip()
     need(bool(re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+", token)), "Missing or invalid Actions secret " + secret + ".")
     me = telegram(token, "getMe")
-    need(me.get("is_bot") is True and me.get("username", "").lower() == bot.lower(), "Unexpected bot identity.")
+    actual_bot = me.get("username", "")
+    need(me.get("is_bot") is True and isinstance(actual_bot, str) and re.fullmatch(r"[A-Za-z0-9_]{5,32}", actual_bot), "Invalid bot identity.")
+    if bot:
+        need(actual_bot.lower() == bot.lower(), "Unexpected bot identity.")
+    else:
+        need(allow_discovery, "Bot identity not yet bound; perform check and confirm username first.")
+        bot = actual_bot
     chat = telegram(token, "getChat", {"chat_id": "@" + channel})
     need(chat.get("type") == "channel" and chat.get("username", "").lower() == channel.lower(), "Unexpected channel identity.")
     need(type(chat.get("id")) is int and chat["id"] < 0, "Invalid channel ID.")
@@ -147,7 +153,7 @@ def main():
     live, _ = load(COMMAND)
     need(live == c, "Command superseded; no operation performed.")
     target = c["target"]
-    token, bot, chat, member = connect(target)
+    token, bot, chat, member = connect(target, allow_discovery=op == "check")
     if op == "check":
         emit(c, target=target, bot=bot, channel=chat["username"], pinned=bool(chat.get("pinned_message")),
              can_post=bool(member.get("can_post_messages")), can_edit=bool(member.get("can_edit_messages")))
