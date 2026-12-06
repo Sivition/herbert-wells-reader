@@ -5,6 +5,15 @@
   else root.ReaderUI=api;
 })(typeof window==="undefined"?globalThis:window,function(){
   "use strict";
+  const labels=Object.freeze({
+    readTitle:"Моё чтение",
+    markRead:"Отметить прочитанным",
+    undoRead:"Прочитано · отменить",
+    progress:"Позиция в тексте"
+  });
+  function statsText({read,total,percent}){
+    return `Прочитано: ${read} из ${total} · ${percent}%`;
+  }
   function validIds(values){return new Set(Array.isArray(values)?values.filter(id=>Number.isSafeInteger(id)&&id>0):[])}
   function stats(books,ids){
     const unique=new Set(books.map(b=>b.id));
@@ -26,9 +35,9 @@
     const btn=(text,onClick,cls)=>{const e=el("button",cls,text);e.type="button";e.addEventListener("click",onClick);return e};
     const card=el("section","reader-ui-stats");
     card.hidden=true;
-    card.setAttribute("aria-label","Моё чтение");
+    card.setAttribute("aria-label",labels.readTitle);
     const title=el("div");
-    title.append(el("h2","","Моё чтение"));
+    title.append(el("h2","",labels.readTitle));
     const count=el("p");title.append(count);
     const filter=btn("Прочитанные",()=>options.onFilter());
     filter.setAttribute("aria-pressed","false");
@@ -38,19 +47,19 @@
     const actions=el("div","reader-ui-actions");
     const random=btn("Случайное непрочитанное",()=>{const book=randomUnread(options.eligible(),ids);if(book)options.onOpen(book.id);});
     random.disabled=true;actions.append(random);options.intro.append(actions);
-    const readingProgress=el("progress","reader-ui-progress");readingProgress.max=100;readingProgress.value=0;readingProgress.setAttribute("aria-label","Позиция в тексте");
+    const readingProgress=el("progress","reader-ui-progress");readingProgress.max=100;readingProgress.value=0;readingProgress.setAttribute("aria-label",labels.progress);
     options.controls.append(readingProgress);
     const finish=el("section","reader-ui-finish");finish.hidden=true;options.text.after(finish);
     let shown=null;
     function refresh(){
       const s=stats(options.books(),ids);
-      count.textContent="Прочитано: "+s.read+" из "+s.total+" · "+s.percent+"%";
+      count.textContent=statsText(s);
       bar.value=s.percent;card.hidden=s.total===0;
       filter.setAttribute("aria-pressed",String(options.isFiltered()));
       random.disabled=!options.eligible().some(b=>!ids.has(b.id));
     }
     function syncMark(e,id){
-      e.textContent=ids.has(id)?"Прочитано · отменить":"Отметить прочитанным";
+      e.textContent=ids.has(id)?labels.undoRead:labels.markRead;
       e.setAttribute("aria-pressed",String(ids.has(id)));
     }
     function mark(id){
@@ -67,5 +76,5 @@
     }
     return {ids,refresh,mark,updateReader};
   }
-  return {validIds,stats,randomUnread,progress,create};
+  return {labels,statsText,validIds,stats,randomUnread,progress,create};
 });
