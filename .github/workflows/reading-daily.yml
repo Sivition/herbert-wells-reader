@@ -1,0 +1,31 @@
+name: Telegram Chekhov and Wells
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/reading-daily.yml','telegram_daily.py']
+  schedule:
+    - cron: '0 7 * * *'
+    - cron: '0 16 * * *'
+permissions:
+  contents: read
+concurrency: reading-daily
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Sivition/max-literary-reading-room
+          ref: 8167a5649fec259ca2c1966d9932f214ebab8e47
+          path: source
+          persist-credentials: false
+      - run: python3 telegram_daily.py --preview
+      - run: python3 telegram_daily.py
+        env:
+          SLOT: ${{ github.event.schedule }}
+          TG_CHEKHOV_BOT_TOKEN: ${{ secrets.TG_CHEKHOV_BOT_TOKEN }}
+          TG_WELLS_BOT_TOKEN: ${{ secrets.TG_WELLS_BOT_TOKEN }}
